@@ -74,7 +74,29 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
-_O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
+&nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [1] e a Somostera [2], consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
+
+&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado é os ganhos (Gains) que ele adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
+
+<div align="center" width="100%">
+<sub>Figura X - Canvas de Valor.</sub>
+<img src="../assets/Documentacao/Negocios/canvasValor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024).</sup>
+</div>
+
+**Produtos e Serviços:** A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria de alunos e funcionários.
+
+**Trabalho do consumidor:** A partir da solução, o Instituto Apontar terá um controle de acesso simplificado e seguro e, com isso, poderá controlar a frequência dos alunos e funcionários dentro da instituição.
+
+**Dores:** Alguns problemas enfrentados pelo Instituto Apontar são a falta de automatização nos controles de acesso ao prédio, visto que os processos atuais são pouco objetivos.
+
+**Analgésicos:** Através das dores, é possível pensar em como remediá-las, nesse caso, a automação do registro de frequência e a objetividade nos processos de controle ajudam a resolver o problema.
+
+**Ganhos:** Através do projeto desenvolvido, o Instituto Apontar terá um monitoramento preciso e em tempo real, além da facilidade e rapidez no acesso.
+
+**Criadores de ganho:** Algumas facilitações serão implementadas junto à solução principal, como a facilidade na escalabilidade do produto e a maior quantidade de dados sobre os alunos ou funcionários.
+
+&nbsp;&nbsp;&nbsp;Com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos e funcionários dentro da instituição. Com isso, o parceiro irá automatizar os processos já existentes, aumentando a confiabilidade da instituição.
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
@@ -266,3 +288,7 @@ LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <
 SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
 Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+
+[1] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+
+‌[2] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
