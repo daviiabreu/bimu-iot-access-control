@@ -25,13 +25,9 @@
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-_Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de atuação e posicionamento no mercado. Maiores detalhes deverão ser descritos na seção 4. Descreva resumidamente o problema a ser resolvido (sem ainda mencionar a solução)._
-
 &nbsp;&nbsp;&nbsp;&nbsp;O **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[^1]
 
 ## 1.1 Objetivos
-
-_Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
 
 &nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede, um prédio de 2 andares localizada na Lapa, bairro na região central do Rio de Janeiro, a qual abriga o setores administrativos da organização e onde são realizadas atividades com estudantes. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, sendo realizado de maneira manual por colaboradores da instituição, ocorrendo de maneira pouco eficiente.
 
@@ -39,13 +35,9 @@ _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem e
 
 ## 1.2 Proposta da solução
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
-
 &nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em por meio de uma solução em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
 
 ## 1.3 Justificativa
-
-_Faça uma breve defesa de sua proposta de solução, escreva sobre seus potenciais, seus benefícios e como ela se diferencia._
 
 &nbsp;&nbsp;&nbsp;&nbsp;Compreendendo as necessidades do parceiro, a solução tem dois pontos centrais na superação da problemática apresentada, sendo eles o uso de dados biométricos e a geração de dados sobre o fluxo de pessoas no prédio.
 
