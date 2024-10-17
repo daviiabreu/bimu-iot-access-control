@@ -92,7 +92,7 @@ _A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estã
 
 &nbsp;&nbsp;&nbsp; AO ACESSAR O INSTITUTO, ENVIAR COMUNICAÇÕES OU FORNECER QUALQUER TIPO DE DADO PESSOAL, VOCÊ DECLARA ESTAR CIENTE E DE ACORDO COM ESTA POLÍTICA DE PRIVACIDADE, A QUAL DESCREVE AS FINALIDADES E FORMAS DE TRATAMENTO DE SEUS DADOS PESSOAIS QUE VOCÊ DISPONIBILIZAR NO INSTITUTO.
 
-&nbsp;&nbsp;&nbsp; Esta Política de Privacidade fornece uma visão geral de nossas práticas de privacidade e das escolhas que você pode fazer, bem como direitos que você pode exercer em relação aos Dados Pessoais tratados por nós. Se você tiver alguma dúvida sobre o uso de Dados Pessoais, entre em contato com contato@institutoapontar.org.br.
+&nbsp;&nbsp;&nbsp; Esta Política de Privacidade fornece uma visão geral de nossas práticas de privacidade e das escolhas que você pode fazer, bem como direitos que você pode exercer em relação aos Dados Pessoais tratados por nós. Se você tiver alguma dúvida sobre o uso de Dados Pessoais, entre em contato com o instituto através do email contato@institutoapontar.org.br.
 
 &nbsp;&nbsp;&nbsp; Além disso, a Política de Privacidade não se aplica a quaisquer aplicativos, produtos, serviços, site ou recursos de mídia social de terceiros que possam ser oferecidos ou acessados por meio do instituo. O acesso a esses links fará com que você deixe a Loja e possa resultar na coleta ou compartilhamento de informações sobre você por terceiros. Nós não controlamos, endossamos ou fazemos quaisquer representações sobre esses sites de terceiros ou suas práticas de privacidade, que podem ser diferentes das nossas. Recomendamos que você revise a política de privacidade de qualquer site com o qual você interaja antes de permitir a coleta e o uso de seus Dados Pessoais.
 
@@ -119,7 +119,7 @@ _A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estã
 &nbsp;&nbsp;&nbsp; Os dados serão utilizados com o objetivo de criar um controle automatizado dos acessos e frequências dos atendidos.
 
 #### 3.1.6.6 Onde os dados ficam armazenados 
-&nbsp;&nbsp;&nbsp; os dados serão armazenado em uma planilha do Googlw Workspace
+&nbsp;&nbsp;&nbsp; os dados serão armazenado em uma planilha do Google Workspace
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
 #
