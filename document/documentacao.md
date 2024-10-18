@@ -61,7 +61,20 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
 <br>
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
+
+#### 3.1.1.2 Forças de Porter
+
+&nbsp;&nbsp;&nbsp;&nbsp;As 5 Forças de Porter são um framework criado por [Michael Porter](https://pt.wikipedia.org/wiki/Michael_Porter) de análise setorial que permite entender o nível de competitividade de um mercado. O modelo apresenta os atores envolvidos (concorrentes, fornecedores, compradores, novos entrantes e substitutos), como eles se relacionam e como influenciam o sucesso dos negócios. [[X]](#6-referências)
+
+<div align="center">
+<sub>Figura X - Cinco Forças de Porter</sub>
+
+<img src="../assets/negocios/forcas-porter.png" alt="Cinco Forças de Porter">
+
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, 
 
 ### 3.1.2. Análise SWOT (sprint 1)	
 
@@ -271,3 +284,5 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [^1]: Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
 [^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
+
+[x] CASAROTTO, C. As 5 forças de Porter: o que são, para que servem e como aplicar? Rock Content, 11 dez. 2020. Acesso em: 17 out. 2024.
