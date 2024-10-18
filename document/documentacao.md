@@ -113,29 +113,26 @@ _A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estã
 &nbsp;&nbsp;&nbsp; Os dados coletados contém informações sobre alunos, funcionários, convidados e colaboradores que entraram no instituto como horário de entrada, horário de saída, tempo de estadia e saídas pendentes. 
 
 #### 3.1.6.4 Onde os dados são coletados 
-&nbsp;&nbsp;&nbsp; Os dados são coletados através do sensor presente no dispositivo 
+&nbsp;&nbsp;&nbsp; Os dados são coletados por meio do sensor presente no dispositivo.
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
-&nbsp;&nbsp;&nbsp; Os dados serão utilizados com o objetivo de criar um controle automatizado dos acessos e frequências dos atendidos.
+&nbsp;&nbsp;&nbsp; Os dados serão utilizados para criar um controle automatizado dos acessos e frequências dos atendidos.
 
 #### 3.1.6.6 Onde os dados ficam armazenados 
-&nbsp;&nbsp;&nbsp; os dados serão armazenado em uma planilha do Google Workspace
+&nbsp;&nbsp;&nbsp; Os dados serão armazenado em uma planilha do Google Workspace.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
-#
-PERGUNTAR NO KICKOFF
-#
+&nbsp;&nbsp;&nbsp; Os dados são armazenados durante 5 anos após a testagem do aluno.
+
 #### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
-&nbsp;&nbsp;&nbsp; Não haverá a utilização de cookies ou tecnologias semelhantes
+&nbsp;&nbsp;&nbsp; Não haverá a utilização de cookies ou tecnologias semelhantes.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
-#
-PERGUNTAR NO KICKOFF
-#
+&nbsp;&nbsp;&nbsp; Os dados serão compartilhados apenas com membros do time pedagógico do instituto.
+
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
-#
-PERGUNTAR NO KICKOFF
-#
+&nbsp;&nbsp;&nbsp; O instituto adotará as medidas técnicas e organizacionais previstas pelas Leis de Proteção de Dados adequadas para proteção dos Dados Pessoais no instituto.
+
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 &nbsp;&nbsp;&nbsp; Você pode, a qualquer momento, requerer: (i) confirmação de que seus Dados Pessoais estão sendo tratados; (ii) acesso aos seus Dados Pessoais; (iii) correções a dados incompletos, inexatos ou desatualizados; (iv) anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto em lei; (v) portabilidade de Dados Pessoais a outro prestador de serviços, contanto que isso não afete nossos segredos industriais e comerciais; (vi) eliminação de Dados Pessoais tratados com seu consentimento, na medida do permitido em lei; (vii) informações sobre as entidades às quais seus Dados Pessoais tenham sido compartilhados; (viii) informações sobre a possibilidade de não fornecer o consentimento e sobre as consequências da negativa; e (ix) revogação do consentimento. Os seus pedidos serão tratados com especial cuidado de forma a que possamos assegurar a eficácia dos seus direitos. Poderá lhe ser pedido que faça prova da sua identidade de modo a assegurar que a partilha dos Dados Pessoais é apenas feita com o seu titular.
 
@@ -144,10 +141,8 @@ PERGUNTAR NO KICKOFF
 &nbsp;&nbsp;&nbsp; Caso pretenda exercer qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Leis de Proteção de Dados, ou resolver quaisquer dúvidas relacionadas ao Tratamento de seus Dados Pessoais, favor contatar-nos através do e-mail contato@institutoapontar.org.br.
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
-#
-PERGUNTAR NO KICKOFF
-#
-
+&nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido
+gi
 ### 3.1.7. Bill of Material (BOM) (sprint 1)
 _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
 
