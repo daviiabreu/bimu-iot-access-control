@@ -70,7 +70,15 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.2. Qual a solução proposta (visão de negócios)
 
+&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução consiste em uma solução em IoT para realização do registro de entradas no Instituto, bem como mapear a localização e permanência de pessoas no edifício. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; O sistema se utilizará de coleta de biometria das impressões digitais para validação da identidade dos entrantes, garantindo a segurança dos estudantes e colaboradores do Instituto. Espera-se, também, que por meio desta solução seja possível fazer o controle de horários de entrada e saída de colaboradores da ONG, permitindo a contagem e averiguação do cumprimento de horas de serviço para pagamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a solução também será utilizada para a realização de validação cruzada sobre a presença de estudantes em aula e o cumprimento de atividades propostas. Nesse sentido, ao comparar os dados do sistema de IoT, o registro de presenças realizados pelos professores e o plano de aulas de cada aluno, será possível mensurar o quanto cada estudante está cumprindo desse planejamento. Por meio disso, o instituto poderá acompanhar a eficácia de seus métodos, além de propor alternativas mais eficientes para o desenvolvimento dos seus atendidos.
+
 #### 3.1.3.3. Como a solução proposta deverá ser utilizada
+
+&nbsp;&nbsp;&nbsp;&nbsp;
 
 #### 3.1.3.4. Quais os benefícios trazidos pela solução proposta
 
