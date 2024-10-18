@@ -141,8 +141,8 @@ _A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estã
 &nbsp;&nbsp;&nbsp; Caso pretenda exercer qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Leis de Proteção de Dados, ou resolver quaisquer dúvidas relacionadas ao Tratamento de seus Dados Pessoais, favor contatar-nos através do e-mail contato@institutoapontar.org.br.
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
-&nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido
-gi
+&nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido.
+
 ### 3.1.7. Bill of Material (BOM) (sprint 1)
 _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
 
