@@ -29,7 +29,7 @@
 
 ## 1.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede, um prédio de 2 andares localizada na Lapa, bairro na região central do Rio de Janeiro, a qual abriga o setores administrativos da organização e onde são realizadas atividades com estudantes. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, sendo realizado de maneira manual por colaboradores da instituição, ocorrendo de maneira pouco eficiente.
+&nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede, um prédio de 2 andares localizada na Lapa, bairro na região central do Rio de Janeiro, a qual abriga os setores administrativos da organização e onde são realizadas atividades com estudantes. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, sendo realizado de maneira manual por colaboradores da instituição, ocorrendo de maneira pouco eficiente.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, visando melhorar a qualidades dos serviços prestados pela ONG e ter uma visão mais ampla de como ocorrem os fluxos de pessoas dentro do imóvel, tem-se como objetivo automatizar o processo supracitado.[[2]](#6-referências)
 
