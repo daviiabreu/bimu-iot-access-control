@@ -83,7 +83,61 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
-_O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
+&nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[X]](#6-referências) e a [[X]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
+
+&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
+
+<div align="center" width="100%">
+<sub>Figura X - Canvas de Valor.</sub>
+<img src="../assets/Documentacao/Negocios/canvasValor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024).</sup>
+</div>
+
+**Dores**: As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
+
+- **Falta de controle automatizado nos acessos ao prédio**: O acesso ao prédio é feito através de funcionários que manualmente abrem a porta para os alunos, não tendo o registro de quem está entrando ou saindo da instituição.
+
+- **Processos pouco objetivos**: A frequência dos alunos é controlada através de chamadas feitas no papel e o ponto dos funcionários também é registrado no papel. Dessa forma, é um processo muito pouco objetivo e suscetível a erros.
+
+- **Perda frequente de dados**: Pelos processos pouco objetivos, muitos dados acabam sendo perdidos, uma vez que o responsável pode se esquecer de anotar, ou não lembrar onde alguma folha de papel com informações foi guardada.
+
+**Ganhos:** Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
+
+- **Facilidade e Rapidez na obtenção dos dados**: A partir de uma solução real, os dados de pontos de funcionários e frequência de alunos serão obtidos automaticamente, evitando esforços humanos e diminuindo a quantidade de erros.
+
+- **Monitoramento Preciso e em Tempo Real**: Todos os dados obtidos serão salvos em tempo real em uma planilha Google, por isso, essas informações estarão disponíveis instantaneamente para colaboradores interessados.
+
+**Tarefas do consumidor:** Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
+
+- **Controle de Acesso Simples e Seguro**: Com a impressão digital, os alunos serão identificados já na porta de entrada, evitando a entrada de pessoas não vinculadas a instituição e aumentando a segurança.
+
+- **Monitoramento de frequência e tempo passado nos espaços da instituição**: Com os dados obtidos e salvos em uma planilha, o Instituto Apontar conseguirá saber quantas vezes o aluno esteve dentro da instituição em um período de dias a escolha do funcionário, além de medir o tempo passado no prédio em cada um desses dias.
+
+- **Controle de ponto do funcionário**: A solução também contabilizará e armazenará o ponto dos funcionários.
+
+**Analgésicos:** Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
+
+- **Automação do Registro de Acesso**: A partir da solução, os alunos são identificados e registrados na entrada, aumentando o controle da instituição sobre esses dados e diminuindo a carga de trabalho humana nesses registros.
+
+- **Objetividade nos processos de controle**: As frequências dos alunos e pontos dos funcionários que eram feitas no papel agora são realizadas de forma automatizada, tornando os processos de controle mais objetivos.
+
+- **Armazenamento seguro dos dados**: Por ser 100% de responsabilidade humana, as informações poderiam ser esquecidas ou perdidas. Com a solução, esses dados são armazenados na nuvem de forma automática e sem erros.
+
+**Criadores de ganho:** Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
+
+- **Facilidade na escalabilidade do produto**: A solução desenvolvida pode ser facilmente implementada em locais diversos, trazendo a opção de levá-la para outros prédios além do proposto. Além disso, o produto pode ser ampliado, aumentando os tipos de dados que podem ser armazenados ou as suas funcionalidades.
+
+- **Melhora da Reputação do Instituto**: Empresas mais tecnológicas tendem a ter uma melhor reputação. Os alunos ao verem as soluções implementadas farão o papel de divulgação desse novo ponto forte do instituto, aumentando a sua reputação.
+
+- **Sustentabilidade**: Com a solução tecnológica, a quantidade de papel utilizada no Instituto Apontar cairá drasticamente, promovendo a sustentabilidade.
+
+**Produtos e Serviços:** Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
+
+- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica.**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
+
+- **Modelo de controle do ponto dos funcionários**: Além de coletar os dados, o modelo desenvolvido deve ser capaz de substituir o método utilizado pelos funcionários para bater o ponto, tendo agora uma opção mais tecnológica e prática.
+
+&nbsp;&nbsp;&nbsp; Dessa forma, com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos na instituição, além de trazer uma nova forma de registro de pontos dos funcionários. Com essa solução, o parceiro terá um avanço nos métodos de coleta de dados, diminuindo a carga de trabalho humana e aumentando o nível de precisão das informações obtidas. Por fim, o instituto se tornará mais sustentável e terá a opção de aumentar o escopo do projeto, ampliando cada vez mais o nível de tecnologia dentro dos seus prédios.
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
@@ -108,28 +162,29 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 </div>
 <br>
 
-| #  | Ameaças                                           | Análise do Risco                                                                 | Nível de Risco   | Plano de Ação                                                                 |
-|----|---------------------------------------------------|---------------------------------------------------------------------------------|------------------|------------------------------------------------------------------------------|
-| 01 | Falhas no sistema        | Pode comprometer o controle de acesso e gerar falhas no registro de presença.    | Alto             | Realizar testes constantes de funcionamento e manter um plano de manutenção preventiva. |
-| 02 | Integração com o Google Workspace não funcionar corretamente | Impacta a coleta de dados e a geração de relatórios automatizados.              | Alto             | Estabelecer uma fase de testes da integração e ter um backup manual temporário para registros. |
-| 03 | Vulnerabilidades de segurança cibernética         | Ataques cibernéticos podem comprometer a integridade do sistema e dos dados.     | Muito Alto       | Adotar firewalls, antivírus e realizar auditorias regulares de segurança.    |
-| 04 | Falta de dados atualizados no "carômetro"         | Pode comprometer a precisão das informações sobre alunos e colaboradores.        | Moderado             | Automatizar o processo de atualização de dados e realizar verificações periódicas. |
-| 05 | Problemas com a escalabilidade do sistema         | Dificuldades em expandir o sistema para atender novos usuários ou demandas.      | Moderado         | Projetar o sistema de forma modular e escalável, com monitoramento de desempenho. |
-| 06 | Falta de suporte técnico imediato                 | Em caso de falhas, pode gerar paradas ou atrasos no funcionamento do sistema.    | Alto             | Firmar contratos de suporte técnico especializado com tempo de resposta rápido. |
-| 07 | Mudanças nos requisitos do projeto durante a implementação | Podem causar retrabalho e impacto no cronograma.                               | Baixo         | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente. |
-| 08 | Problemas na coleta de dados biométricos          | Pode afetar a precisão no reconhecimento e dificultar a identificação correta.   | Alto             | Garantir a qualidade do hardware de captura e ajustar o software para lidar com variações nas condições de captura. |
-| 09 | Falta de compatibilidade com outras ferramentas de gestão | Dificulta a integração e o uso eficiente das informações coletadas.              | Moderado         | Verificar a compatibilidade do sistema com ferramentas essenciais antes da implementação final. |
-| 10 | Atrasos na implementação do sistema               | Pode comprometer o cronograma geral e a eficácia do projeto.                    | Muito Alto       | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.   |
-| 11 | Problemas de saúde                                | Pode causar atrasos e comprometer a qualidade do trabalho.                      | Baixo            | Buscar comprometimento e atenção aos prazos estabelecidos para evitar atrasos. |
-| 12 | Falta de comunicação                              | Pode levar a mal-entendidos e erros.                                            | Baixo         | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes. |
-| 13 | Distribuição desigual de trabalho                 | Pode causar sobrecarga em alguns membros e inatividade em outros.               | Baixo         | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
-| 14 | Falta de comprometimento dos membros do grupo     | Pode resultar em atrasos e baixa qualidade no trabalho.                        | Alto             | Estabelecer metas claras e responsáveis para cada membro e promover um ambiente de colaboração. |
-| 15 | Circuito apresentar falhas graves                 | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto       | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas. |
-| 16 | Falta de habilidades técnicas em IoT              | Pode impactar o desenvolvimento e a implementação de soluções de IoT.          | Muito Alto             | Prover treinamentos e capacitações contínuas sobre tecnologias de IoT.        |
+| #  | Ameaças                                           | Análise do Risco                                                                 | Nível de Risco   | Probabilidade de acontecer | Plano de Ação                                                                 |
+|----|---------------------------------------------------|---------------------------------------------------------------------------------|------------------|---------------|------------------------------------------------------------------------------|
+| 01 | Falhas no sistema                                 | Pode comprometer o controle de acesso e gerar falhas no registro de presença.    | Alto             | 50%           | Realizar testes constantes de funcionamento e manter um plano de manutenção preventiva. |
+| 02 | Integração com o Google Workspace não funcionar corretamente | Impacta a coleta de dados e a geração de relatórios automatizados.              | Alto             | 70%           | Estabelecer uma fase de testes da integração e ter um backup manual temporário para registros. |
+| 03 | Vulnerabilidades de segurança cibernética         | Ataques cibernéticos podem comprometer a integridade do sistema e dos dados.     | Muito Alto       | 50%           | Adotar firewalls, antivírus e realizar auditorias regulares de segurança.    |
+| 04 | Falta de dados atualizados no "carômetro"         | Pode comprometer a precisão das informações sobre alunos e colaboradores.        | Moderado         | 50%           | Automatizar o processo de atualização de dados e realizar verificações periódicas. |
+| 05 | Problemas com a escalabilidade do sistema         | Dificuldades em expandir o sistema para atender novos usuários ou demandas.      | Moderado         | 70%           | Projetar o sistema de forma modular e escalável, com monitoramento de desempenho. |
+| 06 | Falta de suporte técnico imediato                 | Em caso de falhas, pode gerar paradas ou atrasos no funcionamento do sistema.    | Alto             | 10%           | Firmar contratos de suporte técnico especializado com tempo de resposta rápido. |
+| 07 | Mudanças nos requisitos do projeto durante a implementação | Podem causar retrabalho e impacto no cronograma.                               | Baixo            | 10%           | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente. |
+| 08 | Problemas na coleta de dados biométricos          | Pode afetar a precisão no reconhecimento e dificultar a identificação correta.   | Alto             | 30%           | Garantir a qualidade do hardware de captura e ajustar o software para lidar com variações nas condições de captura. |
+| 09 | Falta de compatibilidade com outras ferramentas de gestão | Dificulta a integração e o uso eficiente das informações coletadas.              | Moderado         | 10%           | Verificar a compatibilidade do sistema com ferramentas essenciais antes da implementação final. |
+| 10 | Atrasos na implementação do sistema               | Pode comprometer o cronograma geral e a eficácia do projeto.                    | Muito Alto       | 30%           | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.   |
+| 11 | Problemas de saúde                                | Pode causar atrasos e comprometer a qualidade do trabalho.                      | Baixo            | 70%           | Buscar comprometimento e atenção aos prazos estabelecidos para evitar atrasos. |
+| 12 | Falta de comunicação                              | Pode levar a mal-entendidos e erros.                                            | Baixo            | 50%           | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes. |
+| 13 | Distribuição desigual de trabalho                 | Pode causar sobrecarga em alguns membros e inatividade em outros.               | Baixo            | 30%           | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
+| 14 | Falta de comprometimento dos membros do grupo     | Pode resultar em atrasos e baixa qualidade no trabalho.                        | Alto             | 30%           | Estabelecer metas claras e responsáveis para cada membro e promover um ambiente de colaboração. |
+| 15 | Circuito apresentar falhas graves                 | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto       | 70%           | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas. |
+| 16 | Falta de habilidades técnicas em IoT              | Pode impactar o desenvolvimento e a implementação de soluções de IoT.          | Muito Alto       | 10%           | Prover treinamentos e capacitações contínuas sobre tecnologias de IoT.        |
 
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
+
 
 
 
@@ -139,18 +194,18 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp;&nbsp;&nbsp;&nbsp;Foi realizado também, no Quadro X, uma legenda para a matriz indicando a oportunidades do projeto:
 
 <div align="center">
-<sub>Quadro X - Matriz de oportunidades detalhada em forma de quadro </sub>
+<sub>Quadro X - Matriz de oportunidades detalhada em forma de quadro</sub>
 </div>
 
-| #  | Oportunidades                         | Análise da Oportunidade                                                  | Nível de Oportunidade | Plano de Ação                                                                 |
-|----|---------------------------------------|--------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------|
-| 01 | Automatização do controle de acesso    | Melhoraria a eficiência na entrada e saída de alunos e colaboradores.     | Alto                  | Implementar um sistema automatizado com integração ao Google Workspace para agilizar o controle. |
-| 02 | Integração com outros sistemas do Google Workspace | Poderia centralizar informações e melhorar a gestão do tempo.              | Alto                  | Explorar a integração com calendários e e-mails para um controle de frequência mais robusto. |
-| 03 | Coleta de dados biométricos            | Permite análises preditivas sobre a frequência e padrões de entrada.      | Moderado              | Criar algoritmos que utilizem os dados biométricos para relatórios preditivos. |
-| 04 | Expansão do sistema para outras unidades | Possibilidade de replicar o sistema em outros espaços do Instituto Apontar. | Alto                  | Desenvolver uma versão escalável do sistema para ser aplicada em múltiplos locais. |
-| 05 | Criação de um histórico de frequência  | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo. | Alto                  | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento. |
-| 06 | Melhoria da segurança de dados         | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade. |
-| 07 | Uso dos dados para melhoria contínua   | Análises de dados podem identificar falhas no processo e gerar melhorias. | Moderado              | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema. |
+| #  | Oportunidades                         | Análise da Oportunidade                                                  | Nível de Oportunidade | Probabilidade de acontecer | Plano de Ação                                                                 |
+|----|---------------------------------------|--------------------------------------------------------------------------|-----------------------|---------------|------------------------------------------------------------------------------|
+| 01 | Automatização do controle de acesso    | Melhoraria a eficiência na entrada e saída de alunos e colaboradores.     | Alto                  | 90%           | Implementar um sistema automatizado com integração ao Google Workspace para agilizar o controle. |
+| 02 | Integração com outros sistemas do Google Workspace | Poderia centralizar informações e melhorar a gestão do tempo.              | Alto                  | 30%           | Explorar a integração com calendários e e-mails para um controle de frequência mais robusto. |
+| 03 | Coleta de dados biométricos            | Permite análises preditivas sobre a frequência e padrões de entrada.      | Moderado              | 70%           | Criar algoritmos que utilizem os dados biométricos para relatórios preditivos. |
+| 04 | Expansão do sistema para outras unidades | Possibilidade de replicar o sistema em outros espaços do Instituto Apontar. | Alto                  | 70%           | Desenvolver uma versão escalável do sistema para ser aplicada em múltiplos locais. |
+| 05 | Criação de um histórico de frequência  | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo. | Alto                  | 50%           | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento. |
+| 06 | Melhoria da segurança de dados         | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | 70%           | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade. |
+| 07 | Uso dos dados para melhoria contínua   | Análises de dados podem identificar falhas no processo e gerar melhorias. | Moderado              | 50%           | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema. |
 
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -376,3 +431,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
 [^X]: JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
+
+[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+
+‌[^X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
