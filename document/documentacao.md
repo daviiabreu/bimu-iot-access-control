@@ -113,22 +113,24 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 | 01 | Falhas no sistema        | Pode comprometer o controle de acesso e gerar falhas no registro de presença.    | Alto             | Realizar testes constantes de funcionamento e manter um plano de manutenção preventiva. |
 | 02 | Integração com o Google Workspace não funcionar corretamente | Impacta a coleta de dados e a geração de relatórios automatizados.              | Alto             | Estabelecer uma fase de testes da integração e ter um backup manual temporário para registros. |
 | 03 | Vulnerabilidades de segurança cibernética         | Ataques cibernéticos podem comprometer a integridade do sistema e dos dados.     | Muito Alto       | Adotar firewalls, antivírus e realizar auditorias regulares de segurança.    |
-| 04 | Falta de dados atualizados no "carômetro"         | Pode comprometer a precisão das informações sobre alunos e colaboradores.        | Alto             | Automatizar o processo de atualização de dados e realizar verificações periódicas. |
+| 04 | Falta de dados atualizados no "carômetro"         | Pode comprometer a precisão das informações sobre alunos e colaboradores.        | Moderado             | Automatizar o processo de atualização de dados e realizar verificações periódicas. |
 | 05 | Problemas com a escalabilidade do sistema         | Dificuldades em expandir o sistema para atender novos usuários ou demandas.      | Moderado         | Projetar o sistema de forma modular e escalável, com monitoramento de desempenho. |
 | 06 | Falta de suporte técnico imediato                 | Em caso de falhas, pode gerar paradas ou atrasos no funcionamento do sistema.    | Alto             | Firmar contratos de suporte técnico especializado com tempo de resposta rápido. |
-| 07 | Mudanças nos requisitos do projeto durante a implementação | Podem causar retrabalho e impacto no cronograma.                               | Moderado         | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente. |
+| 07 | Mudanças nos requisitos do projeto durante a implementação | Podem causar retrabalho e impacto no cronograma.                               | Baixo         | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente. |
 | 08 | Problemas na coleta de dados biométricos          | Pode afetar a precisão no reconhecimento e dificultar a identificação correta.   | Alto             | Garantir a qualidade do hardware de captura e ajustar o software para lidar com variações nas condições de captura. |
 | 09 | Falta de compatibilidade com outras ferramentas de gestão | Dificulta a integração e o uso eficiente das informações coletadas.              | Moderado         | Verificar a compatibilidade do sistema com ferramentas essenciais antes da implementação final. |
 | 10 | Atrasos na implementação do sistema               | Pode comprometer o cronograma geral e a eficácia do projeto.                    | Muito Alto       | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.   |
 | 11 | Problemas de saúde                                | Pode causar atrasos e comprometer a qualidade do trabalho.                      | Baixo            | Buscar comprometimento e atenção aos prazos estabelecidos para evitar atrasos. |
-| 12 | Falta de comunicação                              | Pode levar a mal-entendidos e erros.                                            | Moderado         | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes. |
-| 13 | Distribuição desigual de trabalho                 | Pode causar sobrecarga em alguns membros e inatividade em outros.               | Moderado         | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
+| 12 | Falta de comunicação                              | Pode levar a mal-entendidos e erros.                                            | Baixo         | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes. |
+| 13 | Distribuição desigual de trabalho                 | Pode causar sobrecarga em alguns membros e inatividade em outros.               | Baixo         | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
 | 14 | Falta de comprometimento dos membros do grupo     | Pode resultar em atrasos e baixa qualidade no trabalho.                        | Alto             | Estabelecer metas claras e responsáveis para cada membro e promover um ambiente de colaboração. |
 | 15 | Circuito apresentar falhas graves                 | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto       | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas. |
+| 16 | Falta de habilidades técnicas em IoT              | Pode impactar o desenvolvimento e a implementação de soluções de IoT.          | Muito Alto             | Prover treinamentos e capacitações contínuas sobre tecnologias de IoT.        |
 
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
+
 
 
 
@@ -148,7 +150,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 | 04 | Expansão do sistema para outras unidades | Possibilidade de replicar o sistema em outros espaços do Instituto Apontar. | Alto                  | Desenvolver uma versão escalável do sistema para ser aplicada em múltiplos locais. |
 | 05 | Criação de um histórico de frequência  | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo. | Alto                  | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento. |
 | 06 | Melhoria da segurança de dados         | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade. |
-| 07 | Uso dos dados para melhoria contínua   | Análises de dados podem identificar falhas no processo e gerar insights para melhorias. | Moderado              | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema. |
+| 07 | Uso dos dados para melhoria contínua   | Análises de dados podem identificar falhas no processo e gerar melhorias. | Moderado              | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema. |
 
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
