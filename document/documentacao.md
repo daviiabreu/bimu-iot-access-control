@@ -81,7 +81,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
-&nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[3]](#6-referências) e a [[4]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
+&nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[X]](#6-referências) e a [[X]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
 
 &nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
 
@@ -91,9 +91,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 <sup>Fonte: Material produzido pelos autores (2024).</sup>
 </div>
 
-**Dores:**: As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
+**Dores**: As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
 
-- **Falta de controle automatizado nos acessos ao prédio.**: O acesso ao prédio é feito através de funcionários que manualmente abrem a porta para os alunos, não tendo o registro de quem está entrando ou saindo da instituição.
+- **Falta de controle automatizado nos acessos ao prédio**: O acesso ao prédio é feito através de funcionários que manualmente abrem a porta para os alunos, não tendo o registro de quem está entrando ou saindo da instituição.
 
 - **Processos pouco objetivos**: A frequência dos alunos é controlada através de chamadas feitas no papel e o ponto dos funcionários também é registrado no papel. Dessa forma, é um processo muito pouco objetivo e suscetível a erros.
 
@@ -351,16 +351,10 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 ## <a name="c6"></a>6. Referências
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
-
 [^1]: Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
 [^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
-[^3] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
-‌[^4] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
+‌[^X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
