@@ -86,6 +86,25 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 maneira pontual ou recorrente [[X]](#6-referências), e também a sua segmentação para atender, especialmente, crianças e adolescentes com
 traços de altas habilidades / superdotação e baixa renda no Rio de Janeiro, o que permite que o instituto conheça melhor seu público alvo e se especialize nele, e assim desenvolva produtos, serviços e/ou experiências altamente personalizadas para esse grupo, que corrobora para contruir uma forte relação com o público. 
 
+&nbsp;&nbsp;&nbsp;&nbsp;Passando para o canto superior direito, temos agora o **poder de barganha dos clientes**, que se refere à capacidade dos consumidores de influenciar os preços, a qualidade e as condições de entrega dos produtos ou serviços oferecidos pelas empresas. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, podemos dividir os seus clientes em dois grupos bem distintos, os doadores e os beneficiados. O primeiro grupo financia as atividades do Instituto, sendo assim extremamente importante para que a organização continue suas operações. A retenção e o aumento do apoio de doadores exigem que o Instituto mantenha uma boa comunicação, demonstre impacto social e tenha transparência financeira para manter o interesse e a confiança desses doadores [[X]](#6-referências). Isso demonstra sua importância, porém, eles não influenciam diretamente na toma de decisão do instituto, sendo apenas um apoiador.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em relação aos beneficiados, o Instituto nasceu para é contribuir com o desenvolvimento cognitivo e socioemocional de jovens com AH/SD (altas habilidades / super dotação), possibilitando que sejam agentes transformadores de suas vidas, famílias e de seu entorno. Ou seja, apesar de prestar contas aos doadores, o Apontar faz isso para atingir seu cliente finalíssimo, que são os estudantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, seus alunos tem o principal poder de influência em suas atividades, como dito por Romulo Nunes, Gerente de programas do Apontar no kickoff. Por exemplo, caso uma grande parcela de seus estudantes esteja precisando de uma aula/conhecimento específico, o Apontar agirá de forma a suprir essa necessidade, demonstrando assim o poder de barganha desse "cliente".
+
+&nbsp;&nbsp;&nbsp;&nbsp;Na parte inferior esquerda temos o **poder de barganha dos fornecedores**, que consiste no nível de influência que os fornecedores exercem sobre as empresas dentro de uma indústria. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+&nbsp;&nbsp;&nbsp;&nbsp;A **ameaça de produtos e serviços substitutos**, que trata do risco de os produtos ou serviços de uma empresa serem substituídos por alternativas que atendem às mesmas necessidades ou desejos dos clientes de maneira semelhante ou mais eficiente, está localizada no canto inferior direito.
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, ao centro temos a **rivalidade entre concorrentes** representando o grau de competição existente entre as empresas que atuam em um mesmo mercado ou setor. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### 3.1.2. Análise SWOT (sprint 1)	
 
@@ -301,5 +320,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [X] Maioria das empresas no país não dura 10 anos, e 1 de 5 fecha após 1 ano. Disponível em: <https://valor.globo.com/brasil/noticia/2020/10/22/maioria-das-empresas-no-pais-nao-dura-10-anos-e-1-de-5-fecha-apos-1-ano.ghtml>. Acesso em: 20 out. 2024.
 
 [X] APONTANDO CAMINHOS Relatório anual de atividades 2023. Disponível em: <https://institutoapontar.org.br/wp-content/uploads/2024/07/Relatorio-de-Atividades-2023_Instituto-Apontar.pdf>. Acesso em: 20 out. 2024.
+
+‌[X] Transparência – Instituto Apontar. Disponível em: <https://institutoapontar.org.br/transparencia/>. Acesso em: 21 out. 2024.
 
 ‌
