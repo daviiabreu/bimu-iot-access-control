@@ -131,7 +131,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 **Produtos e Serviços:** Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
-- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica.**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
+- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
 
 - **Modelo de controle do ponto dos funcionários**: Além de coletar os dados, o modelo desenvolvido deve ser capaz de substituir o método utilizado pelos funcionários para bater o ponto, tendo agora uma opção mais tecnológica e prática.
 
@@ -237,14 +237,18 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### 3.3.1. Requisitos Funcionais (sprint 1)	
 
-_Descreva quais são os requisitos funcionais e sua relação com as demandas e problemas de negócios (visão de funcionalidades). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp;&nbsp;&nbsp;Requisitos funcionais são funcionalidades específicas que um sistema precisa ter. Em resumo, deve-se tratar individualmente de todas as ações que a aplicação deve ser capaz de fazer. Dessa forma, a primeira etapa é separar todas as ações desejadas e em ordem cronológica. Com isso, é importante detalhar essa ação, isso é feito na aba de "Descrição". Por fim, são expostas as regras de negócios, que explicam como o sistema deve fazer o que foi planejado no requisito.
 
-_Atente-se as regras de negócios. Caso necessário, as aponte nos cenários dos requisitos funcionais._
+| **RF#** | **Descrição** | **Regra de negócio** |
+|---------|---------------|----------------------|
+| RF01   | O sistema deve ser capaz de receber novos dados de impressão digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados é feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
+| RF02   | O sistema deve ser capaz de coletar os dados de impressão digitais dos alunos e funcionários através de um sensor biométrico. | A coleta de dados será feita apenas quando o usuário tentar acessar áreas restritas da instituição. |
+| RF03   | O sistema deve ser capaz de se conectar a uma rede WiFi para transmissão dos dados para um servidor geral. | O dispositivo deve conseguir se conectar a uma rede escolhida pelo colaborador. |
+| RF04   | Cada usuário precisa ser identificado de uma forma única através de uma chave de identificação fornecida a partir da leitura dos dados biométricos. | A chave precisa ser única e inalterável. |
+| RF05   | Os dados de horário de entrada e saída, juntamente com o nome do usuário, deverão ser salvos em planilha Google. | A planilha precisa ser atualizada automaticamente a cada vez que um usuário coloque a digital. |
+| RF06   | O colaborador deve conseguir acessar uma planilha Google que terá todos os dados coletados anteriormente, juntamente com horários de saída e chegada. | O acesso à planilha Google será restrito apenas a colaboradores autorizados. |
 
-| **RF#** | **Descrição** | **Regra de negócio** | 
-|----------|----------|----------|
-|RF01|Ex. O dispositivo deve permitir acionamento por botão liga e desliga|Ex. A solução deve funcionar apenas durante seu uso por operadores|
-|RF02|Preencha aqui seus requisitos|Preencha aqui as regras de negócio relacionadas|
+&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e conseguem gerir o projeto visando cumprir cada uma delas. Neste caso, existem 6 passos a serem desenvolvidos, que são o cadastro e coleta de dados, a conexão Wifi, a identificação do usuário e o armazenamento dos dados desse usuário e, por fim, o acesso a esses dados por meio de alguma planilha. Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitas de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como o colaborador escolher a rede WiFi que desejar. Dessa maneira, concluí-se o planejamento dos requisitos funcionais.
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
