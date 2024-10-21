@@ -82,29 +82,35 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ademais, ainda na questão de abertura da ONG, apesar de não ter fins lucrativos, ela é considerada como uma OSC, e o Brasil ocupa a 138° posição no ranking do Banco Mundial em abertura de empresas, sendo que aqui, 48% delas fecha em até cinco anos. [[X]](#6-referências)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Por fim, podemos citar como pontos fortes do Instituto Apontar nesse cenário de concorrentes as suas parcerias, que trazem mais credibilidade e verbas para o instituto. Somente em 2023, 16 empresas e organizações investiram no Apontar, de forma direta ou incentivada, e 54 doadores pessoa física nos apoiaram de
-maneira pontual ou recorrente [[X]](#6-referências), e também a sua segmentação para atender, especialmente, crianças e adolescentes com
-traços de altas habilidades / superdotação e baixa renda no Rio de Janeiro, o que permite que o instituto conheça melhor seu público alvo e se especialize nele, e assim desenvolva produtos, serviços e/ou experiências altamente personalizadas para esse grupo, que corrobora para contruir uma forte relação com o público. 
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, podemos citar como pontos fortes do Instituto Apontar nesse cenário de concorrentes as suas parcerias, que trazem mais credibilidade e verbas para o instituto. Somente em 2023, 16 empresas e organizações investiram no Apontar, de forma direta ou incentivada, e 54 doadores pessoa física nos apoiaram de maneira pontual ou recorrente [[X]](#6-referências), e também a sua segmentação para atender, especialmente, crianças e adolescentes com traços de altas habilidades / superdotação e baixa renda no Rio de Janeiro, o que permite que o instituto conheça melhor seu público alvo e se especialize nele, e assim desenvolva produtos, serviços e/ou experiências altamente personalizadas para esse grupo, que corrobora para contruir uma forte relação com o público. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Passando para o canto superior direito, temos agora o **poder de barganha dos clientes**, que se refere à capacidade dos consumidores de influenciar os preços, a qualidade e as condições de entrega dos produtos ou serviços oferecidos pelas empresas. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, podemos dividir os seus clientes em dois grupos bem distintos, os doadores e os beneficiados. O primeiro grupo financia as atividades do Instituto, sendo assim extremamente importante para que a organização continue suas operações. A retenção e o aumento do apoio de doadores exigem que o Instituto mantenha uma boa comunicação, demonstre impacto social e tenha transparência financeira para manter o interesse e a confiança desses doadores [[X]](#6-referências). Isso demonstra sua importância, porém, eles não influenciam diretamente na toma de decisão do instituto, sendo apenas um apoiador.
+&nbsp;&nbsp;&nbsp;&nbsp;Para esta análise, os clientes podem ser dividos em dois grupos bem distintos, os doadores e os beneficiados. O primeiro grupo financia as atividades do Instituto, sendo assim extremamente importante para que a organização continue suas operações. A retenção e o aumento do apoio de doadores exigem que o Instituto mantenha uma boa comunicação, demonstre impacto social e tenha transparência financeira para manter o interesse e a confiança desses doadores [[X]](#6-referências). Isso demonstra sua importância, porém, eles não influenciam diretamente na toma de decisão do instituto, sendo apenas um apoiador.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em relação aos beneficiados, o Instituto nasceu para é contribuir com o desenvolvimento cognitivo e socioemocional de jovens com AH/SD (altas habilidades / super dotação), possibilitando que sejam agentes transformadores de suas vidas, famílias e de seu entorno. Ou seja, apesar de prestar contas aos doadores, o Apontar faz isso para atingir seu cliente finalíssimo, que são os estudantes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, seus alunos tem o principal poder de influência em suas atividades, como dito por Romulo Nunes, Gerente de programas do Apontar no kickoff. Por exemplo, caso uma grande parcela de seus estudantes esteja precisando de uma aula/conhecimento específico, o Apontar agirá de forma a suprir essa necessidade, demonstrando assim o poder de barganha desse "cliente".
 
-&nbsp;&nbsp;&nbsp;&nbsp;Na parte inferior esquerda temos o **poder de barganha dos fornecedores**, que consiste no nível de influência que os fornecedores exercem sobre as empresas dentro de uma indústria. 
+&nbsp;&nbsp;&nbsp;&nbsp;Na parte inferior esquerda temos o **poder de barganha dos fornecedores**, que consiste no nível de influência que os fornecedores exercem sobre as empresas dentro de uma indústria. Os fornecedores do Apontar incluem tanto os parceiros que oferecem apoio financeiro quanto aqueles que fornecem serviços e materiais.
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;Como uma ONG, o Instituto pode ter uma posição de barganha limitada, especialmente na relação com os doadores, já que, como foi esclarecido anteriormente, ele depende destes para financiar suas atividades.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No que diz respeito a outros tipos de fornecedores, como de materiais escolares e infraestrutura do instituto, foi primeiro analisado como estes fatores influenciam no cenário educacional brasileiro como um todo, para então reduzir o escopo para o Instituto Apontar. Nessa observação, o que encontramos em comum foi que a infraestrutura escolar reflete diretamente no desempenho dos alunos [[X]](#6-referências), porém, de longe, o maior problema não é a falta de empresas que forneçam os insumos e mão de obra necessários para uma boa estrutura básica, mas sim a falta de alocação adequada de recursos, e ainda, mais profundamente, a falta desses recursos [[X]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, podemos concluir que os fornecedores de infraestrutura física pouco influenciam nas atividades exercidas do Instituto, o que realmente modula sua atuação são os investimentos e doações que recebe, e, por isso, podemos considerar a força de barganha dos fornecedores como alta, uma vez que ela impacta e interfere diretamente nas atividades da organização.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A **ameaça de produtos e serviços substitutos**, que trata do risco de os produtos ou serviços de uma empresa serem substituídos por alternativas que atendem às mesmas necessidades ou desejos dos clientes de maneira semelhante ou mais eficiente, está localizada no canto inferior direito.
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, essa parte pode ser um pouco complexa, pois, apesar de, no Brasil, a quantidade de EdTechs, ou seja, empresas que desenvolvem soluções tecnológicas para a oferta de serviços relacionados à educação, e, que poderiam oferecer serviços substitutos ao que é oferecido pelo Instituto e que são, em sua maioria, startups que enxergam a educação como oportunidade de negócio, ser grande, o fato do Apontar trabalhar com crianças e adoscelescentes em estado de vulnerabilidade social diminui o risco de sua substituição.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Por fim, ao centro temos a **rivalidade entre concorrentes** representando o grau de competição existente entre as empresas que atuam em um mesmo mercado ou setor. 
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, apesar dessas EdTechs apresentarem soluções que possam substituir o Apontar, sua segmentação para trabalhar com crianças de baixa renda deixa sua atividade mais difícil de substituir, restando apensas alguns casos extremamente raros como escolas públicas com recursos para superdotados [[X]](#6-referências) e outras instituições focadas em educação especial. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, ao centro temos a **rivalidade entre concorrentes** representando o grau de competição existente entre as empresas que atuam em um mesmo mercado ou setor. Apesar de estarmos falando do terceiro setor, pode parecer um pouco estranho pensar em concorrência, visto que as pessoas lutam por uma única causa: A melhora do ser humano e do planeta onde escolhemos viver, mas ela existe de acordo com Roberto Ravagnani [[X]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, as organizações do Terceiro Setor hoje procuram de estratégias que garantem sua sustentabilidade frente ao ambiente que muda constantemente. Com o aumento do número de instituições, há a concorrência por recursos financeiros e humanos nesse setor, ou seja, doações e voluntários. Esse número cresceu 7,8% entre 2021 e 2023, passando de 815.677 para 879.326 organizações [[X]](#6-referências), sendo que as ONG's relacionadas à educação são o quarto tipo mais comum de organizações sem fins lucrativos [[X]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Apesar de todos esses fatores, o Instituto Apontar possui um grande número de parcerias e doadores já estabelecidos, sendo  16 empresas e organizações e 54 doadores s pessoa física [[X]](#6-referências). Além disso, eles já tem alguns anos de mercado, atuando desde 2007 no Rio de Janeiro, e uma base de crianças e adolescentes beneficiados bem estabelecida, com cerca de 850 alunos atualmente com seus programas, o que aumenta sua credibilidade com relação à outras ONG's, e, por consequência, limita a força que se refere à rivalide entre concorrentes, deixando-a como média.
 
 ### 3.1.2. Análise SWOT (sprint 1)	
 
@@ -322,5 +328,19 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [X] APONTANDO CAMINHOS Relatório anual de atividades 2023. Disponível em: <https://institutoapontar.org.br/wp-content/uploads/2024/07/Relatorio-de-Atividades-2023_Instituto-Apontar.pdf>. Acesso em: 20 out. 2024.
 
 ‌[X] Transparência – Instituto Apontar. Disponível em: <https://institutoapontar.org.br/transparencia/>. Acesso em: 21 out. 2024.
+
+‌[X] VASCONCELOS, J. C. et al. Infraestrutura escolar e investimentos públicos em Educação no Brasil: a importância para o desempenho educacional. Ensaio: Avaliação e Políticas Públicas em Educação, v. 29, p. 874–898, 2 set. 2020. Acesso em: 21 out. 2024.
+
+[X] Tecnologia nas escolas: como superar a falta de infraestrutura. Disponível em: <https://blog.portabilis.com.br/tecnologia-nas-escolas/>. Acesso em: 21 out. 2024.
+
+‌[X] FIA; NETO, E. S. Edtechs: O que são, Importância e Mercado (Guia Completo). Disponível em: <https://fia.com.br/blog/edtechs/>. Acesso em: 21 out. 2024.
+
+[X] Superdotação - Ministério da Educação. Disponível em: <http://portal.mec.gov.br/component/tags/tag/32300>. Acesso em: 21 out. 2024.
+
+‌[X] Concorrentes ou não? Disponível em: <https://cartacampinas.com.br/2020/02/concorrentes-ou-nao/>. Acesso em: 21 out. 2024.
+
+‌[X] COSTA, R. R. DA. Ipea - Instituto de Pesquisa Econômica Aplicada. Disponível em: <https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/15065-brasil-tem-mais-de-879-mil-organizacoes-da-sociedade-civil-ativas>. Acesso em: 21 out. 2024.
+
+‌[X] LIMA, V. Um panorama das ONGs no Brasil. Disponível em: <https://www.fecap.br/2023/08/15/um-panorama-das-ongs-no-brasil/>. Acesso em: 21 out. 2024.
 
 ‌
