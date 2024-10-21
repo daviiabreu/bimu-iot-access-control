@@ -66,6 +66,8 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 
 &nbsp;&nbsp;&nbsp;&nbsp;As 5 Forças de Porter são um framework criado por [Michael Porter](https://pt.wikipedia.org/wiki/Michael_Porter) de análise setorial que permite entender o nível de competitividade de um mercado. O modelo apresenta os atores envolvidos (concorrentes, fornecedores, compradores, novos entrantes e substitutos), como eles se relacionam e como influenciam o sucesso dos negócios. [[X]](#6-referências)
 
+&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, aplicando tal ferramenta à nosso projeto, temos a figura X, localizada abaixo, que resume os principais pontos da análise.
+
 <div align="center">
 <sub>Figura X - Cinco Forças de Porter</sub>
 
@@ -74,7 +76,16 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, 
+&nbsp;&nbsp;&nbsp;&nbsp;Na parte superior esquerda da figura podemos identificar a primeira força analisada, **ameaça de novos entrantes**, que se refere a possibilidade de novos concorrentes entrarem no mercado e ameaçarem as empresas já estabelecidas, potencialmente afetando a lucratividade, visibilidade, entre outros. Vários fatores podem influenciar essa ameaça, como barreiras de entrada (custos elevados, regulamentações, marcas fortes) e o acesso a canais de distribuição.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituo Apontar, essa força foi considerada com potencial médio. O primeiro fator considerado foi que no Brasil, por um lado a credibilidade e reputação da ONG, importantes fatores para atração de recursos, e, por consequência, o seu financiamento, são barreiras consideráveis nesse processo. Porém, por outro, a de uma ONG é relativamente simples nos termos da lei, mas requer conhecimento legal e burocrático.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ademais, ainda na questão de abertura da ONG, apesar de não ter fins lucrativos, ela é considerada como uma OSC, e o Brasil ocupa a 138° posição no ranking do Banco Mundial em abertura de empresas, sendo que aqui, 48% delas fecha em até cinco anos. [[X]](#6-referências)
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, podemos citar como pontos fortes do Instituto Apontar nesse cenário de concorrentes as suas parcerias, que trazem mais credibilidade e verbas para o instituto. Somente em 2023, 16 empresas e organizações investiram no Apontar, de forma direta ou incentivada, e 54 doadores pessoa física nos apoiaram de
+maneira pontual ou recorrente [[X]](#6-referências), e também a sua segmentação para atender, especialmente, crianças e adolescentes com
+traços de altas habilidades / superdotação e baixa renda no Rio de Janeiro, o que permite que o instituto conheça melhor seu público alvo e se especialize nele, e assim desenvolva produtos, serviços e/ou experiências altamente personalizadas para esse grupo, que corrobora para contruir uma forte relação com o público. 
+
 
 ### 3.1.2. Análise SWOT (sprint 1)	
 
@@ -286,3 +297,9 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
 [x] CASAROTTO, C. As 5 forças de Porter: o que são, para que servem e como aplicar? Rock Content, 11 dez. 2020. Acesso em: 17 out. 2024.
+
+[X] Maioria das empresas no país não dura 10 anos, e 1 de 5 fecha após 1 ano. Disponível em: <https://valor.globo.com/brasil/noticia/2020/10/22/maioria-das-empresas-no-pais-nao-dura-10-anos-e-1-de-5-fecha-apos-1-ano.ghtml>. Acesso em: 20 out. 2024.
+
+[X] APONTANDO CAMINHOS Relatório anual de atividades 2023. Disponível em: <https://institutoapontar.org.br/wp-content/uploads/2024/07/Relatorio-de-Atividades-2023_Instituto-Apontar.pdf>. Acesso em: 20 out. 2024.
+
+‌
