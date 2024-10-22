@@ -60,13 +60,15 @@ A análise de 5 forças deve ser feita considerando também o parceiro, o aluno 
 
 _A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
+### 3.1.3. Descrição da Solução a ser Desenvolvida	
 
 #### 3.1.3.1. Qual é o problema a ser resolvido
 
 &nbsp;&nbsp;&nbsp;&nbsp;Como introduzido na [Seção 1.1.](#11-objetivos), o Instituto Apontar, parceiro de projeto, apresenta dificuldades no controle de entrada na sua sede. Atualmente, o controle da entrada e permanência de pessoas ocorre de maneira manual, no qual, colaboradores do instituto registram apenas a presença dos alunos nas aulas do instituto, não havendo controle de entradas ou das pessoas presentes na sede.[2](#6-referências)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa ausência de registros traz problemas em relação a gestão de atividades dos estudantes, visto que a direção da organização não é capaz de determinar se um dos alunos está estudando de maneira autônoma nas instalações da ONG, atividade permitida e estimulada pelo Instituto, ou se ele não está presente, o que traz preocupações acerca da segurança de alunos mais jovens.
+&nbsp;&nbsp;&nbsp;&nbsp;A priori, uma consequência negativa para os estudantes que frequentam o espaço é a dificuldade na gestão de suas atividades. No Instituto Apontar, os alunos possuem planos de desenvolvimento individual, com aulas e atividades que devem cumprir. Entretanto, não há a obrigatoriedade de efetuação dessas atividades junto a um professor, com muitos estudantes realizando-as por meio de estudos individuais na sede da organização. Nesse sentido, o controle de presença e entrada pouco integrado acaba por dificultar o acompanhamento, por parte da direção, da execução desse plano de desenvolvimento. Por fim, a incapacidade de determinar onde um determinado estudantes está traz preocupações acerca da segurança dos alunos, visto que muitos deles são crianças.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ademais, o controle de entrada pouco preciso acaba por afetar também colaboradores do Instituto. Nesse contexto, a equipe da organização não possuiu uma maneira automática de contabilizar suas horas de trabalho, com horários de saída e entrada, exigindo que a contagem desse tempo seja feita de maneira individual e sem métodos de comprovação universais.
 
 #### 3.1.3.2. Qual a solução proposta (visão de negócios)
 
