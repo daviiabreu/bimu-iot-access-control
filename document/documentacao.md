@@ -94,7 +94,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 <sub>Figura X - Canvas de Valor.</sub>
 <br>
 <br>
-<img src="../assets/Documentacao/Negocios/canvasValor.jpg">
+<img src="../assets/secao_1/canvasValor.jpg">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
