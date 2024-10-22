@@ -81,19 +81,29 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
-### 3.1.4. Value Proposition Canvas (sprint 1)	
+### 3.1.4. Value Proposition Canvas
 
 &nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[X]](#6-referências) e a [[X]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
 
-&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
+&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). 
+
+&nbsp;&nbsp;&nbsp;Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
 
 <div align="center" width="100%">
+
 <sub>Figura X - Canvas de Valor.</sub>
-<img src="../assets/Documentacao/Negocios/canvasValor.jpg">
-<sup>Fonte: Material produzido pelos autores (2024).</sup>
+<br>
+<br>
+<img src="../assets/secao_1/canvasValor.jpg">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+
 </div>
 
-**Dores**: As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
+### 1 Dores: 
+
+&nbsp;&nbsp;&nbsp;As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
 
 - **Falta de controle automatizado nos acessos ao prédio**: O acesso ao prédio é feito através de funcionários que manualmente abrem a porta para os alunos, não tendo o registro de quem está entrando ou saindo da instituição.
 
@@ -101,13 +111,17 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Perda frequente de dados**: Pelos processos pouco objetivos, muitos dados acabam sendo perdidos, uma vez que o responsável pode se esquecer de anotar, ou não lembrar onde alguma folha de papel com informações foi guardada.
 
-**Ganhos:** Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
+### 2 Ganhos: 
+
+&nbsp;&nbsp;&nbsp;Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
 
 - **Facilidade e Rapidez na obtenção dos dados**: A partir de uma solução real, os dados de pontos de funcionários e frequência de alunos serão obtidos automaticamente, evitando esforços humanos e diminuindo a quantidade de erros.
 
 - **Monitoramento Preciso e em Tempo Real**: Todos os dados obtidos serão salvos em tempo real em uma planilha Google, por isso, essas informações estarão disponíveis instantaneamente para colaboradores interessados.
 
-**Tarefas do consumidor:** Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
+### 3 Tarefas do consumidor: 
+
+&nbsp;&nbsp;&nbsp;Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
 
 - **Controle de Acesso Simples e Seguro**: Com a impressão digital, os alunos serão identificados já na porta de entrada, evitando a entrada de pessoas não vinculadas a instituição e aumentando a segurança.
 
@@ -115,7 +129,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Controle de ponto do funcionário**: A solução também contabilizará e armazenará o ponto dos funcionários.
 
-**Analgésicos:** Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
+### 4 Analgésicos: 
+
+&nbsp;&nbsp;&nbsp;Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
 
 - **Automação do Registro de Acesso**: A partir da solução, os alunos são identificados e registrados na entrada, aumentando o controle da instituição sobre esses dados e diminuindo a carga de trabalho humana nesses registros.
 
@@ -123,7 +139,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Armazenamento seguro dos dados**: Por ser 100% de responsabilidade humana, as informações poderiam ser esquecidas ou perdidas. Com a solução, esses dados são armazenados na nuvem de forma automática e sem erros.
 
-**Criadores de ganho:** Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
+### 5 Criadores de ganho: 
+
+&nbsp;&nbsp;&nbsp;Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
 
 - **Facilidade na escalabilidade do produto**: A solução desenvolvida pode ser facilmente implementada em locais diversos, trazendo a opção de levá-la para outros prédios além do proposto. Além disso, o produto pode ser ampliado, aumentando os tipos de dados que podem ser armazenados ou as suas funcionalidades.
 
@@ -131,7 +149,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Sustentabilidade**: Com a solução tecnológica, a quantidade de papel utilizada no Instituto Apontar cairá drasticamente, promovendo a sustentabilidade.
 
-**Produtos e Serviços:** Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
+### 6 Produtos e Serviços:
+
+&nbsp;&nbsp;&nbsp;Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
 - **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica.**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
 
