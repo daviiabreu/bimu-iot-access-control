@@ -241,10 +241,10 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 | **ID** | **Requisito Funcional**|**Descrição** | **Regra de negócio** |
 |---------|---------------|----------------------|-------------|
-| RF01   |Cadastro de dados| O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados é feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
-| RF02   |Coleta de dados| O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico. | A coleta de dados será feita apenas quando o usuário tentar acessar áreas restritas da instituição. |
-| RF03   |Conexão WiFi|O sistema deve ser capaz de se conectar a uma rede WiFi para transmissão dos dados para um servidor geral. | O dispositivo deve conseguir se conectar a uma rede escolhida pelo colaborador. |
-| RF04   | Identificação do usuário| Cada usuário precisa ser identificado de uma forma única através de uma chave de identificação fornecida a partir da leitura dos dados biométricos. | A chave precisa ser única e inalterável. |
+| RF01   |Cadastro de dados biométricos| O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados é feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
+| RF02   |Coleta de dados biométricos| O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico. | A coleta de dados será feita apenas quando o usuário tentar acessar áreas restritas da instituição. |
+| RF03   |Conexão interna|O sistema deve ser capaz de se conectar a uma rede WiFi para transmissão dos dados para um servidor geral. | O dispositivo deve conseguir se conectar a uma rede escolhida pelo colaborador. |
+| RF04   |Identificação do usuário| Cada usuário precisa ser identificado de uma forma única através de uma chave de identificação fornecida a partir da leitura dos dados biométricos. | A chave precisa ser única e inalterável. |
 | RF05   |Armazenamento de dados| Os dados de horário de entrada e saída, juntamente com o nome do usuário, deverão ser salvos em planilha Google. | A planilha precisa ser atualizada automaticamente a cada vez que um usuário coloque a digital. |
 | RF06   |Acesso aos dados| O colaborador deve conseguir acessar uma planilha Google que terá todos os dados coletados anteriormente, juntamente com horários de saída e chegada. | O acesso à planilha Google será restrito apenas a colaboradores autorizados. |
 
