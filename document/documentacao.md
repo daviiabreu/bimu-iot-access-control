@@ -25,29 +25,35 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprint 1)
+# <a name="c1"></a>1. Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp;O **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[[1]](#6-referências)
+&nbsp;&nbsp;&nbsp;&nbsp;O presente trabalho tem como objetivo descrever o processo de elaboração do projeto construído pelo Grupo 5 (ESP-42) da Turma 14 do primeiro ano de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/) em parceria com o [Instituto Apontar](https://institutoapontar.org.br/). A parceria de projeto configura-se como parte do sistema de ensino do Inteli, no qual estudantes devem desenvolver projetos que solucionem problemas reais das empresas parceiras enquanto constroem habilidades de gestão de projetos, desenvolvimento de software e liderança através da combinação de teoria e prática ao longo de um período de 10 semanas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro de projeto, o **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[[1]](#6-referências)
 
 ## 1.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede, um prédio de 2 andares localizada na Lapa, bairro na região central do Rio de Janeiro, a qual abriga os setores administrativos da organização e onde são realizadas atividades com estudantes. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, sendo realizado de maneira manual por colaboradores da instituição, ocorrendo de maneira pouco eficiente.
+&nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede que abriga os setores administrativos da organização e onde são realizadas atividades com estudantes, como aulas de reforço ou suplementação escolar, além de espaços para estudos. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, é realizado de maneira manual por colaboradores da instituição. Dessa maneira, o Instituto possui pouco controle sobre as pessoas que estão em suas instalações, o que acaba por afetar a qualidade na prestação de seus serviços de apoio aos estudantes.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, visando melhorar a qualidades dos serviços prestados pela ONG e ter uma visão mais ampla de como ocorrem os fluxos de pessoas dentro do imóvel, tem-se como objetivo automatizar o processo supracitado.[[2]](#6-referências)
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o problema enfrentado pelo parceiro e sobre os objetivos do projeto estão disponíveis na [Seção 3.1.3.1.](#3131-qual-é-o-problema-a-ser-resolvido) 
 
 ## 1.2 Proposta da solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em por meio de uma solução em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
 
+Detalhes sobre a proposta de solução para a questão do parceiro estão disponíveis na [Seção 3.1.3.2.](#3132-qual-a-solução-proposta-visão-de-negócios).
+
 ## 1.3 Justificativa
 
 &nbsp;&nbsp;&nbsp;&nbsp;Compreendendo as necessidades do parceiro, a solução tem dois pontos centrais na superação da problemática apresentada, sendo eles o uso de dados biométricos e a geração de dados sobre o fluxo de pessoas no prédio.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A priori, o uso de dados biométricos na solução almeja garantir a veracidade das informações coletadas no momento de registro de novos visitantes, visto a irreprodutibilidade desses dados. Os dados biométricos usados na solução se propõe a ser provenientes da impressão digital dos visitantes. 
-
-&nbsp;&nbsp;&nbsp;&nbsp;Ademais, a solução busca ainda fornecer informações relevantes sobre como ocorrem os fluxos de pessoas na sede do parceiro, coletando dados sobre o tempo de permanência nas instalações do instituto e a frequência das visitas de cada visitante, armazenando-as para acesso do parceiro.
+&nbsp;&nbsp;&nbsp;&nbsp;A priori, o uso de dados biométricos na solução almeja garantir a veracidade das informações coletadas no momento de registro de novos visitantes, visto a irreprodutibilidade desses dados. Os dados biométricos usados na solução se propõe a ser provenientes da impressão digital dos visitantes. Além disso, a solução busca ainda fornecer informações relevantes sobre como ocorrem os fluxos de pessoas na sede do parceiro, coletando dados sobre o tempo de permanência nas instalações do instituto e a frequência das visitas de cada visitante, armazenando-as para acesso do parceiro.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa maneira, a solução se destaca não só por contribuir para a segurança e controle de fluxo de pessoas nas instalações do parceiro, mas também por permitir a tomada de decisões estratégicas sobre o espaço em questão por meio dos dados gerados e armazenados pelos seus sistemas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida) 
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
@@ -65,21 +71,21 @@ _O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidor
 <br>
 A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
 
-### 3.1.2. Análise SWOT (sprint 1)	
+### 3.1.2. Análise SWOT
 
 _A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
+### 3.1.3. Descrição da Solução a ser Desenvolvida 	
 
-#### 3.1.3.1 Qual é o problema a ser resolvido
+#### 3.1.3.1. Qual é o problema a ser resolvido
 
-#### 3.1.3.2 Qual a solução proposta (visão de negócios)
+#### 3.1.3.2. Qual a solução proposta (visão de negócios)
 
-#### 3.1.3.3 Como a solução proposta deverá ser utilizada
+#### 3.1.3.3. Como a solução proposta deverá ser utilizada
 
-#### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
+#### 3.1.3.4. Quais os benefícios trazidos pela solução proposta
 
-#### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
+#### 3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
@@ -426,12 +432,12 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 ## <a name="c6"></a>6. Referências
 
-[^1]: Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
+1. Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
-[^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
+2. INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
-[^X]: JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
+X. JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
 
-[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+X. STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
-‌[^X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
+‌X. Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
