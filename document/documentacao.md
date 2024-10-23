@@ -153,7 +153,7 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 &nbsp;&nbsp;&nbsp;Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
-- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica.**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
+- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
 
 - **Modelo de controle do ponto dos funcionários**: Além de coletar os dados, o modelo desenvolvido deve ser capaz de substituir o método utilizado pelos funcionários para bater o ponto, tendo agora uma opção mais tecnológica e prática.
 
@@ -330,16 +330,34 @@ _Coloque aqui seu Storyboard:_
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
-### 3.3.1. Requisitos Funcionais (sprint 1)	
+### 3.3.1. Requisitos Funcionais
 
-_Descreva quais são os requisitos funcionais e sua relação com as demandas e problemas de negócios (visão de funcionalidades). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp;&nbsp;&nbsp;Requisitos funcionais são funcionalidades específicas que um sistema precisa ter. Em resumo, segundo a Revista Quero [[X]](#6-referências), deve-se tratar individualmente de todas as ações que o software deve ser capaz de fazer para atender às necessidades e expectativas do usuário. Dessa forma, a primeira etapa é separar todas as funcionalidades desejadas e em ordem cronológica. Com isso, é importante detalhá-las, isso é feito na aba de "Descrição". Por fim, são expostas as regras de negócios, que explicam como o sistema deve fazer o que foi planejado no requisito.
 
-_Atente-se as regras de negócios. Caso necessário, as aponte nos cenários dos requisitos funcionais._
+<div align="center">
+<sub>Quadro X - Requisitos Funcionais em forma de quadro</sub>
+</div>
+<br>
 
-| **RF#** | **Descrição** | **Regra de negócio** | 
-|----------|----------|----------|
-|RF01|Ex. O dispositivo deve permitir acionamento por botão liga e desliga|Ex. A solução deve funcionar apenas durante seu uso por operadores|
-|RF02|Preencha aqui seus requisitos|Preencha aqui as regras de negócio relacionadas|
+| **ID** | **Requisito Funcional**|**Descrição** | **Regra de negócio** |
+|---------|---------------|----------------------|-------------|
+| RF01   |Cadastro de dados biométricos| O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados deve ser feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
+| RF02   |Coleta de dados biométricos| O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e verificar a sua identidade. | A verificação deve acontecer apenas dentro das áreas restritas da instituição |
+|RF03|Feedback visual|O sistema deve ser capaz de acender uma luz quando o usuário colocar o dedo no leitor biométrico|A luz deve ser verde para indicar sucesso na leitura e vermelho para erro.|
+|RF04|Feedback sonoro|O sistema deve ser capaz de emitir um som quando o usuário colocar o dedo no leitor biométrico|O som deve ser curto para sucesso e com dois bipes para erro.|
+|RF05|Marcação de ponto|O sistema deve ser capaz de realizar o ponto do funcionário quando ele colocar o dedo no leitor biométrico|O ponto deve ser registrado automaticamente no sistema quando o usuário for identificado|
+| RF06   |Acesso aos dados dos alunos|O sistema deve ser capaz de gerar uma listagem dos dados de identificação, entrada e saída dos usuarios. | Os dados deverão ser mostrados em uma planilha google|
+| RF07   |Acesso aos dados dos funcionários|O sistema deve ser capaz de gerar uma listagem dos horários de pontos dos funcionários. | Os dados deverão ser mostrados em uma planilha google|
+
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha. 
+
+&nbsp;&nbsp;&nbsp;Esses requisitos beneficiam diretamente todas as personas. O Antonio precisa ter e analisar os dados de alunos e funcionários, por isso, o cadastro (RF01), a coleta (RF02) e o acesso aos dados (RF06 e RF07) é de grande beneficio para ele. A Mariana, que é a aluna, precisará compreender se a solução está funcionando corretamente, por isso, os feedbacks sonoros (RF04) e visuais (RF03) é de grande importâcia para ela. Por fim, a Laura, que é a professora, terá uma nova maneira de bater ponto no instituto, por isso, esse requisito (RF05) é importante para ela.
+
+&nbsp;&nbsp;&nbsp;Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitos de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como a cor dos leds no feedback visual. Dessa maneira, com o planejamento de funcionalidades concluído, o time de desenvolvimento sabe por onde começar o projeto final e quais requisitos precisará cumprir.
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
@@ -455,3 +473,5 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
 ‌[^X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
+
+[^X] Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
