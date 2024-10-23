@@ -2,6 +2,8 @@
 
 ## ESP-42
 
+### Estelar
+
 #### Davi Abreu, Davi Basã, Filipe Zillo, Leonardo Ogata, Marco Ruas, Rafael Barbosa, Wildisley Filho
 
 <img src="../assets/inteli.png">
@@ -79,19 +81,29 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
-### 3.1.4. Value Proposition Canvas (sprint 1)	
+### 3.1.4. Value Proposition Canvas
 
 &nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[X]](#6-referências) e a [[X]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
 
-&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
+&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). 
+
+&nbsp;&nbsp;&nbsp;Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
 
 <div align="center" width="100%">
+
 <sub>Figura X - Canvas de Valor.</sub>
-<img src="../assets/Documentacao/Negocios/canvasValor.jpg">
-<sup>Fonte: Material produzido pelos autores (2024).</sup>
+<br>
+<br>
+<img src="../assets/secao_1/canvasValor.jpg">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+
 </div>
 
-**Dores**: As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
+### 1 Dores: 
+
+&nbsp;&nbsp;&nbsp;As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
 
 - **Falta de controle automatizado nos acessos ao prédio**: O acesso ao prédio é feito através de funcionários que manualmente abrem a porta para os alunos, não tendo o registro de quem está entrando ou saindo da instituição.
 
@@ -99,13 +111,17 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Perda frequente de dados**: Pelos processos pouco objetivos, muitos dados acabam sendo perdidos, uma vez que o responsável pode se esquecer de anotar, ou não lembrar onde alguma folha de papel com informações foi guardada.
 
-**Ganhos:** Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
+### 2 Ganhos: 
+
+&nbsp;&nbsp;&nbsp;Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
 
 - **Facilidade e Rapidez na obtenção dos dados**: A partir de uma solução real, os dados de pontos de funcionários e frequência de alunos serão obtidos automaticamente, evitando esforços humanos e diminuindo a quantidade de erros.
 
 - **Monitoramento Preciso e em Tempo Real**: Todos os dados obtidos serão salvos em tempo real em uma planilha Google, por isso, essas informações estarão disponíveis instantaneamente para colaboradores interessados.
 
-**Tarefas do consumidor:** Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
+### 3 Tarefas do consumidor: 
+
+&nbsp;&nbsp;&nbsp;Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
 
 - **Controle de Acesso Simples e Seguro**: Com a impressão digital, os alunos serão identificados já na porta de entrada, evitando a entrada de pessoas não vinculadas a instituição e aumentando a segurança.
 
@@ -113,7 +129,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Controle de ponto do funcionário**: A solução também contabilizará e armazenará o ponto dos funcionários.
 
-**Analgésicos:** Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
+### 4 Analgésicos: 
+
+&nbsp;&nbsp;&nbsp;Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
 
 - **Automação do Registro de Acesso**: A partir da solução, os alunos são identificados e registrados na entrada, aumentando o controle da instituição sobre esses dados e diminuindo a carga de trabalho humana nesses registros.
 
@@ -121,7 +139,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Armazenamento seguro dos dados**: Por ser 100% de responsabilidade humana, as informações poderiam ser esquecidas ou perdidas. Com a solução, esses dados são armazenados na nuvem de forma automática e sem erros.
 
-**Criadores de ganho:** Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
+### 5 Criadores de ganho: 
+
+&nbsp;&nbsp;&nbsp;Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
 
 - **Facilidade na escalabilidade do produto**: A solução desenvolvida pode ser facilmente implementada em locais diversos, trazendo a opção de levá-la para outros prédios além do proposto. Além disso, o produto pode ser ampliado, aumentando os tipos de dados que podem ser armazenados ou as suas funcionalidades.
 
@@ -129,7 +149,9 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 - **Sustentabilidade**: Com a solução tecnológica, a quantidade de papel utilizada no Instituto Apontar cairá drasticamente, promovendo a sustentabilidade.
 
-**Produtos e Serviços:** Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
+### 6 Produtos e Serviços:
+
+&nbsp;&nbsp;&nbsp;Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
 - **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
 
@@ -139,7 +161,80 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
-_A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
+&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta usada no processo de desenvolvimento de projetos, que facilita a identificação, análise e priorização de riscos que podem impactar os resultados esperados. No contexto do projeto de controle de acesso e frequência do Instituto Apontar, essa metodologia tem como objetivo antecipar possíveis obstáculos, propondo estratégias que minimizem os impactos negativos e, ao mesmo tempo, explorem oportunidades que possam agregar valor ao projeto. Além disso, sua forte relação com os riscos torna a matriz de risco uma excelente ferramenta para ser utilizada em conjunto com outras análises de cenário, como a [Análise SWOT](https://asana.com/pt/resources/swot-analysis), possibilitando mensurar e explorar mais detalhadamente alguns dos tópicos abordados nessas outras análises [[X]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ao fornecer uma visão ampla dos riscos, oportunidades e suas possíveis consequências, essa abordagem permite uma gestão mais precisa, auxiliando na tomada de decisões informadas ao longo do ciclo de vida do projeto. Dessa forma, a matriz foi elaborada para garantir que o controle de acesso automatizado, seja implementado de forma segura, eficaz e com potencial de gerar melhorias operacionais.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cada risco identificado é detalhado com uma análise que descreve suas possíveis consequências e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. Os riscos abrangem desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, essa estrutura também oferece a possibilidade de identificar e aproveitar oportunidades de melhoria, tornando a gestão mais eficaz e permitindo ajustes rápidos e informados ao longo do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa ferramenta não apenas facilita uma tomada de decisões mais bem fundamentada, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto. A seguir está a matriz de risco desenvolvida para o projeto [em questão](#12-proposta-da-solução) (Figura X), juntamente com uma legenda para sua leitura, exposta no Quadro X:
+
+<div align="center">
+<sub>Figura X - Matriz de Risco do projeto Estelar</sub>
+<img src="../assets/secao_1/matriz.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a Matriz de Risco proporciona uma abordagem organizada e proativa para gerenciar os riscos associados ao projeto. Por exemplo, para a ameaça de "Atrasos na implementação do sistema", monitorar o progresso e estabelecer prazos são formas para evitar mal-entendidos e erros, garantindo uma execução mais coordenada e eficiente do projeto. Essas ações ajudam a garantir a execução bem-sucedida do projeto e a satisfação das partes interessadas.
+
+<div align="center">
+<sub>Quadro X - Matriz de risco detalhada em forma de quadro</sub>
+</div>
+<br>
+
+| #  | Ameaças                                           | Análise do Risco                                                                 | Nível de Risco   | Probabilidade de acontecer | Plano de Ação                                                                 |
+|----|---------------------------------------------------|---------------------------------------------------------------------------------|------------------|---------------|------------------------------------------------------------------------------|
+| 01 | Falhas no sistema                                 | Pode comprometer o controle de acesso e gerar falhas no registro de presença.    | Alto             | 50%           | Realizar testes constantes de funcionamento e manter um plano de manutenção preventiva. |
+| 02 | Integração com o Google Workspace não funcionar corretamente | Impacta a coleta de dados e a geração de relatórios automatizados.              | Alto             | 70%           | Estabelecer uma fase de testes da integração e ter um backup manual temporário para registros. |
+| 03 | Vulnerabilidades de segurança cibernética         | Ataques cibernéticos podem comprometer a integridade do sistema e dos dados.     | Muito Alto       | 50%           | Adotar firewalls, antivírus e realizar auditorias regulares de segurança.    |
+| 04 | Falta de dados atualizados no "carômetro"         | Pode comprometer a precisão das informações sobre alunos e colaboradores.        | Moderado         | 50%           | Automatizar o processo de atualização de dados e realizar verificações periódicas. |
+| 05 | Problemas com a escalabilidade do sistema         | Dificuldades em expandir o sistema para atender novos usuários ou demandas.      | Moderado         | 70%           | Projetar o sistema de forma modular e escalável, com monitoramento de desempenho. |
+| 06 | Falta de suporte técnico imediato                 | Em caso de falhas, pode gerar paradas ou atrasos no funcionamento do sistema.    | Alto             | 10%           | Firmar contratos de suporte técnico especializado com tempo de resposta rápido. |
+| 07 | Mudanças nos requisitos do projeto durante a implementação | Podem causar retrabalho e impacto no cronograma.                               | Baixo            | 10%           | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente. |
+| 08 | Problemas na coleta de dados biométricos          | Pode afetar a precisão no reconhecimento e dificultar a identificação correta.   | Alto             | 30%           | Garantir a qualidade do hardware de captura e ajustar o software para lidar com variações nas condições de captura. |
+| 09 | Falta de compatibilidade com outras ferramentas de gestão | Dificulta a integração e o uso eficiente das informações coletadas.              | Moderado         | 10%           | Verificar a compatibilidade do sistema com ferramentas essenciais antes da implementação final. |
+| 10 | Atrasos na implementação do sistema               | Pode comprometer o cronograma geral e a eficácia do projeto.                    | Muito Alto       | 30%           | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.   |
+| 11 | Problemas de saúde                                | Pode causar atrasos e comprometer a qualidade do trabalho.                      | Baixo            | 70%           | Buscar comprometimento e atenção aos prazos estabelecidos para evitar atrasos. |
+| 12 | Falta de comunicação                              | Pode levar a mal-entendidos e erros.                                            | Baixo            | 50%           | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes. |
+| 13 | Distribuição desigual de trabalho                 | Pode causar sobrecarga em alguns membros e inatividade em outros.               | Baixo            | 30%           | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
+| 14 | Falta de comprometimento dos membros do grupo     | Pode resultar em atrasos e baixa qualidade no trabalho.                        | Alto             | 30%           | Estabelecer metas claras e responsáveis para cada membro e promover um ambiente de colaboração. |
+| 15 | Circuito apresentar falhas graves                 | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto       | 70%           | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas. |
+| 16 | Falta de habilidades técnicas em IoT              | Pode impactar o desenvolvimento e a implementação de soluções de IoT.          | Muito Alto       | 10%           | Prover treinamentos e capacitações contínuas sobre tecnologias de IoT.        |
+
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro acima, a matriz está dividida em "Ameaças", onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Foi realizado também, no Quadro X, uma legenda para a matriz indicando a oportunidades do projeto:
+
+<div align="center">
+<sub>Quadro X - Matriz de oportunidades detalhada em forma de quadro</sub>
+</div>
+
+| #  | Oportunidades                         | Análise da Oportunidade                                                  | Nível de Oportunidade | Probabilidade de acontecer | Plano de Ação                                                                 |
+|----|---------------------------------------|--------------------------------------------------------------------------|-----------------------|---------------|------------------------------------------------------------------------------|
+| 01 | Automatização do controle de acesso    | Melhoraria a eficiência na entrada e saída de alunos e colaboradores.     | Alto                  | 90%           | Implementar um sistema automatizado com integração ao Google Workspace para agilizar o controle. |
+| 02 | Integração com outros sistemas do Google Workspace | Poderia centralizar informações e melhorar a gestão do tempo.              | Alto                  | 30%           | Explorar a integração com calendários e e-mails para um controle de frequência mais robusto. |
+| 03 | Coleta de dados biométricos            | Permite análises preditivas sobre a frequência e padrões de entrada.      | Moderado              | 70%           | Criar algoritmos que utilizem os dados biométricos para relatórios preditivos. |
+| 04 | Expansão do sistema para outras unidades | Possibilidade de replicar o sistema em outros espaços do Instituto Apontar. | Alto                  | 70%           | Desenvolver uma versão escalável do sistema para ser aplicada em múltiplos locais. |
+| 05 | Criação de um histórico de frequência  | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo. | Alto                  | 50%           | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento. |
+| 06 | Melhoria da segurança de dados         | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | 70%           | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade. |
+| 07 | Uso dos dados para melhoria contínua   | Análises de dados podem identificar falhas no processo e gerar melhorias. | Moderado              | 50%           | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema. |
+
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Da mesma maneira do quadro de riscos, a seção "Oportunidades" apresenta aspectos positivos que podem ser explorados ao longo do projeto. Cada oportunidade é analisada de acordo com seu possível impacto no projeto, com a coluna "Análise da Oportunidade" destacando os benefícios que podem ser obtidos. A coluna "Nível de Oportunidade" avalia a relevância e o potencial de retorno de cada uma, enquanto a coluna "Plano de Ação" sugere medidas para melhorar essas oportunidades e integrá-las ao projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este formato estruturado facilita a identificação e o gerenciamento proativo dos riscos, assegurando que as medidas adequadas sejam tomadas para minimizar impactos negativos e maximizar a probabilidade de sucesso do projeto. A implementação bem-sucedida da Matriz de Risco ajuda a manter o projeto no caminho certo, contribuindo para a entrega dentro dos prazos e a satisfação das partes interessadas.
+
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
@@ -241,14 +336,18 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 | **ID** | **Requisito Funcional**|**Descrição** | **Regra de negócio** |
 |---------|---------------|----------------------|-------------|
-| RF01   |Cadastro de dados biométricos| O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados é feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
-| RF02   |Coleta de dados biométricos| O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico. | A coleta de dados será feita apenas quando o usuário tentar acessar áreas restritas da instituição. |
-| RF03   |Conexão interna|O sistema deve ser capaz de se conectar a uma rede WiFi para transmissão dos dados para um servidor geral. | O dispositivo deve conseguir se conectar a uma rede escolhida pelo colaborador. |
-| RF04   |Identificação do usuário| Cada usuário precisa ser identificado de uma forma única através de uma chave de identificação fornecida a partir da leitura dos dados biométricos. | A chave precisa ser única e inalterável. |
-| RF05   |Armazenamento de dados| Os dados de horário de entrada e saída, juntamente com o nome do usuário, deverão ser salvos em planilha Google. | A planilha precisa ser atualizada automaticamente a cada vez que um usuário coloque a digital. |
-| RF06   |Acesso aos dados| O colaborador deve conseguir acessar uma planilha Google que terá todos os dados coletados anteriormente, juntamente com horários de saída e chegada. | O acesso à planilha Google será restrito apenas a colaboradores autorizados. |
+| RF01   |Cadastro de dados biométricos| O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados deve ser feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
+| RF02   |Coleta de dados biométricos| O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e verificar a sua identidade. | A verificação deve acontecer apenas dentro das áreas restritas da instituição |
+|RF03|Feedback visual|O sistema deve ser capaz de acender uma luz quando o usuário colocar o dedo no leitor biométrico|A luz deve ser verde para indicar sucesso na leitura e vermelho para erro.|
+|RF04|Feedback sonoro|O sistema deve ser capaz de emitir um som quando o usuário colocar o dedo no leitor biométrico|O som deve ser curto para sucesso e com dois bipes para erro.|
+|RF05|Marcação de ponto|O sistema deve ser capaz de realizar o ponto do funcionário quando ele colocar o dedo no leitor biométrico|O ponto deve ser registrado automaticamente no sistema quando o usuário for identificado|
+| RF06   |Acesso aos dados dos alunos|O sistema deve ser capaz de gerar uma listagem dos dados de identificação, entrada e saída dos usuarios. | Os dados deverão ser mostrados em uma planilha google|
+| RF07   |Acesso aos dados dos funcionários|O sistema deve ser capaz de gerar uma listagem dos horários de pontos dos funcionários. | Os dados deverão ser mostrados em uma planilha google|
 
-&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e conseguem gerir o projeto visando cumprir cada uma delas. Neste caso, existem 6 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, a conexão Wifi, a identificação do usuário e o armazenamento dos dados desse usuário e, por fim, o acesso a esses dados por meio de alguma planilha. Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitos de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como o colaborador escolher a rede WiFi que desejar. Dessa maneira, conclui-se o planejamento dos requisitos funcionais.
+
+&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha. 
+
+&nbsp;&nbsp;&nbsp;Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitos de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como a cor dos leds no feedback visual. Dessa maneira, conclui-se o planejamento dos requisitos funcionais.
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
@@ -358,6 +457,8 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [^1]: Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
 [^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
+
+[^X]: JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
 
 [^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
