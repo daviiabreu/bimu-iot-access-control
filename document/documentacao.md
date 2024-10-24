@@ -66,7 +66,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 &nbsp;&nbsp;&nbsp;O modelo de negócio do Instituto Apontar é baseado em uma estrutura sem fins lucrativos, sustentada por doações diretas, incentivos fiscais como a Lei Rouanet, e parcerias estratégicas com escolas públicas e privadas. Além disso, o instituto se beneficia de trabalho voluntário e serviços pro bono que ajudam a manter a operação eficiente e acessível para os alunos. Com foco em impacto social, o Instituto Apontar desenvolve soluções educacionais que vão além do currículo tradicional, integrando tecnologia em seus processos internos, como o sistema de controle de acesso automatizado, que será implementado em breve. Este modelo permite ao instituto adaptar-se rapidamente às necessidades dos alunos, enquanto mantém a sustentabilidade de suas operações através de um fluxo constante de apoio financeiro e parcerias.
 
-&nbsp;&nbsp;&nbsp;As tendências no setor de educação para jovens superdotados estão cada vez mais focadas na personalização do ensino e na integração de tecnologias inovadoras. A automação de processos, como o uso de reconhecimento facial para monitoramento de frequência, é uma das soluções que está sendo amplamente adotada por instituições educacionais. Além disso, o desenvolvimento de habilidades socioemocionais tem ganhado destaque como uma ferramenta importante para o sucesso acadêmico e pessoal desses jovens. A educação híbrida, que combina métodos de ensino presencial e remoto, também é uma tendência em crescimento, permitindo que instituições como o Instituto Apontar adaptem seus programas às necessidades individuais de cada aluno. Com essas tendências, o instituto está bem posicionado para continuar oferecendo soluções educacionais inovadoras e de alto impacto.
+&nbsp;&nbsp;&nbsp;As tendências no setor de educação para jovens superdotados estão cada vez mais focadas na personalização do ensino e na integração de tecnologias inovadoras. A automação de processos, como o uso de reconhecimento facial para monitoramento de frequência, é uma das soluções que está sendo amplamente adotada por instituições educacionais. Além disso, o desenvolvimento de habilidades socioemocionais tem ganhado destaque como uma ferramenta importante para o sucesso acadêmico e pessoal desses jovens. A educação híbrida, que combina métodos de ensino presencial e remoto, também é uma tendência em crescimento, permitindo que instituições como o Instituto Apontar adaptem seus programas às necessidades individuais de cada aluno. Com essas tendências, o instituto está bem posicionado para continuar oferecendo soluções educacionais inovadoras e de alto impacto. [[X]](#6-referências)
 
 &nbsp;&nbsp;&nbsp;Em um mercado especializado, o Instituto Apontar se consolida como uma referência no desenvolvimento de jovens com altas habilidades, especialmente aqueles de baixa renda. Ao adotar um modelo de negócio flexível, sustentado por doações e parcerias, e ao incorporar tendências tecnológicas e educacionais emergentes, o instituto não só acompanha as demandas do setor, como também lidera iniciativas inovadoras que transformam a vida de seus alunos. Dessa forma, o Instituto Apontar reafirma seu compromisso com a inclusão e o desenvolvimento de jovens superdotados, oferecendo soluções que promovem tanto o desenvolvimento acadêmico quanto o pessoal.
 
@@ -85,9 +85,8 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 **Forças ( _Strengths_ ):**
 
 - **Foco em jovens superdotados e de baixa renda** : O Instituto Apontar se especializa no atendimento de um público altamente específico e vulnerável — jovens com altas habilidades oriundos de famílias de baixa renda. Este nicho de atuação diferencia o instituto de outras organizações educacionais, ao mesmo tempo em que agrega valor social significativo.
-- **Impacto social expressivo** : O Instituto já impactou mais de 60.000 jovens e suas famílias, mostrando uma capacidade robusta de transformar vidas e gerar resultados positivos, não apenas no âmbito acadêmico, mas também no desenvolvimento socioemocional dos alunos.
+- **Impacto social expressivo** : O Instituto já impactou mais de 60.000 jovens e suas famílias, mostrando uma capacidade robusta de transformar vidas e gerar resultados positivos, não apenas no âmbito acadêmico, mas também no desenvolvimento socioemocional dos alunos. [[X]](#6-referências)
 - **Fortes parcerias e rede de apoio** : O Instituto conta com parcerias estratégicas com escolas públicas, além de ser apoiado por doações de empresas e voluntários, o que proporciona uma base financeira sólida para sustentar suas operações e expandir suas atividades.
-- **Uso de tecnologia para melhoria de gestão** : O Instituto está adotando tecnologias como reconhecimento facial para o controle de acesso e frequência, mostrando-se uma organização moderna e preparada para utilizar a inovação em favor de sua eficiência operacional.
 
 **Fraquezas ( _Weaknesses_ ):**
 
@@ -97,8 +96,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 **Oportunidades ( _Opportunities_ ):**
 
-- **Expansão de parcerias com o setor privado** : O Instituto pode ampliar suas parcerias com empresas privadas que buscam associar sua marca a projetos sociais com grande impacto. Esse tipo de colaboração pode gerar novas oportunidades de financiamento e visibilidade.
-- **Adoção crescente de tecnologias educacionais** : A tecnologia, como o reconhecimento facial e o aprendizado adaptativo, oferece oportunidades para o Instituto melhorar a qualidade de seus programas e automatizar processos, tornando sua gestão mais eficiente.
+- **Adoção crescente de tecnologias educacionais** : A tecnologia, como o aprendizado adaptativo, oferece oportunidades para o Instituto melhorar a qualidade de seus programas e automatizar processos, tornando sua gestão mais eficiente.
 - **Crescimento da conscientização sobre educação inclusiva** : O aumento da conscientização global sobre a necessidade de inclusão de jovens com superdotação no sistema educacional cria uma demanda crescente por programas como os oferecidos pelo Instituto Apontar. Essa tendência pode abrir novas portas para colaborações com governos e organizações internacionais.
 
 **Ameaças ( _Threats_ ):**
@@ -117,7 +115,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
 
-3.1.3.4 Quais os benefícios trazidos pela solução proposta
+#### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 
@@ -185,7 +183,6 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 &nbsp;&nbsp;&nbsp;Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
 - **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica**: A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
-
 - **Modelo de controle do ponto dos funcionários**: Além de coletar os dados, o modelo desenvolvido deve ser capaz de substituir o método utilizado pelos funcionários para bater o ponto, tendo agora uma opção mais tecnológica e prática.
 
 &nbsp;&nbsp;&nbsp; Dessa forma, com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos na instituição, além de trazer uma nova forma de registro de pontos dos funcionários. Com essa solução, o parceiro terá um avanço nos métodos de coleta de dados, diminuindo a carga de trabalho humana e aumentando o nível de precisão das informações obtidas. Por fim, o instituto se tornará mais sustentável e terá a opção de aumentar o escopo do projeto, ampliando cada vez mais o nível de tecnologia dentro dos seus prédios.
@@ -507,8 +504,10 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 ‌[^X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
 
-[^1]: Instituto Apontar. Disponível em: [https://institutoapontar.org.br/](https://institutoapontar.org.br/). Acesso em: 16 out. 2024.
-[^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
-[^X]:
-    JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: [https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o](https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o). Acesso em: 20 out. 2024.
-    [^X] Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+‌[^X] EDUCAÇÃO, E. **O impacto da tecnologia na educação: tendências e perspectivas** . Disponível em: [https://escolaeducacao.com.br/o-impacto-da-tecnologia-na-educacao-tendencias-e-perspectivas/#google_vignette](https://escolaeducacao.com.br/o-impacto-da-tecnologia-na-educacao-tendencias-e-perspectivas/#google_vignette). Acesso em: 24 out. 2024.
+
+[^X] REDAÇÃO CONNECT. **5 tendências para a educação em 2023** . Disponível em: [https://www.connectescolas.com.br/blog/5-tendencias-para-a-educacao-em-2023](https://www.connectescolas.com.br/blog/5-tendencias-para-a-educacao-em-2023). Acesso em: 24 out. 2024.
+
+[^X] **Instituto Apontar** . Disponível em: [https://institutoapontar.org.br/](https://institutoapontar.org.br/). Acesso em: 24 out. 2024.
+
+‌
