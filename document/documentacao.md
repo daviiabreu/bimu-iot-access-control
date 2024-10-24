@@ -306,11 +306,61 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 ### 3.2.1. Personas (sprint 1)	
 
-_Coloque aqui suas Personas:_
-- _Representação fictícia do público-alvo._
-- _Baseada em dados reais e pesquisas._
-- _Humaniza o público, facilitando decisões centradas no usuário._
-- _Trabalhar na criação de pelo menos uma Persona_
+&nbsp;&nbsp;&nbsp;Uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta essencial para que as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico. [3.2.1.1]. 
+
+&nbsp;&nbsp;&nbsp;Tendo isso em vista, o projeto aqui citado foi desenvolvido com base nas personas criadas abaixo:
+
+<div align="center" width="100%">
+
+<sub>Figura X - Persona principal.</sub>
+<br>
+<br>
+<img src="../assets/secao_1/persona1.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;O Antonio é o analista de dados do Instituto Apontar, dessa forma, ele é o responsável pela análise de dados tanto dos alunos quanto dos funcionários da instituição. Por esse motivo, o Antonio é a persona principal, uma vez que o projeto busca auxiliar o monitoramento dos dados, que é o trabalho realizado por ele. O Antonio tem 42 anos de idade, nasceu na Tijuca-RJ e se interessou pelo Instituto Apontar justamente por ter um filho com TEA (Transtorno do Espectro Autista), e ao pesquisar sobre instituições que auxiliam crianças neuro divergentes, encontrou a instituição.
+
+&nbsp;&nbsp;&nbsp;Um grande problema enfrentado pelo Antonio é a marcação de presença de alunos do Instituto Apontar. Ele recebe uma lista no papel dos professores e é o responsável por transferir todos os dados para uma planilha. Com a solução proposta, o Antonio não precisará mais fazer isso manualmente, uma vez que será feito automaticamente no leitor biométrico. Com isso, o Antonio conseguirá gastar mais tempo em outras atividades, como a análise e envio dos dados.
+
+<div align="center" width="100%">
+
+<sub>Figura X - Persona Secundária.</sub>
+<br>
+<br>
+<img src="../assets/secao_1/persona2.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;A Mariana Souza é uma estudante do Instituto Apontar. Ela é uma aluna muito esforçada que recentemente foi diagnosticada com altas habilidades. Sua principal dor é o tempo de espera para acessar o prédio do instituto, uma vez que a liberação é feita através de algum funcionário da instituição. Com a solução, a identificação será feita automaticamente, agilizando o processo de liberação das portas.
+
+&nbsp;&nbsp;&nbsp;Sabendo que a solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, a Mariana está diretamente ligada à solução, mesmo que não tenha um benefício direto. Por isso, ela é a persona secundária do projeto.
+
+<div align="center" width="100%">
+
+<sub>Figura X - Persona Terceária.</sub>
+<br>
+<br>
+<img src="../assets/secao_1/persona3.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;A Laura é uma professora do Instituto Apontar que é apaixonada por física. Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
+
+&nbsp;&nbsp;&nbsp;A solução final busca aumentar a quantidade de dados sobre a frequência dos alunos,e como uma meta secundária, a marcação do ponto do funcionário. Dessa forma, a Laura faz parte da solução, mas ela não é englobada no objetivo principal, por esse motivo, ela é uma persona terceária.
+
+&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas acima, é possível entender como as pessoas que serão impactadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
+
+
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
