@@ -322,13 +322,19 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 </div>
 
-&nbsp;&nbsp;&nbsp;O Antonio é o analista de dados do Instituto Apontar, dessa forma, ele é o responsável pela análise de dados tanto dos alunos quanto dos funcionários da instituição. Por esse motivo, o Antonio é a persona principal, uma vez que o projeto busca auxiliar o monitoramento dos dados, que é o trabalho realizado por ele. O Antonio tem 42 anos de idade, nasceu na Tijuca-RJ e se interessou pelo Instituto Apontar justamente por ter um filho com TEA (Transtorno do Espectro Autista), e ao pesquisar sobre instituições que auxiliam crianças neuro divergentes, encontrou a instituição.
+&nbsp;&nbsp;&nbsp;O Antonio é o analista de dados do Instituto Apontar, dessa forma, ele é o responsável pela análise de dados tanto dos alunos quanto dos funcionários da instituição. Por esse motivo, o Antonio é a persona principal, uma vez que o projeto busca auxiliar o monitoramento dos dados, que é o trabalho realizado por ele. O Antonio tem 42 anos de idade, nasceu na Tijuca-RJ e se interessou pelo Instituto Apontar justamente por ter um filho com TEA (Transtorno do Espectro Autista), e ao pesquisar sobre instituições que auxiliam crianças neurodivergentes, encontrou a instituição.
 
-&nbsp;&nbsp;&nbsp;Um grande problema enfrentado pelo Antonio é a marcação de presença de alunos do Instituto Apontar. Ele recebe uma lista no papel dos professores e é o responsável por transferir todos os dados para uma planilha. Com a solução proposta, o Antonio não precisará mais fazer isso manualmente, uma vez que será feito automaticamente no leitor biométrico. Com isso, o Antonio conseguirá gastar mais tempo em outras atividades, como a análise e envio dos dados.
+* Dores, necessidades e desejos: Um grande problema enfrentado pelo Antonio é a marcação de presença de alunos do Instituto Apontar. Ele recebe uma lista no papel dos professores e é o responsável por transferir todos os dados para uma planilha. Seu principal desejo é não precisar fazer isso manualmente, utilizando alguma tecnologia que reunisse essas informações de forma automática.
+
+* Interesses e hábitos relacionados ao sistema ou produto: A partir da solução a contagem será feita diretamente no leitor biométrico. Com isso, o Antonio conseguirá eliminar essa tarefa e gastar mais tempo em outras atividades, como a análise e envio dos dados. A tecnologia implementada será utilizada todos os dias pelo Antonio, que acompanhará o nível de frequência dos alunos e funcionários.
+
+* Nível de letramento digital: O Antonio é um analista de dados bastante capaz de exercer seu trabalho, ele domina áreas da tecnologia como o Google Excel e sabe algumas linguagens de programação. Por esse motivo, ele terá uma maior facilidade ao se adaptar à solução.
+
+&nbsp;&nbsp;&nbsp;Com isso, as dores do Antonio serão remediadas, ou seja, o trabalho manual de verificação de presença será eliminado, o que trará um tempo maior para o foco em novas atividades. Em suma, a solução não trará complicações ou dificuldades para o Antonio, por mais que ele tenha conhecimento técnico, ele não precisará dele para usar a solução, uma vez que vai receber os dados no mesmo formato antigo.
 
 <div align="center" width="100%">
 
-<sub>Figura X - Persona Secundária.</sub>
+<sub>Figura X - Persona secundária.</sub>
 <br>
 <br>
 <img src="../assets/secao_1/persona2.png">
@@ -338,13 +344,19 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 </div>
 
-&nbsp;&nbsp;&nbsp;A Mariana Souza é uma estudante do Instituto Apontar. Ela é uma aluna muito esforçada que recentemente foi diagnosticada com altas habilidades. Sua principal dor é o tempo de espera para acessar o prédio do instituto, uma vez que a liberação é feita através de algum funcionário da instituição. Com a solução, a identificação será feita automaticamente, agilizando o processo de liberação das portas.
+&nbsp;&nbsp;&nbsp;A Mariana Souza é uma estudante do Instituto Apontar. Ela vive na periferia do Rio de Janeiro com sua mãe e três irmãos. Ela é uma aluna muito esforçada que sofria bullying na escola e recentemente foi diagnosticada com altas habilidades. 
+
+* Dores, necessidades e desejos: Sua principal dor é o tempo de espera para acessar o prédio do instituto, uma vez que a liberação é feita através de algum funcionário da instituição. Por isso, sua principal necessidade é um método mais rápido de liberação na entrada.
+
+* Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a identificação será feita automaticamente pela leitura biométrica, agilizando o processo de liberação das portas. A Mariana utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
+
+* Nível de letramento digital: A Mariana tem um computador e consegue utilizá-lo muito bem, tendo diversos sistemas instalados que a auxilia no seu desempenho escolar. Entretanto, esses conhecimentos não serão necessários para a aluna, visto que a única utilização que ela fará vai ser a verificação da identidade na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
 
 &nbsp;&nbsp;&nbsp;Sabendo que a solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, a Mariana está diretamente ligada à solução, mesmo que não tenha um benefício direto. Por isso, ela é a persona secundária do projeto.
 
 <div align="center" width="100%">
 
-<sub>Figura X - Persona Terceária.</sub>
+<sub>Figura X - Persona terceária.</sub>
 <br>
 <br>
 <img src="../assets/secao_1/persona3.png">
@@ -354,9 +366,17 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 </div>
 
-&nbsp;&nbsp;&nbsp;A Laura é uma professora do Instituto Apontar que é apaixonada por física. Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
+&nbsp;&nbsp;&nbsp;A Laura é uma professora do Instituto Apontar que é apaixonada por física. O seu amor pela física gerou também uma paixão por ensinar. Por isso, fez faculdade de pedagogia e aplicou para uma vaga de professora no Instituto Apontar, onde foi contratada.
 
-&nbsp;&nbsp;&nbsp;A solução final busca aumentar a quantidade de dados sobre a frequência dos alunos,e como uma meta secundária, a marcação do ponto do funcionário. Dessa forma, a Laura faz parte da solução, mas ela não é englobada no objetivo principal, por esse motivo, ela é uma persona terceária.
+Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
+
+* Dores, necessidades e desejos: Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês, que é trabalhoso e chato, além de ser contra o meio ambiente.
+
+* Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a marcação do ponto será feita automaticamente por meio da leitura biométrica, agilizando o processo e diminuindo desperdícios. A Laura utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
+
+* Nível de letramento digital: A Laura é formada e consegue lidar com o básico das tecnologias em geral, ela tem conhecimento intermediário em Word, Excel, PowerPoint e Canvas. Entretanto, esses conhecimentos não serão necessários, visto que a única funcionalidade que ela precisa é colocar sua digital na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
+
+&nbsp;&nbsp;&nbsp;A solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, e como uma meta secundária, a marcação do ponto do funcionário. Dessa forma, a Laura faz parte da solução, mas ela não é englobada no objetivo principal, por esse motivo, ela é uma persona terceária.
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas acima, é possível entender como as pessoas que serão impactadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
