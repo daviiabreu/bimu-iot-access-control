@@ -70,14 +70,14 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 <div align="center">
 <sub>Figura X - Cinco Forças de Porter</sub>
 
-<img src="../assets/negocios/forcas-porter.png" alt="Cinco Forças de Porter">
+<img src="../assets/secao_1/forcas-porter.png" alt="Cinco Forças de Porter">
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Na parte superior esquerda da figura pode-se identificar a primeira força analisada, **ameaça de novos entrantes**, que se refere a possibilidade de novos concorrentes entrarem no mercado e ameaçarem as empresas já estabelecidas, afetando potencialmente a lucratividade, visibilidade, entre outros. Vários fatores podem influenciar essa ameaça, como barreiras de entrada (custos elevados, regulamentações, marcas fortes) e o acesso a canais de distribuição.
+&nbsp;&nbsp;&nbsp;&nbsp;Na parte superior esquerda da figura pode-se identificar a primeira força analisada, **ameaça de novos entrantes**, que se refere à possibilidade de novos concorrentes entrarem no mercado e ameaçarem as empresas já estabelecidas, afetando potencialmente a lucratividade, visibilidade, entre outros. Vários fatores podem influenciar essa ameaça, como barreiras de entrada (custos elevados, regulamentações, marcas fortes) e o acesso a canais de distribuição.
 
-&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, parceiro de projeto, essa força foi considerada com potencial médio. O primeiro fator ponderado na análise foi a credibilidade e reputação da ONG, importantes fatores para atração de recursos, e, por consequência, o seu financiamento, são barreiras consideráveis nesse processo. Porém, por outro, a estruturação de uma ONG é relativamente simples nos termos da lei brasileira, mas requer conhecimento legal e burocrático
+&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, parceiro de projeto, essa força foi considerada com potencial médio. O primeiro fator ponderado na análise foi a credibilidade e reputação da ONG, importantes fatores para atração de recursos, e, por consequência, o seu financiamento, são barreiras consideráveis nesse processo. Porém, por outro lado, a estruturação de uma ONG é relativamente simples nos termos da lei brasileira, mas requer conhecimento legal e burocrático
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ademais, ainda na questão de abertura da ONG, apesar de não ter fins lucrativos, ela é considerada uma OSC (Organização da Sociedade Civil). Partindo desse presuposto, o Brasil ocupa a 138° posição no ranking do Banco Mundial em abertura de empresas, sendo que 48% delas fecha em até cinco anos [[X]](#6-referências), ou seja, existem desafios concretos para se manter no mercado.
 
@@ -117,7 +117,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, nosso projeto entra como um grande diferencial, trazendo tecnologia para o terceiro setor para aprimorar os programas e processos atuais da organização, dessa forma permitindo otimizar a gestão e transparência, através dos dados dos alunos e funcionários sobre entrada, saída e permanência. Isso poderá gerar como resultado final uma melhor captação dos recursos e mais tempo para trabalho sobre a oferta educacional.
 
-### 3.1.2. Análise SWOT (sprint 1)	
+### 3.1.2. Análise SWOT (sprint 1)
 
 _A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
 
