@@ -365,7 +365,9 @@ Para os fins desta Política de Privacidade:
 
 ### 3.2.1. Personas
 
-&nbsp;&nbsp;&nbsp;Uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta essencial para que as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico. 
+&nbsp;&nbsp;&nbsp;Segundo a RD Station [[X]](#6-referências) uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta essencial para que as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico. 
+
+&nbsp;&nbsp;&nbsp;Pensando no projeto, a criação de personas facilita o entendimento da rotina dos alunos e colaboradores do Instituto Apontar. Através delas, são mapeados os principais perfis, como o analista, o aluno e o professor e, com isso, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
 
 &nbsp;&nbsp;&nbsp;Tendo isso em vista, o projeto aqui citado foi desenvolvido com base nas personas criadas abaixo:
 
@@ -453,8 +455,9 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 </div>
 
+&nbsp;&nbsp;&nbsp;A partir da solução desenvolvida
 
-&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão impactadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
+&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
 
@@ -621,4 +624,7 @@ X. STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 m
 ‌X. Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
 
 X. Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+
+X. Persona: o que é e como criar uma para a sua empresa. Disponível em: <https://www.rdstation.com/blog/marketing/persona-o-que-e/>.
+
 
