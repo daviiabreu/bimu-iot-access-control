@@ -318,7 +318,7 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 <img src="../assets/secao_1/persona1.png">
 <br>
 <br>
-<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 
@@ -340,7 +340,7 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 <img src="../assets/secao_1/persona2.png">
 <br>
 <br>
-<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 
@@ -362,13 +362,13 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 <img src="../assets/secao_1/persona3.png">
 <br>
 <br>
-<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 
 &nbsp;&nbsp;&nbsp;A Laura é uma professora do Instituto Apontar que é apaixonada por física. O seu amor pela física gerou também uma paixão por ensinar. Por isso, fez faculdade de pedagogia e aplicou para uma vaga de professora no Instituto Apontar, onde foi contratada.
 
-Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
+&nbsp;&nbsp;&nbsp;Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
 
 * Dores, necessidades e desejos: Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês, que é trabalhoso e chato, além de ser contra o meio ambiente.
 
@@ -376,11 +376,26 @@ Sua principal dor é o formato atual utilizado para bater o ponto, que é marcad
 
 * Nível de letramento digital: A Laura é formada e consegue lidar com o básico das tecnologias em geral, ela tem conhecimento intermediário em Word, Excel, PowerPoint e Canvas. Entretanto, esses conhecimentos não serão necessários, visto que a única funcionalidade que ela precisa é colocar sua digital na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
 
+Para melhor visualização das personas, clique [aqui](https://www.canva.com/design/DAGUOgtY9Q0/UD8wSyc_wDAgJPwgyF6eXg/edit?utm_content=DAGUOgtY9Q0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 &nbsp;&nbsp;&nbsp;A solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, e como uma meta secundária, a marcação do ponto do funcionário. Dessa forma, a Laura faz parte da solução, mas ela não é englobada no objetivo principal, por esse motivo, ela é uma persona terceária.
 
-&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas acima, é possível entender como as pessoas que serão impactadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
+&nbsp;&nbsp;&nbsp;A imagem abaixo demonstra como a solução impacta as personas do projeto.
+
+<div align="center" width="100%">
+
+<sub>Figura X - Impacto da solução.</sub>
+<br>
+<br>
+<img src="../assets/secao_1/personasESP.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
+
+</div>
 
 
+&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão impactadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
