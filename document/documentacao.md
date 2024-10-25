@@ -592,17 +592,17 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 ## `<a name="c6"></a>`6. Referências
 
-1. Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
+[1] Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
-2. INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
+[2] INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
-X. JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
+[X] JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
 
-X. STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+[X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
-‌X. Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
+[‌X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
 
-X. Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+[X] Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
 
 [x] CASAROTTO, C. As 5 forças de Porter: o que são, para que servem e como aplicar? Rock Content, 11 dez. 2020. Acesso em: 17 out. 2024.
 
