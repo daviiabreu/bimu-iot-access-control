@@ -482,6 +482,8 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, LEDs e sensores, integrados a uma placa de desenvolvimento ESP32. 
 
+&nbsp;&nbsp;&nbsp;&nbsp;O Wokwi [[X]](#6-referências) é um simulador de eletrônica online que pode ser utilizado para simular arduíno, ESP32 e várias outras placas. Utilizando o simulador de ESP32 desse site, construiu-se o protótipo a seguir:
+
 [Clique aqui para acessar a simulação](https://wokwi.com/projects/412756928914677761)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A seguir, registramos diversas situações de teste, incluindo diferentes interações de entrada (como o pressionar de botões) e as respostas de saída (como o acionamento de LEDs) geradas pelo sistema no simulador. Esses testes foram projetados para garantir que o sistema responda corretamente a diferentes cenários, abrangendo tanto casos de sucesso quanto possíveis falhas.
@@ -494,10 +496,22 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 | :---: | -------------------------------- | ------------------------- | ---------------------- | ----------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |  01   | Registro de Ponto                | Botão Azul                | Pressionado            | LED Azul                | Aceso                       | Quando o botão azul é pressionado, o sistema registra o ponto e o LED azul acende para indicar sucesso.3.4.2. Protótipo Físico do Projeto (offline) (sprint 2) |
 |  02   | Validação de Biometria (Sucesso) | Botão Verde               | Pressionado            | LED Verde               | Aceso                       | Quando o botão verde é pressionado, o sistema indica sucesso na validação da biometria e o LED verde acende.                                                   |
-|  03   | Validação de Biometria (Falha)   | Botão Vermelho            | Pressionado            | LED Vermelho            | Aceso                       | Quando o botão vermelho é pressionado, o sistema indica falha na biometria e o LED vermelho acende                                                             |
+|  03   | Validação de Biometria (Falha)   | Botão Vermelho da direita          | Pressionado            | LED Vermelho            | Aceso                       | Quando o botão vermelho é pressionado, o sistema indica falha na biometria e o LED vermelho acende                                                             |
 |  04   | Processamento                    | -                         | -                      | LED Amarelo             | Aceso durante processamento | O LED amarelo acende enquanto o sistema está processando uma operação (registro de ponto, biometria, RFID).                                                    |
 |  05   | Validação RFID (Sucesso)         | Botão Amarelo             | Pressionado            | LED Verde               | Aceso                       | Quando o botão amarelo é pressionado, o sistema lê o RFID com sucesso e o LED verde acende.                                                                    |
-|  06   | Validação RFID (Falha)           | Botão Vermelho            | Pressionado            | LED Vermelho            | Aceso                       | Se a leitura do RFID falhar, ao pressionar o botão, o LED vermelho acende para indicar falha.                                                                  |
+|  06   | Validação RFID (Falha)           | Botão Vermelho da esquerda           | Pressionado            | LED Vermelho            | Aceso                       | Se a leitura do RFID falhar, ao pressionar o botão, o LED vermelho acende para indicar falha.                                                                  |
+
+&nbsp;&nbsp;&nbsp;&nbsp;O circuíto abaixo foi desenvolvido com o objetivo de simular todas as interações com o usuário e entender como o sistema pode funcionar positivamente ou negativamente. A partir disso, correções e melhorias são apliacadas.
+
+<div align="center">
+<sub>Figura X - Circuíto</sub>
+<br>
+<br>
+<img src="../assets/secao_3/circuito.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 1: Seu objetivo principal é registrar o ponto dos funcionários a partir da leitura biométrica e identificação do usuário. Dessa forma, quando um funcionário insere seu dedo no leitor biométrico, o sistema deve verificar o dado recebido e validar no sistema de pontos. Na simulação, o pressionamento do botão azul simula o dedo no leitor digital e o led azul aceso simula o sucesso no salvamento dos dados de ponto do funcionário.
 
@@ -553,7 +567,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 5</sub>
 <br>
 <br>
-<img src="../assets/secao_3/casoTeste2.png" width="100%">
+<img src="../assets/secao_3/casoTeste5.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -565,13 +579,13 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 6</sub>
 <br>
 <br>
-<img src="../assets/secao_3/casoTeste3.png" width="100%">
+<img src="../assets/secao_3/casoTeste6.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Toda a simulação foi realizada de forma online no wokwi.com e foram utilizados os seguintes componentes:
+&nbsp;&nbsp;&nbsp;&nbsp;Para realização da simulação foram utilizados os seguintes componentes:
 
 * **LCD:** Para mostrar ao usuário uma mensagem positiva caso ele seja identificado ou uma negativa, caso não esteja cadastrado no sistema
 
@@ -639,5 +653,7 @@ X. STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 m
 
 ‌X. Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
 
-X. Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+X. Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>. Acesso em: 25 out. 2024.
+
+X. Bem vindo ao Wokwi! | Wokwi Docs. Disponível em: <https://docs.wokwi.com/pt-BR/>. Acesso em: 25 out. 2024.
 
