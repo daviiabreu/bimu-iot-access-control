@@ -98,7 +98,28 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 - **Registro de horas dos colaboradores:** De maneira semelhante ao quê ocorre com os estudantes, os momentos de entrada e saída dos colaboradores do instituto também serão registrados, permitindo, desta vez, que seja realizado o controle de horas de trabalho para remuneração.
 
 #### 3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-	
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda durante o processo de desenvolvimento, serão adotados critérios para avaliar a eficácia da solução em atender aos requisitos do parceiro, tanto quando se trata de experiência do usuário quanto quando pensamos em questões técnicas associadas (como efetividade no armazenamento de informações, segurança na transmissão de dados). Nesse sentido, no Quadro X estão dispostas alguns dos critérios de sucesso de trechos da solução e a forma como avaliaremos a eficiência desses componentes da solução em contribuir para a resolução da questão apresentada pelo parceiro. No quadro, a coluna "Componente da solução" diz respeito à um processo, componente físico ou conjunto de processos/componentes que cumprem uma função específica dentro do sistema como um todo. A coluna "Critério de sucesso" indica o critério adotado para que seja considerado um sucesso, enquanto a "Métrica de avaliação" indica métricas ou critérios extras para mensurar a efetividade da solução. Quanto mais métricas de avaliação forem alcançadas, de maneira qualitativa, mas efetiva a solução pode ser considerada. Sendo assim, a seguir, quadro com critérios de sucesso dos componentes da solução:
+
+<div align="center">
+<sup>Quadro X - Critérios de sucesso para os componentes da solução</sup>
+
+
+Componente da solução | Critério de sucesso | Métrica de avaliação
+:---: | :---: | :---
+Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos individuos no momento do cadastro, guardando-as de maneira segura | - O leitor deve ser capaz ler e codificar a impressão digital do usuário <br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação
+Sistema de feedback ao usuário | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura <br> - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital <br> - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita
+Registro de horários | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo | - O sistema deve determinar o horário da leitura da impressão digital <br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura
+Sistema de aviso de erro | O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação | - Sistema é capaz de enviar aviso para equipe técnica relatando a tentativa de entrada 
+Liberação de acesso | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores) | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto <br> - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar <br> - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado
+Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto <br> - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações <br> - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas 
+
+
+<sup>Fonte: Material produzido pelos grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por meio desses critérios, a equipe de trabalho poderá desenvolver a solução objetivando a criação de uma solução capaz de atender aos requisitos do parceiro ao mesmo tempo que é capaz de averiguar seu progresso em termos de critérios atingidos.
+
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
 _O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
