@@ -2,9 +2,7 @@
 
 ## ESP-42
 
-### Estelar
-
-#### Davi Abreu, Davi Basã, Filipe Zillo, Leonardo Ogata, Marco Ruas, Rafael Barbosa, Wildisley Filho
+#### Davi Abreu, Davi Basã, Filipe Zillo, Leonardo Ogata, Marco Ruas, Rafael Barbosa, Wildisley Filho.
 
 <img src="../assets/inteli.png">
 
@@ -168,19 +166,67 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - **Concorrência por doações** : Com o aumento do número de ONGs e projetos sociais disputando recursos e atenção de doadores, o Instituto Apontar precisa constantemente justificar seu impacto e importância para se manter competitivo no setor de captação de recursos.
 - **Crises econômicas** : Em tempos de recessão econômica, as doações tendem a diminuir, o que pode impactar diretamente a capacidade de financiamento do Instituto. Empresas e indivíduos podem reduzir suas contribuições para projetos sociais durante crises financeiras, o que representa uma ameaça constante à saúde financeira da ONG.
 
+### 3.1.3. Descrição da Solução a ser Desenvolvida	
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida
+#### 3.1.3.1. Qual é o problema a ser resolvido
 
-#### 3.1.3.1 Qual é o problema a ser resolvido
+&nbsp;&nbsp;&nbsp;&nbsp;Como introduzido na [Seção 1.1.](#11-objetivos), o Instituto Apontar, parceiro de projeto, apresenta dificuldades no controle de entrada na sua sede. Atualmente, o controle da entrada e permanência de pessoas ocorre de maneira manual, no qual, colaboradores do instituto registram apenas a presença dos alunos nas aulas do instituto, não havendo controle de entradas ou das pessoas presentes na sede.[[2]](#6-referências)
 
-#### 3.1.3.2 Qual a solução proposta (visão de negócios)
+&nbsp;&nbsp;&nbsp;&nbsp;A priori, uma consequência negativa para os estudantes que frequentam o espaço é a dificuldade na gestão de suas atividades. No Instituto Apontar, os alunos possuem planos de desenvolvimento individual, com aulas e atividades que devem cumprir. Entretanto, não há a obrigatoriedade de efetuação dessas atividades junto a um professor, com muitos estudantes realizando-as por meio de estudos individuais na sede da organização. Nesse sentido, o controle de presença e entrada pouco integrado acaba por dificultar o acompanhamento, por parte da direção, da execução desse plano de desenvolvimento. Por fim, a incapacidade de determinar onde um determinado estudante está traz preocupações acerca da segurança dos alunos, visto que muitos deles são crianças.
 
-#### 3.1.3.3 Como a solução proposta deverá ser utilizada
+&nbsp;&nbsp;&nbsp;&nbsp;Ademais, o controle de entrada pouco preciso acaba por afetar também colaboradores do Instituto. Nesse contexto, a equipe da organização não possui uma maneira automática de contabilizar suas horas de trabalho, com horários de saída e entrada, exigindo que a contagem desse tempo seja feita de maneira individual e sem métodos de comprovação universais.
 
-#### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
+#### 3.1.3.2. Qual a solução proposta (visão de negócios)
+
+&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução consiste em uma solução em IoT para realização do registro de entradas no Instituto, bem como mapear a localização e permanência de pessoas no edifício. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; O sistema se utilizará de coleta de biometria das impressões digitais para validação da identidade dos entrantes, garantindo a segurança dos estudantes e colaboradores do Instituto. Espera-se, também, que por meio desta solução seja possível fazer o controle de horários de entrada e saída de colaboradores da ONG, permitindo a contagem e averiguação do cumprimento de horas de serviço para pagamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a solução também será utilizada para a realização de validação cruzada sobre a presença de estudantes em aula e o cumprimento de atividades propostas. Nesse sentido, ao comparar os dados do sistema de IoT, o registro de presenças realizados pelos professores e o plano de aulas de cada aluno, será possível mensurar o quanto cada estudante está cumprindo desse planejamento. Por meio disso, o instituto poderá acompanhar a eficácia de seus métodos, além de propor alternativas mais eficientes para o desenvolvimento dos seus atendidos.
+
+#### 3.1.3.3. Como a solução proposta deverá ser utilizada
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para o bom aproveitamento e extração das potencialidades do dispositivo IoT e softwares integrados propostos, é necessário que uma série de recomendações e passos sejam seguidos. Nesse sentido, estão destacados, a seguir, alguns deles:
+
+- **Preparação de ambiente:** O dispositivo IoT deve ser posicionado ao lado das portas que dão acesso ao Instituto, devendo ser colocados tanto internamente, quanto no ambiente externo. Cabe lembrar que esse é o dispositivo responsável pela averiguação de identidade e coleta de dados biométricos do usuário.
+- **Cadastramento e primeiro uso:** No primeiro uso do dispositivo, é necessário realizar o cadastro de novos usuários, e, para isso, deve ser feita coleta da biometria das impressões digitais do indivíduo, esse processo garante a segurança do dispositivo. É importante destacar que o cadastramento deve ser feito em cada um dos dispositivos implantados por razões de segurança. Caso algum aluno ou colaborador não possua impressões digitais legíveis para uso na solução, esta etapa pode ser substituída pelo uso de um conjunto de fatores de identificação de identidade, como uso de _tags RFID_ disponibilizadas juntamente com o dispositivo principal.
+- **Uso para abertura de portas e registro de entradas/saídas:** Após o cadastramento, para usar o dispositivo para abrir portas ou para registrar a entrada/saída de indivíduos de determinada parte do Instituto, basta que a digital cadastrada seja posicionada sobre o sensor biométrico. Após a leitura, o acesso pode ser liberado ou pode ser solicitada uma nova tentativa. O horário de entrada/saída é automaticamente registrado e enviado para o banco de dados da solução. Por fim, caso algum aluno ou colaborador não possua impressões digitais legíveis para uso na solução, esta etapa pode ser substituída pelo uso de um conjunto de fatores de identificação de identidade, como uso de _tags RFID_ disponibilizadas juntamente com o dispositivo principal.
+- **Visualização de dados de fluxo de pessoas:** Os dados coletados pelo dispositivo IoT, após serem enviados para o banco de dados da solução, ficam disponíveis e podem ser acessados pela equipe autorizada do Instituto Apontar. Com isso, a equipe fica habilitada a realizar operações para visualização desses dados, além da capacidade de fazer o _download_ dessas informações para outras análises. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ressalta-se que detalhes de uso da solução e do funcionamento de cada uma dessas etapas pode ser encontrados no [Manual de Uso](./outros/placeholder.md).
+
+#### 3.1.3.4. Quais os benefícios trazidos pela solução proposta
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com a implementação da solução IoT e do sistema integrado para armazenamento e análise dos dados, são esperados diversos benefícios, estando alguns destes listados a seguir:
+
+- **Maior controle de entrada:** Com a implementação da solução, o Instituto Apontar será capaz de identificar as pessoas que frequentam seus espaços, permitindo que eles tenham uma gestão precisa de entradas e saídas, aumentando a segurança da sua sede;
+- **Acompanhamento das atividades dos alunos:** Os registros de horários de entrada e saída serão utilizados para traçar a frequência dos estudantes na sede do Instituto, permitindo que as atividades individuais em desenvolvimento pelos alunos sejam contabilizadas e assistidas; e
+- **Registro de horas dos colaboradores:** De maneira semelhante ao quê ocorre com os estudantes, os momentos de entrada e saída dos colaboradores do instituto também serão registrados, permitindo, desta vez, que seja realizado o controle de horas de trabalho para remuneração.
+
 
 #### 3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-	
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda durante o processo de desenvolvimento, serão adotados critérios para avaliar a eficácia da solução em atender aos requisitos do parceiro, tanto quando se trata de experiência do usuário quanto quando pensamos em questões técnicas associadas (como efetividade no armazenamento de informações, segurança na transmissão de dados). Nesse sentido, no Quadro X estão dispostas alguns dos critérios de sucesso de trechos da solução e a forma como avaliaremos a eficiência desses componentes da solução em contribuir para a resolução da questão apresentada pelo parceiro. No quadro, a coluna "Componente da solução" diz respeito a um processo, componente físico ou conjunto de processos/componentes que cumprem uma função específica dentro do sistema como um todo. A coluna "Critério de sucesso" indica o critério adotado para que seja considerado um sucesso, enquanto a "Métrica de avaliação" indica métricas ou critérios extras para mensurar a efetividade da solução. Quanto mais métricas de avaliação forem alcançadas, de maneira qualitativa, mas efetiva a solução pode ser considerada. Sendo assim, a seguir, quadro com critérios de sucesso dos componentes da solução:
+
+<div align="center">
+<sup>Quadro X - Critérios de sucesso para os componentes da solução</sup>
+
+
+Componente da solução | Critério de sucesso | Métrica de avaliação
+:---: | :---: | :---
+Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário <br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação
+Sistema de feedback ao usuário | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura <br> - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital <br> - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita
+Registro de horários | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo | - O sistema deve determinar o horário da leitura da impressão digital <br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura
+Sistema de aviso de erro | O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação | - Sistema é capaz de enviar aviso para a equipe técnica relatando a tentativa de entrada 
+Liberação de acesso | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores) | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto <br> - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar <br> - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado
+Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto <br> - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações <br> - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas 
+
+
+<sup>Fonte: Material produzido pelos grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por meio desses critérios, a equipe de trabalho poderá desenvolver a solução objetivando a criação de uma produto que consegue atender aos requisitos do parceiro ao mesmo tempo que é capaz de averiguar seu progresso em termos de critérios atingidos.
+
 ### 3.1.4. Value Proposition Canvas
 
 &nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[X]](#6-referências) e a [[X]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
@@ -586,11 +632,11 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## `<a name="c5"></a>`5. Conclusões e Recomendações
+## <a name="c5"></a>5. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## `<a name="c6"></a>`6. Referências
+## <a name="c6"></a>6. Referências
 
 [1] Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
