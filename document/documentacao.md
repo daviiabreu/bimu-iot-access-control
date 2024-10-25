@@ -455,7 +455,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 </div>
 
-&nbsp;&nbsp;&nbsp;A partir da solução desenvolvida
+&nbsp;&nbsp;&nbsp;Com da solução desenvolvida, os problemas com a falta de automatização de processos diminuirá, criando maneiras tecnológicas de controle de acesso e ponto de funcoonários e, por consequência, diminuindo o desperdicio. A partir da aplicação, a carga de trabalho será reduzida, aumentando a produtividade em áreas importantes.
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
