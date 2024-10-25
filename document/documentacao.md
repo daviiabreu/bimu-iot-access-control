@@ -482,7 +482,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, LEDs e sensores, integrados a uma placa de desenvolvimento ESP32. 
 
-[Clique aqui para acessar a simulação](https://wokwi.com/projects/412536828054034433)
+[Clique aqui para acessar a simulação](https://wokwi.com/projects/412756928914677761)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A seguir, registramos diversas situações de teste, incluindo diferentes interações de entrada (como o pressionar de botões) e as respostas de saída (como o acionamento de LEDs) geradas pelo sistema no simulador. Esses testes foram projetados para garantir que o sistema responda corretamente a diferentes cenários, abrangendo tanto casos de sucesso quanto possíveis falhas.
 
@@ -505,7 +505,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 1</sub>
 <br>
 <br>
-<img src="../assets/secao_3/CasoTeste1.png" width="100%">
+<img src="../assets/secao_3/casoTeste1.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -517,7 +517,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 2</sub>
 <br>
 <br>
-<img src="../assets/secao_3/CasoTeste2.png" width="100%">
+<img src="../assets/secao_3/casoTeste2.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -529,7 +529,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 3</sub>
 <br>
 <br>
-<img src="../assets/secao_3/CasoTeste3.png" width="100%">
+<img src="../assets/secao_3/casoTeste3.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -541,7 +541,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 4</sub>
 <br>
 <br>
-<img src="../assets/secao_3/CasoTeste4.png" width="100%">
+<img src="../assets/secao_3/casoTeste4.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -553,7 +553,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 5</sub>
 <br>
 <br>
-<img src="../assets/secao_3/CasoTeste2.png" width="100%">
+<img src="../assets/secao_3/casoTeste2.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -565,11 +565,31 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 6</sub>
 <br>
 <br>
-<img src="../assets/secao_3/CasoTeste3.png" width="100%">
+<img src="../assets/secao_3/casoTeste3.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Toda a simulação foi realizada de forma online no wokwi.com e foram utilizados os seguintes componentes:
+
+* **LCD:** Para mostrar ao usuário uma mensagem positiva caso ele seja identificado ou uma negativa, caso não esteja cadastrado no sistema
+
+* **Buzzer:** Para fazer um sinal sonoro de sucesso ou falha, a depender do resultado da identificação
+
+* **Motor Micro Servo:** Para simular a abertura ou fechamento da porta.
+
+* **ESP 32:** Micro controlador para fazer aplicações _IOT_
+
+* **Protoboard:** Para conectar os itens entre si.
+
+* **5 botões:** Para simular o usuário inserindo a digital ou o cartão RFID
+
+* **4 leds:** Para simular o sucesso, a falha ou o processamento de alguma informação.
+
+* **9 resistores:** Para diminuir a intensidade da corrente elétrica.
+
+* **Jumpers:** Para conectar os compeonentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e RFID, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões RFID, oferecendo feedback visual claro por meio dos LEDs. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
