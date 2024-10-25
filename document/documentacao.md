@@ -24,7 +24,6 @@
 
 <br>
 
-
 # <a name="c1"></a>1. Introdução
 
 &nbsp;&nbsp;&nbsp;&nbsp;O presente trabalho tem como objetivo descrever o processo de elaboração do projeto construído pelo Grupo 5 (ESP-42) da Turma 14 do primeiro ano de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/) em parceria com o [Instituto Apontar](https://institutoapontar.org.br/). A parceria de projeto configura-se como parte do sistema de ensino do Inteli, no qual estudantes devem desenvolver projetos que solucionem problemas reais das empresas parceiras enquanto constroem habilidades de gestão de projetos, desenvolvimento de software e liderança através da combinação de teoria e prática ao longo de um período de 10 semanas.
@@ -56,11 +55,12 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida) 
 
-# <a name="c2"></a>2. Metodologia (sprint 3)
+# `<a name="c2"></a>`2. Metodologia (sprint 3)
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
-# <a name="c3"></a>3. Desenvolvimento e Resultados
+
+# `<a name="c3"></a>`3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -480,21 +480,34 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
 
-### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
+### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
 
 _Preencha aqui o link para o protótipo inicial no Wokwi_
 
-_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, LEDs e sensores, integrados a uma placa de desenvolvimento ESP32.
 
-| **#** | **Bloco**                             | **Componente de entrada**    | **Leitura da entrada** | **Componente de saída** | **Leitura da saída**        | **Descrição**                                    |
-| ----- | ------------------------------------- | ---------------------------- | ---------------------- | ----------------------- | --------------------------- | ------------------------------------------------ |
-| 01    | ex. medidor de umidade relativa do ar | ex. “sensor de umidade XPTO” | < 100                  | ex. led amarelo         | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca |
+&nbsp;&nbsp;&nbsp;&nbsp;A seguir, registramos diversas situações de teste, incluindo diferentes interações de entrada (como o pressionar de botões) e as respostas de saída (como o acionamento de LEDs) geradas pelo sistema no simulador. Esses testes foram projetados para garantir que o sistema responda corretamente a diferentes cenários, abrangendo tanto casos de sucesso quanto possíveis falhas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes cobrem várias funcionalidades do protótipo, como o registro de ponto, a validação de biometria e o uso de RFID, sempre considerando tanto o alinhamento técnico quanto a experiência do usuário. A tabela abaixo exemplifica essas interações, seguindo as nomenclaturas já estabelecidas anteriormente. Além disso, figuras do simulador serão utilizadas para ilustrar os testes realizados, destacando o comportamento do protótipo em situações representativas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta fase do projeto serve como base para os testes futuros com o protótipo físico, garantindo que os componentes essenciais estejam operando de acordo com as expectativas antes da construção do hardware real.
+
+| **#** | **Bloco**                        | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída**        | **Descrição**                                                                                                                                                  |
+| :---: | -------------------------------- | ------------------------- | ---------------------- | ----------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  01   | Registro de Ponto                | Botão Azul                | Pressionado            | LED Azul                | Aceso                       | Quando o botão azul é pressionado, o sistema registra o ponto e o LED azul acende para indicar sucesso.3.4.2. Protótipo Físico do Projeto (offline) (sprint 2) |
+|  02   | Validação de Biometria (Sucesso) | Botão Verde               | Pressionado            | LED Verde               | Aceso                       | Quando o botão verde é pressionado, o sistema indica sucesso na validação da biometria e o LED verde acende.                                                   |
+|  03   | Validação de Biometria (Falha)   | Botão Vermelho            | Pressionado            | LED Vermelho            | Aceso                       | Quando o botão vermelho é pressionado, o sistema indica falha na biometria e o LED vermelho acende                                                             |
+|  04   | Processamento                    | -                         | -                      | LED Amarelo             | Aceso durante processamento | O LED amarelo acende enquanto o sistema está processando uma operação (registro de ponto, biometria, RFID).                                                    |
+|  05   | Validação RFID (Sucesso)         | Botão Amarelo             | Pressionado            | LED Verde               | Aceso                       | Quando o botão amarelo é pressionado, o sistema lê o RFID com sucesso e o LED verde acende.                                                                    |
+|  06   | Validação RFID (Falha)           | Botão Vermelho            | Pressionado            | LED Vermelho            | Aceso                       | Se a leitura do RFID falhar, ao pressionar o botão, o LED vermelho acende para indicar falha.                                                                  |
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e RFID, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões RFID, oferecendo feedback visual claro por meio dos LEDs. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
+
+_Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
 | **#** | **Descrição**                                    | **Pré-condição**                  | **Procedimento de teste**                                                                                                 | **Pós-condição/Resultado esperado**                                                                         | **Observações** (opcional) |
 | ----- | ------------------------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------- |
