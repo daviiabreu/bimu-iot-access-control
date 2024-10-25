@@ -478,13 +478,11 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ## 3.4. Resultados
 
-_Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
-
 ### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
 
-_Preencha aqui o link para o protótipo inicial no Wokwi_
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, LEDs e sensores, integrados a uma placa de desenvolvimento ESP32. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, LEDs e sensores, integrados a uma placa de desenvolvimento ESP32.
+[Clique aqui para acessar a simulação](https://wokwi.com/projects/412536828054034433)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A seguir, registramos diversas situações de teste, incluindo diferentes interações de entrada (como o pressionar de botões) e as respostas de saída (como o acionamento de LEDs) geradas pelo sistema no simulador. Esses testes foram projetados para garantir que o sistema responda corretamente a diferentes cenários, abrangendo tanto casos de sucesso quanto possíveis falhas.
 
@@ -500,6 +498,78 @@ _Preencha aqui o link para o protótipo inicial no Wokwi_
 |  04   | Processamento                    | -                         | -                      | LED Amarelo             | Aceso durante processamento | O LED amarelo acende enquanto o sistema está processando uma operação (registro de ponto, biometria, RFID).                                                    |
 |  05   | Validação RFID (Sucesso)         | Botão Amarelo             | Pressionado            | LED Verde               | Aceso                       | Quando o botão amarelo é pressionado, o sistema lê o RFID com sucesso e o LED verde acende.                                                                    |
 |  06   | Validação RFID (Falha)           | Botão Vermelho            | Pressionado            | LED Vermelho            | Aceso                       | Se a leitura do RFID falhar, ao pressionar o botão, o LED vermelho acende para indicar falha.                                                                  |
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 1: Seu objetivo principal é registrar o ponto dos funcionários a partir da leitura biométrica e identificação do usuário. Dessa forma, quando um funcionário insere seu dedo no leitor biométrico, o sistema deve verificar o dado recebido e validar no sistema de pontos. Na simulação, o pressionamento do botão azul simula o dedo no leitor digital e o led azul aceso simula o sucesso no salvamento dos dados de ponto do funcionário.
+
+<div align="center">
+<sub>Figura X - Caso de teste 1</sub>
+<br>
+<br>
+<img src="../assets/secao_3/CasoTeste1.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 2: O objetivo deste teste é entender se a validação da biometria está ocorrendo da maneira correta. Sendo assim, o botão verde simula o leitor digital, que quando é pressionado acende um led verde, indicando o sucesso da validação.
+
+<div align="center">
+<sub>Figura X - Caso de teste 2</sub>
+<br>
+<br>
+<img src="../assets/secao_3/CasoTeste2.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 3: Este teste replica o teste acima. Entretanto, simula um erro de leitura biométrica. Dessa forma, o botão vermelho representa o leitor biométrico e o led vermelho aceso demonstra uma falha ao realizar a leitura.
+
+<div align="center">
+<sub>Figura X - Caso de teste 3</sub>
+<br>
+<br>
+<img src="../assets/secao_3/CasoTeste3.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 4: O led amarelo aceso indica que o sistema está processando algum tipo de informação, seja de RFID, sensor biométrico ou similares.
+
+<div align="center">
+<sub>Figura X - Caso de teste 4</sub>
+<br>
+<br>
+<img src="../assets/secao_3/CasoTeste4.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 5: O aluno impossibilitado de utilizar o acesso por meio de leitura biométrica receberá um cartão com RFID. O botão amarelo simula a passagem do cartão e, ao acender o LED verde, indica que o processo ocorreu exatamente como o planejado, ou seja, o sistema conseguiu ler o cartão RFID.
+
+<div align="center">
+<sub>Figura X - Caso de teste 5</sub>
+<br>
+<br>
+<img src="../assets/secao_3/CasoTeste2.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de teste 6: Este teste replica o teste acima. Entretanto, simula um erro na leitura do cartão. Dessa forma, o botão vermelho representa o leitor RFID e o led vermelho aceso indica uma falha na leitura.
+
+<div align="center">
+<sub>Figura X - Caso de teste 6</sub>
+<br>
+<br>
+<img src="../assets/secao_3/CasoTeste3.png" width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e RFID, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões RFID, oferecendo feedback visual claro por meio dos LEDs. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
