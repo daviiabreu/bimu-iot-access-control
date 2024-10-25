@@ -60,7 +60,7 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
-# `<a name="c3"></a>`3. Desenvolvimento e Resultados
+# <a name="c3"></a>3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -138,17 +138,17 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 <div align="center" width="100%">
 
-`<sub>`Figura X - Canvas de Valor.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_1/canvasValor.jpg">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP 42 (2024).`</sup>`
+<sub>Figura X - Canvas de Valor.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/canvasValor.jpg">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
 
 </div>
 
-### 1 Dores:
+### 1. Dores: 
 
 &nbsp;&nbsp;&nbsp;As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
 
@@ -156,14 +156,14 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 - **Processos pouco objetivos**: A frequência dos alunos é controlada através de chamadas feitas no papel e o ponto dos funcionários também é registrado no papel. Dessa forma, é um processo muito pouco objetivo e suscetível a erros.
 - **Perda frequente de dados**: Pelos processos pouco objetivos, muitos dados acabam sendo perdidos, uma vez que o responsável pode se esquecer de anotar, ou não lembrar onde alguma folha de papel com informações foi guardada.
 
-### 2 Ganhos:
+### 2. Ganhos: 
 
 &nbsp;&nbsp;&nbsp;Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
 
 - **Facilidade e Rapidez na obtenção dos dados**: A partir de uma solução real, os dados de pontos de funcionários e frequência de alunos serão obtidos automaticamente, evitando esforços humanos e diminuindo a quantidade de erros.
 - **Monitoramento Preciso e em Tempo Real**: Todos os dados obtidos serão salvos em tempo real em uma planilha Google, por isso, essas informações estarão disponíveis instantaneamente para colaboradores interessados.
 
-### 3 Tarefas do consumidor:
+### 3. Tarefas do consumidor: 
 
 &nbsp;&nbsp;&nbsp;Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
 
@@ -171,7 +171,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 - **Monitoramento de frequência e tempo passado nos espaços da instituição**: Com os dados obtidos e salvos em uma planilha, o Instituto Apontar conseguirá saber quantas vezes o aluno esteve dentro da instituição em um período de dias a escolha do funcionário, além de medir o tempo passado no prédio em cada um desses dias.
 - **Controle de ponto do funcionário**: A solução também contabilizará e armazenará o ponto dos funcionários.
 
-### 4 Analgésicos:
+### 4. Analgésicos: 
 
 &nbsp;&nbsp;&nbsp;Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
 
@@ -179,7 +179,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 - **Objetividade nos processos de controle**: As frequências dos alunos e pontos dos funcionários que eram feitas no papel agora são realizadas de forma automatizada, tornando os processos de controle mais objetivos.
 - **Armazenamento seguro dos dados**: Por ser 100% de responsabilidade humana, as informações poderiam ser esquecidas ou perdidas. Com a solução, esses dados são armazenados na nuvem de forma automática e sem erros.
 
-### 5 Criadores de ganho:
+### 5. Criadores de ganho: 
 
 &nbsp;&nbsp;&nbsp;Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
 
@@ -187,7 +187,7 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 - **Melhora da Reputação do Instituto**: Empresas mais tecnológicas tendem a ter uma melhor reputação. Os alunos ao verem as soluções implementadas farão o papel de divulgação desse novo ponto forte do instituto, aumentando a sua reputação.
 - **Sustentabilidade**: Com a solução tecnológica, a quantidade de papel utilizada no Instituto Apontar cairá drasticamente, promovendo a sustentabilidade.
 
-### 6 Produtos e Serviços:
+### 6. Produtos e Serviços:
 
 &nbsp;&nbsp;&nbsp;Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
@@ -196,26 +196,37 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 &nbsp;&nbsp;&nbsp; Dessa forma, com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos na instituição, além de trazer uma nova forma de registro de pontos dos funcionários. Com essa solução, o parceiro terá um avanço nos métodos de coleta de dados, diminuindo a carga de trabalho humana e aumentando o nível de precisão das informações obtidas. Por fim, o instituto se tornará mais sustentável e terá a opção de aumentar o escopo do projeto, ampliando cada vez mais o nível de tecnologia dentro dos seus prédios.
 
-### 3.1.5. Matriz de Riscos
+### 3.1.5. Matriz de Riscos	
 
 &nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta usada no processo de desenvolvimento de projetos, que facilita a identificação, análise e priorização de riscos que podem impactar os resultados esperados. No contexto do projeto de controle de acesso e frequência do Instituto Apontar, essa metodologia tem como objetivo antecipar possíveis obstáculos, propondo estratégias que minimizem os impactos negativos e, ao mesmo tempo, explorem oportunidades que possam agregar valor ao projeto. Além disso, sua forte relação com os riscos torna a matriz de risco uma excelente ferramenta para ser utilizada em conjunto com outras análises de cenário, como a [Análise SWOT](https://asana.com/pt/resources/swot-analysis), possibilitando mensurar e explorar mais detalhadamente alguns dos tópicos abordados nessas outras análises [[X]](#6-referências).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ao fornecer uma visão ampla dos riscos, oportunidades e suas possíveis consequências, essa abordagem permite uma gestão mais precisa, auxiliando na tomada de decisões informadas ao longo do ciclo de vida do projeto. Dessa forma, a matriz foi elaborada para garantir que o controle de acesso automatizado, seja implementado de forma segura, eficaz e com potencial de gerar melhorias operacionais.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cada risco identificado é detalhado com uma análise que descreve suas possíveis consequências e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. Os riscos abrangem desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, essa estrutura também oferece a possibilidade de identificar e aproveitar oportunidades de melhoria, tornando a gestão mais eficaz e permitindo ajustes rápidos e informados ao longo do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Cada risco identificado é detalhado com uma análise que descreve suas causas e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. Os riscos abrangem desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, essa estrutura também oferece a possibilidade de identificar e aproveitar oportunidades de melhoria, tornando a gestão mais eficaz e permitindo ajustes rápidos e informados ao longo do projeto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa ferramenta não apenas facilita uma tomada de decisões mais bem fundamentada, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto. A seguir está a matriz de risco desenvolvida para o projeto [em questão](#12-proposta-da-solução) (Figura X), juntamente com uma legenda para sua leitura, exposta no Quadro X:
+&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa ferramenta não apenas facilita uma tomada de decisões mais bem fundamentada, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto. A seguir está a matriz de risco desenvolvida para o [projeto](#12-proposta-da-solução) (Figura X), juntamente com uma legenda para sua leitura, exposta no Quadro X:
 
 <div align="center">
 <sub>Figura X - Matriz de Risco do projeto Estelar</sub>
-<img src="../assets/secao_1/matriz.png" width="100%">
+<br>
+<br>
+<img src="../assets/secao_3/matriz.png" width="100%">
+<br>
+<br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
+<br>
+<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a Matriz de Risco proporciona uma abordagem organizada e proativa para gerenciar os riscos associados ao projeto. Por exemplo, para a ameaça de "Atrasos na implementação do sistema", monitorar o progresso e estabelecer prazos são formas para evitar mal-entendidos e erros, garantindo uma execução mais coordenada e eficiente do projeto. Essas ações ajudam a garantir a execução bem-sucedida do projeto e a satisfação das partes interessadas.
+
+<br>
+<br>
 
 <div align="center">
 <sub>Quadro X - Matriz de risco detalhada em forma de quadro</sub>
+<br>
+<br>
 </div>
 <br>
 
@@ -239,15 +250,22 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 | 16  | Falta de habilidades técnicas em IoT                         | Pode impactar o desenvolvimento e a implementação de soluções de IoT.          | Muito Alto     | 10%                        | Prover treinamentos e capacitações contínuas sobre tecnologias de IoT.                                              |
 
 <div align="center">
+<br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+<br>
+<br>
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro acima, a matriz está dividida em "Ameaças", onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Foi realizado também, no Quadro X, uma legenda para a matriz indicando a oportunidades do projeto:
+<br>
+<br>
 
 <div align="center">
 <sub>Quadro X - Matriz de oportunidades detalhada em forma de quadro</sub>
+<br>
+<br>
 </div>
 
 | #   | Oportunidades                                      | Análise da Oportunidade                                                                 | Nível de Oportunidade | Probabilidade de acontecer | Plano de Ação                                                                                    |
@@ -261,8 +279,11 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 | 07  | Uso dos dados para melhoria contínua               | Análises de dados podem identificar falhas no processo e gerar melhorias.               | Moderado              | 50%                        | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema.            |
 
 <div align="center">
+<br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
+<br>
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Da mesma maneira do quadro de riscos, a seção "Oportunidades" apresenta aspectos positivos que podem ser explorados ao longo do projeto. Cada oportunidade é analisada de acordo com seu possível impacto no projeto, com a coluna "Análise da Oportunidade" destacando os benefícios que podem ser obtidos. A coluna "Nível de Oportunidade" avalia a relevância e o potencial de retorno de cada uma, enquanto a coluna "Plano de Ação" sugere medidas para melhorar essas oportunidades e integrá-las ao projeto.
 
