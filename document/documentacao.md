@@ -25,225 +25,276 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprint 1)
+# <a name="c1"></a>1. Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp;O **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[[1]](#6-referências)
+&nbsp;&nbsp;&nbsp;&nbsp;O presente trabalho tem como objetivo descrever o processo de elaboração do projeto construído pelo Grupo 5 (ESP-42) da Turma 14 do primeiro ano de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/) em parceria com o [Instituto Apontar](https://institutoapontar.org.br/). A parceria de projeto configura-se como parte do sistema de ensino do Inteli, no qual estudantes devem desenvolver projetos que solucionem problemas reais das empresas parceiras enquanto constroem habilidades de gestão de projetos, desenvolvimento de software e liderança através da combinação de teoria e prática ao longo de um período de 10 semanas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro de projeto, o **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[[1]](#6-referências)
 
 ## 1.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede, um prédio de 2 andares localizada na Lapa, bairro na região central do Rio de Janeiro, a qual abriga os setores administrativos da organização e onde são realizadas atividades com estudantes. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, sendo realizado de maneira manual por colaboradores da instituição, ocorrendo de maneira pouco eficiente.
+&nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede que abriga os setores administrativos da organização e onde são realizadas atividades com estudantes, como aulas de reforço ou suplementação escolar, além de espaços para estudos. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, é realizado de maneira manual por colaboradores da instituição. Dessa maneira, o Instituto possui pouco controle sobre as pessoas que estão em suas instalações, o que acaba por afetar a qualidade na prestação de seus serviços de apoio aos estudantes.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, visando melhorar a qualidades dos serviços prestados pela ONG e ter uma visão mais ampla de como ocorrem os fluxos de pessoas dentro do imóvel, tem-se como objetivo automatizar o processo supracitado.[[2]](#6-referências)
+&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, visando melhorar a qualidade dos serviços prestados pela ONG e ter uma visão mais ampla de como ocorrem os fluxos de pessoas dentro do imóvel, tem-se como objetivo automatizar o processo supracitado.[[2]](#6-referências)
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o problema enfrentado pelo parceiro e sobre os objetivos do projeto estão disponíveis na [Seção 3.1.3.1.](#3131-qual-é-o-problema-a-ser-resolvido) 
 
 ## 1.2 Proposta da solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em por meio de uma solução em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
+&nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
+
+Detalhes sobre a proposta de solução para a questão do parceiro estão disponíveis na [Seção 3.1.3.2.](#3132-qual-a-solução-proposta-visão-de-negócios).
 
 ## 1.3 Justificativa
 
 &nbsp;&nbsp;&nbsp;&nbsp;Compreendendo as necessidades do parceiro, a solução tem dois pontos centrais na superação da problemática apresentada, sendo eles o uso de dados biométricos e a geração de dados sobre o fluxo de pessoas no prédio.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A priori, o uso de dados biométricos na solução almeja garantir a veracidade das informações coletadas no momento de registro de novos visitantes, visto a irreprodutibilidade desses dados. Os dados biométricos usados na solução se propõe a ser provenientes da impressão digital dos visitantes. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ademais, a solução busca ainda fornecer informações relevantes sobre como ocorrem os fluxos de pessoas na sede do parceiro, coletando dados sobre o tempo de permanência nas instalações do instituto e a frequência das visitas de cada visitante, armazenando-as para acesso do parceiro.
+&nbsp;&nbsp;&nbsp;&nbsp;A priori, o uso de dados biométricos na solução almeja garantir a veracidade das informações coletadas no momento de registro de novos visitantes, visto a irreprodutibilidade desses dados. Os dados biométricos usados na solução se propõe a ser provenientes da impressão digital dos visitantes. Além disso, a solução busca ainda fornecer informações relevantes sobre como ocorrem os fluxos de pessoas na sede do parceiro, coletando dados sobre o tempo de permanência nas instalações do instituto e a frequência das visitas de cada visitante, armazenando-as para acesso do parceiro.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa maneira, a solução se destaca não só por contribuir para a segurança e controle de fluxo de pessoas nas instalações do parceiro, mas também por permitir a tomada de decisões estratégicas sobre o espaço em questão por meio dos dados gerados e armazenados pelos seus sistemas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida) 
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
-# <a name="c3"></a>3. Desenvolvimento e Resultados 
+# <a name="c3"></a>3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
 _Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
 
-### 3.1.1. Contexto da Indústria (sprint 1)	
+### 3.1.1. Contexto da Indústria (sprint 1)
 
-_O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
+&nbsp;&nbsp;&nbsp;No cenário de educação especializada e apoio a jovens com altas habilidades e superdotação (AH/SD), o Instituto Apontar se destaca como uma organização sem fins lucrativos que tem impactado significativamente a vida de milhares de alunos de baixa renda na cidade do Rio de Janeiro. Especializado no desenvolvimento de habilidades acadêmicas e socioemocionais desses jovens, o instituto utiliza uma abordagem inovadora que combina educação personalizada, acompanhamento psicossocial e programas culturais. Um dos maiores desafios enfrentados atualmente pelo Instituto Apontar é a implementação de um sistema automatizado de controle de acesso baseado em reconhecimento facial, visando melhorar a gestão de presença e otimizar a segurança de suas instalações.
+
+&nbsp;&nbsp;&nbsp;O mercado de educação para jovens superdotados, especialmente para aqueles em situação de vulnerabilidade social, é relativamente pequeno, mas competitivo. Entre os principais concorrentes do Instituto Apontar estão o Instituto Rogério Steinberg (IRS), que oferece apoio acadêmico e social a jovens talentosos, e o Centro para Desenvolvimento do Potencial e Talento (CEDET), que foca no desenvolvimento de programas pedagógicos e psicológicos para crianças superdotadas. Outra organização de destaque é o Instituto Ayrton Senna, que atua em larga escala com o desenvolvimento de habilidades socioemocionais e inclusão social, impactando jovens em várias regiões do país. Essas organizações, embora atuem em áreas semelhantes, se diferenciam em seus enfoques e métodos de atendimento, criando um cenário competitivo que exige inovação constante. No entanto, a maior ameaça não são os outros institutos mas sim os horários das escolas que podem acabar atrapalhando os alunos a participarem das atividades do Instituto Apontar.
+
+&nbsp;&nbsp;&nbsp;O modelo de negócio do Instituto Apontar é baseado em uma estrutura sem fins lucrativos, sustentada por doações diretas, incentivos fiscais como a Lei Rouanet, e parcerias estratégicas com escolas públicas e privadas. Além disso, o instituto se beneficia de trabalho voluntário e serviços pro bono que ajudam a manter a operação eficiente e acessível para os alunos. Com foco em impacto social, o Instituto Apontar desenvolve soluções educacionais que vão além do currículo tradicional, integrando tecnologia em seus processos internos, como o sistema de controle de acesso automatizado, que será implementado em breve. Este modelo permite ao instituto adaptar-se rapidamente às necessidades dos alunos, enquanto mantém a sustentabilidade de suas operações através de um fluxo constante de apoio financeiro e parcerias.
+
+&nbsp;&nbsp;&nbsp;As tendências no setor de educação para jovens superdotados estão cada vez mais focadas na personalização do ensino e na integração de tecnologias inovadoras. A automação de processos, como o uso de reconhecimento facial para monitoramento de frequência, é uma das soluções que está sendo amplamente adotada por instituições educacionais. Além disso, o desenvolvimento de habilidades socioemocionais tem ganhado destaque como uma ferramenta importante para o sucesso acadêmico e pessoal desses jovens. A educação híbrida, que combina métodos de ensino presencial e remoto, também é uma tendência em crescimento, permitindo que instituições como o Instituto Apontar adaptem seus programas às necessidades individuais de cada aluno. Com essas tendências, o instituto está bem posicionado para continuar oferecendo soluções educacionais inovadoras e de alto impacto. [[X]](#6-referências)
+
+&nbsp;&nbsp;&nbsp;Em um mercado especializado, o Instituto Apontar se consolida como uma referência no desenvolvimento de jovens com altas habilidades, especialmente aqueles de baixa renda. Ao adotar um modelo de negócio flexível, sustentado por doações e parcerias, e ao incorporar tendências tecnológicas e educacionais emergentes, o instituto não só acompanha as demandas do setor, como também lidera iniciativas inovadoras que transformam a vida de seus alunos. Dessa forma, o Instituto Apontar reafirma seu compromisso com a inclusão e o desenvolvimento de jovens superdotados, oferecendo soluções que promovem tanto o desenvolvimento acadêmico quanto o pessoal.
+
+### 3.1.2. Análise SWOT
+
+&nbsp;&nbsp;&nbsp;A **Matriz SWOT** (FOFA) é uma ferramenta de análise estratégica que permite a identificação dos pontos fortes ( _Strengths_ ), fraquezas (_Weaknesses_), oportunidades (_Opportunities_) e ameaças (_Threats_) de uma organização. Ao usar essa ferramenta, podemos obter uma visão ampla dos fatores internos e externos que influenciam o desempenho de uma instituição, auxiliando na formulação de estratégias eficazes. A seguir, realizaremos uma análise SWOT do **Instituto Apontar**, destacando seus principais aspectos:
+
+<div align="center">
+<sub>Figura X - Matriz SWOT - Sprint 1</sub> 
 <br>
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
+<img src="../assets/SWOT.png" width="100%">
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
-### 3.1.2. Análise SWOT (sprint 1)	
+**Forças ( _Strengths_ ):**
 
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
+- **Foco em jovens superdotados e de baixa renda** : O Instituto Apontar se especializa no atendimento de um público altamente específico e vulnerável — jovens com altas habilidades oriundos de famílias de baixa renda. Este nicho de atuação diferencia o instituto de outras organizações educacionais, ao mesmo tempo em que agrega valor social significativo.
+- **Impacto social expressivo** : O Instituto já impactou mais de 60.000 jovens e suas famílias, mostrando uma capacidade robusta de transformar vidas e gerar resultados positivos, não apenas no âmbito acadêmico, mas também no desenvolvimento socioemocional dos alunos. [[X]](#6-referências)
+- **Fortes parcerias e rede de apoio** : O Instituto conta com parcerias estratégicas com escolas públicas, além de ser apoiado por doações de empresas e voluntários, o que proporciona uma base financeira sólida para sustentar suas operações e expandir suas atividades.
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
+**Fraquezas ( _Weaknesses_ ):**
 
-#### 3.1.3.1 Qual é o problema a ser resolvido
+- **Dependência de doações e incentivos fiscais** : Grande parte do financiamento do Instituto Apontar depende de doações e incentivos como a Lei Rouanet. Esta dependência pode tornar a instituição vulnerável a flutuações no volume de doações e a mudanças nas políticas de incentivo fiscal.
+- **Capacidade limitada de escala** : Como uma ONG com foco em jovens superdotados e de baixa renda, o instituto enfrenta desafios para escalar suas operações e aumentar o número de alunos atendidos, especialmente devido aos altos custos de programas individualizados.
+- **Falta de diversificação de fontes de receita** : Apesar das parcerias estratégicas, o Instituto depende fortemente de um número limitado de fontes de financiamento, o que pode comprometer sua sustentabilidade em períodos de recessão econômica ou alterações nas políticas governamentais.
 
-#### 3.1.3.2 Qual a solução proposta (visão de negócios)
+**Oportunidades ( _Opportunities_ ):**
 
-#### 3.1.3.3 Como a solução proposta deverá ser utilizada
+- **Adoção crescente de tecnologias educacionais** : A tecnologia, como o aprendizado adaptativo, oferece oportunidades para o Instituto melhorar a qualidade de seus programas e automatizar processos, tornando sua gestão mais eficiente.
+- **Crescimento da conscientização sobre educação inclusiva** : O aumento da conscientização global sobre a necessidade de inclusão de jovens com superdotação no sistema educacional cria uma demanda crescente por programas como os oferecidos pelo Instituto Apontar. Essa tendência pode abrir novas portas para colaborações com governos e organizações internacionais.
 
-#### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 
-#### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
+**Ameaças ( _Threats_ ):**
+
+- **Mudanças nas políticas de incentivo fiscal** : A sustentabilidade financeira do Instituto pode ser ameaçada por alterações em leis como a Lei Rouanet, que afetam diretamente a captação de recursos via incentivos fiscais. A dependência de tais políticas públicas torna a organização vulnerável a instabilidades legislativas.
+- **Concorrência por doações** : Com o aumento do número de ONGs e projetos sociais disputando recursos e atenção de doadores, o Instituto Apontar precisa constantemente justificar seu impacto e importância para se manter competitivo no setor de captação de recursos.
+- **Crises econômicas** : Em tempos de recessão econômica, as doações tendem a diminuir, o que pode impactar diretamente a capacidade de financiamento do Instituto. Empresas e indivíduos podem reduzir suas contribuições para projetos sociais durante crises financeiras, o que representa uma ameaça constante à saúde financeira da ONG.
+
+
+### 3.1.3. Descrição da Solução a ser Desenvolvida 	
+
+#### 3.1.3.1. Qual é o problema a ser resolvido
+
+#### 3.1.3.2. Qual a solução proposta (visão de negócios)
+
+#### 3.1.3.3. Como a solução proposta deverá ser utilizada
+
+#### 3.1.3.4. Quais os benefícios trazidos pela solução proposta
+
+
+#### 3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 	
 ### 3.1.4. Value Proposition Canvas
 
 &nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[X]](#6-referências) e a [[X]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita.
 
-&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). 
+&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente a fim de adequar o projeto às suas necessidades. Nessa etapa, avaliam-se quais as suas dores (Pains), isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que eles adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Customer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, com base nas conclusões sobre o parceiro, deve-se propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services).
 
-&nbsp;&nbsp;&nbsp;Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa. 
+&nbsp;&nbsp;&nbsp;Pensando nos consumidores, os analgésicos representam como a solução aliviará as suas dores, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa.
 
 <div align="center" width="100%">
 
 <sub>Figura X - Canvas de Valor.</sub>
 <br>
 <br>
-<img src="../assets/secao_1/canvasValor.jpg">
+<img src="../assets/secao_3/canvasValor.jpg">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
 
 </div>
 
-### 1 Dores: 
+### 1. Dores: 
 
 &nbsp;&nbsp;&nbsp;As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
 
 - **Falta de controle automatizado nos acessos ao prédio**: O acesso ao prédio é feito através de funcionários que manualmente abrem a porta para os alunos, não tendo o registro de quem está entrando ou saindo da instituição.
-
 - **Processos pouco objetivos**: A frequência dos alunos é controlada através de chamadas feitas no papel e o ponto dos funcionários também é registrado no papel. Dessa forma, é um processo muito pouco objetivo e suscetível a erros.
-
 - **Perda frequente de dados**: Pelos processos pouco objetivos, muitos dados acabam sendo perdidos, uma vez que o responsável pode se esquecer de anotar, ou não lembrar onde alguma folha de papel com informações foi guardada.
 
-### 2 Ganhos: 
+### 2. Ganhos: 
 
 &nbsp;&nbsp;&nbsp;Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
 
 - **Facilidade e Rapidez na obtenção dos dados**: A partir de uma solução real, os dados de pontos de funcionários e frequência de alunos serão obtidos automaticamente, evitando esforços humanos e diminuindo a quantidade de erros.
-
 - **Monitoramento Preciso e em Tempo Real**: Todos os dados obtidos serão salvos em tempo real em uma planilha Google, por isso, essas informações estarão disponíveis instantaneamente para colaboradores interessados.
 
-### 3 Tarefas do consumidor: 
+### 3. Tarefas do consumidor: 
 
 &nbsp;&nbsp;&nbsp;Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
 
 - **Controle de Acesso Simples e Seguro**: Com a impressão digital, os alunos serão identificados já na porta de entrada, evitando a entrada de pessoas não vinculadas a instituição e aumentando a segurança.
-
 - **Monitoramento de frequência e tempo passado nos espaços da instituição**: Com os dados obtidos e salvos em uma planilha, o Instituto Apontar conseguirá saber quantas vezes o aluno esteve dentro da instituição em um período de dias a escolha do funcionário, além de medir o tempo passado no prédio em cada um desses dias.
-
 - **Controle de ponto do funcionário**: A solução também contabilizará e armazenará o ponto dos funcionários.
 
-### 4 Analgésicos: 
+### 4. Analgésicos: 
 
 &nbsp;&nbsp;&nbsp;Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
 
 - **Automação do Registro de Acesso**: A partir da solução, os alunos são identificados e registrados na entrada, aumentando o controle da instituição sobre esses dados e diminuindo a carga de trabalho humana nesses registros.
-
 - **Objetividade nos processos de controle**: As frequências dos alunos e pontos dos funcionários que eram feitas no papel agora são realizadas de forma automatizada, tornando os processos de controle mais objetivos.
-
 - **Armazenamento seguro dos dados**: Por ser 100% de responsabilidade humana, as informações poderiam ser esquecidas ou perdidas. Com a solução, esses dados são armazenados na nuvem de forma automática e sem erros.
 
-### 5 Criadores de ganho: 
+### 5. Criadores de ganho: 
 
 &nbsp;&nbsp;&nbsp;Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
 
 - **Facilidade na escalabilidade do produto**: A solução desenvolvida pode ser facilmente implementada em locais diversos, trazendo a opção de levá-la para outros prédios além do proposto. Além disso, o produto pode ser ampliado, aumentando os tipos de dados que podem ser armazenados ou as suas funcionalidades.
-
 - **Melhora da Reputação do Instituto**: Empresas mais tecnológicas tendem a ter uma melhor reputação. Os alunos ao verem as soluções implementadas farão o papel de divulgação desse novo ponto forte do instituto, aumentando a sua reputação.
-
 - **Sustentabilidade**: Com a solução tecnológica, a quantidade de papel utilizada no Instituto Apontar cairá drasticamente, promovendo a sustentabilidade.
 
-### 6 Produtos e Serviços:
+### 6. Produtos e Serviços:
 
 &nbsp;&nbsp;&nbsp;Essa é o momento de olhar para tudo que foi desenvolvido nesta seção, pensando nas dores, desejos e tarefas do cliente e propor a solução final, que visa resolver todos os problemas citados anteriormente.
 
-- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica**:  A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
-
+- **Modelo de controle de acesso e frequência de alunos aos espaços do Instituto Apontar a partir da leitura biométrica**: A proposta é criar um modelo que consiga controlar o acesso de alunos dentro do Instituto apontar, além de contabilizar questões como o tempo de permanência ou horários de chegada e saída. Tudo isso será implementado a partir da biometria dos usuários.
 - **Modelo de controle do ponto dos funcionários**: Além de coletar os dados, o modelo desenvolvido deve ser capaz de substituir o método utilizado pelos funcionários para bater o ponto, tendo agora uma opção mais tecnológica e prática.
 
 &nbsp;&nbsp;&nbsp; Dessa forma, com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos na instituição, além de trazer uma nova forma de registro de pontos dos funcionários. Com essa solução, o parceiro terá um avanço nos métodos de coleta de dados, diminuindo a carga de trabalho humana e aumentando o nível de precisão das informações obtidas. Por fim, o instituto se tornará mais sustentável e terá a opção de aumentar o escopo do projeto, ampliando cada vez mais o nível de tecnologia dentro dos seus prédios.
 
-### 3.1.5. Matriz de Riscos (sprint 1)	
+### 3.1.5. Matriz de Riscos	
 
 &nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta usada no processo de desenvolvimento de projetos, que facilita a identificação, análise e priorização de riscos que podem impactar os resultados esperados. No contexto do projeto de controle de acesso e frequência do Instituto Apontar, essa metodologia tem como objetivo antecipar possíveis obstáculos, propondo estratégias que minimizem os impactos negativos e, ao mesmo tempo, explorem oportunidades que possam agregar valor ao projeto. Além disso, sua forte relação com os riscos torna a matriz de risco uma excelente ferramenta para ser utilizada em conjunto com outras análises de cenário, como a [Análise SWOT](https://asana.com/pt/resources/swot-analysis), possibilitando mensurar e explorar mais detalhadamente alguns dos tópicos abordados nessas outras análises [[X]](#6-referências).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ao fornecer uma visão ampla dos riscos, oportunidades e suas possíveis consequências, essa abordagem permite uma gestão mais precisa, auxiliando na tomada de decisões informadas ao longo do ciclo de vida do projeto. Dessa forma, a matriz foi elaborada para garantir que o controle de acesso automatizado, seja implementado de forma segura, eficaz e com potencial de gerar melhorias operacionais.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cada risco identificado é detalhado com uma análise que descreve suas possíveis consequências e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. Os riscos abrangem desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, essa estrutura também oferece a possibilidade de identificar e aproveitar oportunidades de melhoria, tornando a gestão mais eficaz e permitindo ajustes rápidos e informados ao longo do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Cada risco identificado é detalhado com uma análise que descreve suas causas e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. Os riscos abrangem desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, essa estrutura também oferece a possibilidade de identificar e aproveitar oportunidades de melhoria, tornando a gestão mais eficaz e permitindo ajustes rápidos e informados ao longo do projeto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa ferramenta não apenas facilita uma tomada de decisões mais bem fundamentada, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto. A seguir está a matriz de risco desenvolvida para o projeto [em questão](#12-proposta-da-solução) (Figura X), juntamente com uma legenda para sua leitura, exposta no Quadro X:
+&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa ferramenta não apenas facilita uma tomada de decisões mais bem fundamentada, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto. A seguir está a matriz de risco desenvolvida para o [projeto](#12-proposta-da-solução) (Figura X), juntamente com uma legenda para sua leitura, exposta no Quadro X:
 
 <div align="center">
 <sub>Figura X - Matriz de Risco do projeto Estelar</sub>
-<img src="../assets/secao_1/matriz.png" width="100%">
+<br>
+<br>
+<img src="../assets/secao_3/matriz.png" width="100%">
+<br>
+<br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
+<br>
+<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a Matriz de Risco proporciona uma abordagem organizada e proativa para gerenciar os riscos associados ao projeto. Por exemplo, para a ameaça de "Atrasos na implementação do sistema", monitorar o progresso e estabelecer prazos são formas para evitar mal-entendidos e erros, garantindo uma execução mais coordenada e eficiente do projeto. Essas ações ajudam a garantir a execução bem-sucedida do projeto e a satisfação das partes interessadas.
+
+<br>
+<br>
 
 <div align="center">
 <sub>Quadro X - Matriz de risco detalhada em forma de quadro</sub>
+<br>
+<br>
 </div>
 <br>
 
-| #  | Ameaças                                           | Análise do Risco                                                                 | Nível de Risco   | Probabilidade de acontecer | Plano de Ação                                                                 |
-|----|---------------------------------------------------|---------------------------------------------------------------------------------|------------------|---------------|------------------------------------------------------------------------------|
-| 01 | Falhas no sistema                                 | Pode comprometer o controle de acesso e gerar falhas no registro de presença.    | Alto             | 50%           | Realizar testes constantes de funcionamento e manter um plano de manutenção preventiva. |
-| 02 | Integração com o Google Workspace não funcionar corretamente | Impacta a coleta de dados e a geração de relatórios automatizados.              | Alto             | 70%           | Estabelecer uma fase de testes da integração e ter um backup manual temporário para registros. |
-| 03 | Vulnerabilidades de segurança cibernética         | Ataques cibernéticos podem comprometer a integridade do sistema e dos dados.     | Muito Alto       | 50%           | Adotar firewalls, antivírus e realizar auditorias regulares de segurança.    |
-| 04 | Falta de dados atualizados no "carômetro"         | Pode comprometer a precisão das informações sobre alunos e colaboradores.        | Moderado         | 50%           | Automatizar o processo de atualização de dados e realizar verificações periódicas. |
-| 05 | Problemas com a escalabilidade do sistema         | Dificuldades em expandir o sistema para atender novos usuários ou demandas.      | Moderado         | 70%           | Projetar o sistema de forma modular e escalável, com monitoramento de desempenho. |
-| 06 | Falta de suporte técnico imediato                 | Em caso de falhas, pode gerar paradas ou atrasos no funcionamento do sistema.    | Alto             | 10%           | Firmar contratos de suporte técnico especializado com tempo de resposta rápido. |
-| 07 | Mudanças nos requisitos do projeto durante a implementação | Podem causar retrabalho e impacto no cronograma.                               | Baixo            | 10%           | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente. |
-| 08 | Problemas na coleta de dados biométricos          | Pode afetar a precisão no reconhecimento e dificultar a identificação correta.   | Alto             | 30%           | Garantir a qualidade do hardware de captura e ajustar o software para lidar com variações nas condições de captura. |
-| 09 | Falta de compatibilidade com outras ferramentas de gestão | Dificulta a integração e o uso eficiente das informações coletadas.              | Moderado         | 10%           | Verificar a compatibilidade do sistema com ferramentas essenciais antes da implementação final. |
-| 10 | Atrasos na implementação do sistema               | Pode comprometer o cronograma geral e a eficácia do projeto.                    | Muito Alto       | 30%           | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.   |
-| 11 | Problemas de saúde                                | Pode causar atrasos e comprometer a qualidade do trabalho.                      | Baixo            | 70%           | Buscar comprometimento e atenção aos prazos estabelecidos para evitar atrasos. |
-| 12 | Falta de comunicação                              | Pode levar a mal-entendidos e erros.                                            | Baixo            | 50%           | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes. |
-| 13 | Distribuição desigual de trabalho                 | Pode causar sobrecarga em alguns membros e inatividade em outros.               | Baixo            | 30%           | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
-| 14 | Falta de comprometimento dos membros do grupo     | Pode resultar em atrasos e baixa qualidade no trabalho.                        | Alto             | 30%           | Estabelecer metas claras e responsáveis para cada membro e promover um ambiente de colaboração. |
-| 15 | Circuito apresentar falhas graves                 | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto       | 70%           | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas. |
-| 16 | Falta de habilidades técnicas em IoT              | Pode impactar o desenvolvimento e a implementação de soluções de IoT.          | Muito Alto       | 10%           | Prover treinamentos e capacitações contínuas sobre tecnologias de IoT.        |
+| #   | Ameaças                                                      | Análise do Risco                                                               | Nível de Risco | Probabilidade de acontecer | Plano de Ação                                                                                                       |
+| --- | ------------------------------------------------------------ | ------------------------------------------------------------------------------ | -------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| 01  | Falhas no sistema                                            | Pode comprometer o controle de acesso e gerar falhas no registro de presença.  | Alto           | 50%                        | Realizar testes constantes de funcionamento e manter um plano de manutenção preventiva.                             |
+| 02  | Integração com o Google Workspace não funcionar corretamente | Impacta a coleta de dados e a geração de relatórios automatizados.             | Alto           | 70%                        | Estabelecer uma fase de testes da integração e ter um backup manual temporário para registros.                      |
+| 03  | Vulnerabilidades de segurança cibernética                    | Ataques cibernéticos podem comprometer a integridade do sistema e dos dados.   | Muito Alto     | 50%                        | Adotar firewalls, antivírus e realizar auditorias regulares de segurança.                                           |
+| 04  | Falta de dados atualizados no "carômetro"                    | Pode comprometer a precisão das informações sobre alunos e colaboradores.      | Moderado       | 50%                        | Automatizar o processo de atualização de dados e realizar verificações periódicas.                                  |
+| 05  | Problemas com a escalabilidade do sistema                    | Dificuldades em expandir o sistema para atender novos usuários ou demandas.    | Moderado       | 70%                        | Projetar o sistema de forma modular e escalável, com monitoramento de desempenho.                                   |
+| 06  | Falta de suporte técnico imediato                            | Em caso de falhas, pode gerar paradas ou atrasos no funcionamento do sistema.  | Alto           | 10%                        | Firmar contratos de suporte técnico especializado com tempo de resposta rápido.                                     |
+| 07  | Mudanças nos requisitos do projeto durante a implementação   | Podem causar retrabalho e impacto no cronograma.                               | Baixo          | 10%                        | Definir claramente os requisitos antes da implementação e gerenciar mudanças de forma eficiente.                    |
+| 08  | Problemas na coleta de dados biométricos                     | Pode afetar a precisão no reconhecimento e dificultar a identificação correta. | Alto           | 30%                        | Garantir a qualidade do hardware de captura e ajustar o software para lidar com variações nas condições de captura. |
+| 09  | Falta de compatibilidade com outras ferramentas de gestão    | Dificulta a integração e o uso eficiente das informações coletadas.            | Moderado       | 10%                        | Verificar a compatibilidade do sistema com ferramentas essenciais antes da implementação final.                     |
+| 10  | Atrasos na implementação do sistema                          | Pode comprometer o cronograma geral e a eficácia do projeto.                   | Muito Alto     | 30%                        | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.                                          |
+| 11  | Circuito apresentar falhas graves                            | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto     | 70%                        | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas.                                 |
+
 
 <div align="center">
+<br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+<br>
+<br>
 </div>
-
-
-
-
 
 &nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro acima, a matriz está dividida em "Ameaças", onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Foi realizado também, no Quadro X, uma legenda para a matriz indicando a oportunidades do projeto:
+<br>
+<br>
 
 <div align="center">
 <sub>Quadro X - Matriz de oportunidades detalhada em forma de quadro</sub>
+<br>
+<br>
 </div>
 
-| #  | Oportunidades                         | Análise da Oportunidade                                                  | Nível de Oportunidade | Probabilidade de acontecer | Plano de Ação                                                                 |
-|----|---------------------------------------|--------------------------------------------------------------------------|-----------------------|---------------|------------------------------------------------------------------------------|
-| 01 | Automatização do controle de acesso    | Melhoraria a eficiência na entrada e saída de alunos e colaboradores.     | Alto                  | 90%           | Implementar um sistema automatizado com integração ao Google Workspace para agilizar o controle. |
-| 02 | Integração com outros sistemas do Google Workspace | Poderia centralizar informações e melhorar a gestão do tempo.              | Alto                  | 30%           | Explorar a integração com calendários e e-mails para um controle de frequência mais robusto. |
-| 03 | Coleta de dados biométricos            | Permite análises preditivas sobre a frequência e padrões de entrada.      | Moderado              | 70%           | Criar algoritmos que utilizem os dados biométricos para relatórios preditivos. |
-| 04 | Expansão do sistema para outras unidades | Possibilidade de replicar o sistema em outros espaços do Instituto Apontar. | Alto                  | 70%           | Desenvolver uma versão escalável do sistema para ser aplicada em múltiplos locais. |
-| 05 | Criação de um histórico de frequência  | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo. | Alto                  | 50%           | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento. |
-| 06 | Melhoria da segurança de dados         | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | 70%           | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade. |
-| 07 | Uso dos dados para melhoria contínua   | Análises de dados podem identificar falhas no processo e gerar melhorias. | Moderado              | 50%           | Criar relatórios automáticos e revisões periódicas para ajustes contínuos no sistema. |
+| #   | Oportunidades                                      | Análise da Oportunidade                                                                 | Nível de Oportunidade | Probabilidade de acontecer | Plano de Ação                                                                                    |
+| --- | -------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------- | -------------------------- | ------------------------------------------------------------------------------------------------ |
+| 01  | Automatização do controle de acesso                | Melhoraria a eficiência na entrada e saída de alunos e colaboradores.                   | Alto                  | 90%                        | Implementar um sistema automatizado com integração ao Google Workspace para agilizar o controle. |
+| 02  | Integração com outros sistemas do Google Workspace | Poderia centralizar informações e melhorar a gestão do tempo.                           | Alto                  | 30%                        | Explorar a integração com calendários e e-mails para um controle de frequência mais robusto.     |
+| 03  | Coleta de dados biométricos                        | Permite análises preditivas sobre a frequência e padrões de entrada.                    | Moderado              | 70%                        | Criar algoritmos que utilizem os dados biométricos para relatórios preditivos.                   |
+| 04  | Possibilidade de patente           | Possibilidade do protótipo virar uma patente             | Alto                  | 70%                        | Desenvolver uma versão estável do sistema para ser confiável e aplicável.               |
+| 05  | Criação de um histórico de frequência              | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo.      | Alto                  | 50%                        | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento.           |
+| 06  | Melhoria da segurança de dados                     | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | 70%                        | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade.       |
+
 
 <div align="center">
+<br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
+<br>
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Da mesma maneira do quadro de riscos, a seção "Oportunidades" apresenta aspectos positivos que podem ser explorados ao longo do projeto. Cada oportunidade é analisada de acordo com seu possível impacto no projeto, com a coluna "Análise da Oportunidade" destacando os benefícios que podem ser obtidos. A coluna "Nível de Oportunidade" avalia a relevância e o potencial de retorno de cada uma, enquanto a coluna "Plano de Ação" sugere medidas para melhorar essas oportunidades e integrá-las ao projeto.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este formato estruturado facilita a identificação e o gerenciamento proativo dos riscos, assegurando que as medidas adequadas sejam tomadas para minimizar impactos negativos e maximizar a probabilidade de sucesso do projeto. A implementação bem-sucedida da Matriz de Risco ajuda a manter o projeto no caminho certo, contribuindo para a entrega dentro dos prazos e a satisfação das partes interessadas.
 
-
-### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
+### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)
 
 &nbsp;&nbsp;&nbsp; A Lei Geral de Proteção de Dados (LGPD), instituída no Brasil pela Lei nº 13.709/2018, estabelece diretrizes para o tratamento de dados pessoais, tanto em ambientes físicos quanto digitais, com o objetivo de proteger a privacidade e os direitos fundamentais dos cidadãos. A LGPD impõe regras para a coleta, armazenamento, compartilhamento e uso de informações pessoais, buscando garantir transparência, segurança e responsabilidade das empresas e instituições que tratam desses dados. A lei visa promover um equilíbrio entre o uso de dados para inovação e a preservação da liberdade e privacidade dos indivíduos.
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
+
 &nbsp;&nbsp;&nbsp; O INSTITUTO APONTAR, pessoa jurídica de direito privado, com sede na R. Morais e Vale, 111 - 1º andar - Lapa, Rio de Janeiro - RJ, inscrita no CNPJ/MF sob o nº 34050815000105 (“Instituto” ou “nós”) leva a sua privacidade a sério e zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários (“Usuários” ou “você”).
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
+
 &nbsp;&nbsp;&nbsp;Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos as informações coletadas por este projeto.
 
 &nbsp;&nbsp;&nbsp; AO ACESSAR O INSTITUTO, ENVIAR COMUNICAÇÕES OU FORNECER QUALQUER TIPO DE DADO PESSOAL, VOCÊ DECLARA ESTAR CIENTE E DE ACORDO COM ESTA POLÍTICA DE PRIVACIDADE, A QUAL DESCREVE AS FINALIDADES E FORMAS DE TRATAMENTO DE SEUS DADOS PESSOAIS QUE VOCÊ DISPONIBILIZAR NO INSTITUTO.
@@ -255,54 +306,62 @@ _A entrega deve ser realizada no formato de quadrante (template), semelhante ao 
 &nbsp;&nbsp;&nbsp; Caso você nos envie Dados Pessoais referentes a outras pessoas físicas, você declara ter a competência para fazê-lo e declara ter obtido o consentimento necessário para autorizar o uso de tais informações nos termos desta Política de Privacidade.
 
 **Definições**
- Para os fins desta Política de Privacidade:
+Para os fins desta Política de Privacidade:
 
 - “Dados Pessoais” significa qualquer informação que, direta ou indiretamente, identifique ou possa identificar uma pessoa natural, como por exemplo, nome, CPF, data de nascimento, endereço IP, dentre outros;
-
 - “Dados Pessoais Sensíveis” significa qualquer informação que revele, em relação a uma pessoa natural, origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico;
-
 - “Tratamento de Dados Pessoais” significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a recolha, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
-
 - “Leis de Proteção de Dados” significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
 
 #### 3.1.6.3 Quais são os dados coletados
-&nbsp;&nbsp;&nbsp; Os dados coletados contém informações sobre alunos, funcionários, convidados e colaboradores que entraram no instituto como horário de entrada, horário de saída, tempo de estadia e saídas pendentes. 
 
-#### 3.1.6.4 Onde os dados são coletados 
+&nbsp;&nbsp;&nbsp; Os dados coletados contém informações sobre alunos, funcionários, convidados e colaboradores que entraram no instituto como horário de entrada, horário de saída, tempo de estadia e saídas pendentes.
+
+#### 3.1.6.4 Onde os dados são coletados
+
 &nbsp;&nbsp;&nbsp; Os dados são coletados por meio do sensor presente no dispositivo.
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
+
 &nbsp;&nbsp;&nbsp; Os dados serão utilizados para criar um controle automatizado dos acessos e frequências dos atendidos.
 
-#### 3.1.6.6 Onde os dados ficam armazenados 
+#### 3.1.6.6 Onde os dados ficam armazenados
+
 &nbsp;&nbsp;&nbsp; Os dados serão armazenado em uma planilha do Google Workspace.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
+
 &nbsp;&nbsp;&nbsp; Os dados são armazenados durante 5 anos após a testagem do aluno.
 
 #### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+
 &nbsp;&nbsp;&nbsp; Não haverá a utilização de cookies ou tecnologias semelhantes.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+
 &nbsp;&nbsp;&nbsp; Os dados serão compartilhados apenas com membros do time pedagógico do instituto.
 
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+
 &nbsp;&nbsp;&nbsp; O instituto adotará as medidas técnicas e organizacionais previstas pelas Leis de Proteção de Dados adequadas para proteção dos Dados Pessoais no instituto.
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
+
 &nbsp;&nbsp;&nbsp; Você pode, a qualquer momento, requerer: (i) confirmação de que seus Dados Pessoais estão sendo tratados; (ii) acesso aos seus Dados Pessoais; (iii) correções a dados incompletos, inexatos ou desatualizados; (iv) anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto em lei; (v) portabilidade de Dados Pessoais a outro prestador de serviços, contanto que isso não afete nossos segredos industriais e comerciais; (vi) eliminação de Dados Pessoais tratados com seu consentimento, na medida do permitido em lei; (vii) informações sobre as entidades às quais seus Dados Pessoais tenham sido compartilhados; (viii) informações sobre a possibilidade de não fornecer o consentimento e sobre as consequências da negativa; e (ix) revogação do consentimento. Os seus pedidos serão tratados com especial cuidado de forma a que possamos assegurar a eficácia dos seus direitos. Poderá lhe ser pedido que faça prova da sua identidade de modo a assegurar que a partilha dos Dados Pessoais é apenas feita com o seu titular.
 
-
 #### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+
 &nbsp;&nbsp;&nbsp; Caso pretenda exercer qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Leis de Proteção de Dados, ou resolver quaisquer dúvidas relacionadas ao Tratamento de seus Dados Pessoais, favor contatar-nos através do e-mail contato@institutoapontar.org.br.
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+
 &nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido.
 
 ### 3.1.7. Bill of Material (BOM) (sprint 1)
-_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
 
-## 3.2. Domínio de Fundamentos de Experiência de Usuário 
+\_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
+
+## 3.2. Domínio de Fundamentos de Experiência de Usuário
 
 ### 3.2.1. Personas
 
@@ -397,21 +456,23 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão impactadas com a solução se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio, analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna é escolhida como secundária e a Laura como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
+### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
 
 _Coloque aqui seu Mapa de Jornada do Usuário:_
+
 - _Ferramenta visual da sequência de interações do usuário._
 - _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
 - _Identifica oportunidades de melhoria na experiência._
 - _Fazer pelo menos um mapa de jornada do usuário_
 
 _Coloque aqui seu Storyboard:_
+
 - _Ilustração sequencial da interação do usuário com a solução._
 - _Enfatiza fluxo, interações e narrativa visual._
 - _Destaca pontos de atrito ou oportunidades na experiência._
 - _Criar ao menos um storyboard._
 
-## 3.3. Solução Técnica	
+## 3.3. Solução Técnica
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
@@ -424,44 +485,45 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 </div>
 <br>
 
-| **ID** | **Requisito Funcional**|**Descrição** | **Regra de negócio** |
-|---------|---------------|----------------------|-------------|
-| RF01   |Cadastro de dados biométricos| O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados deve ser feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
-| RF02   |Coleta de dados biométricos| O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e verificar a sua identidade. | A verificação deve acontecer apenas dentro das áreas restritas da instituição |
-|RF03|Feedback visual|O sistema deve ser capaz de acender uma luz quando o usuário colocar o dedo no leitor biométrico|A luz deve ser verde para indicar sucesso na leitura e vermelho para erro.|
-|RF04|Feedback sonoro|O sistema deve ser capaz de emitir um som quando o usuário colocar o dedo no leitor biométrico|O som deve ser curto para sucesso e com dois bipes para erro.|
-|RF05|Marcação de ponto|O sistema deve ser capaz de realizar o ponto do funcionário quando ele colocar o dedo no leitor biométrico|O ponto deve ser registrado automaticamente no sistema quando o usuário for identificado|
-| RF06   |Acesso aos dados dos alunos|O sistema deve ser capaz de gerar uma listagem dos dados de identificação, entrada e saída dos usuarios. | Os dados deverão ser mostrados em uma planilha google|
-| RF07   |Acesso aos dados dos funcionários|O sistema deve ser capaz de gerar uma listagem dos horários de pontos dos funcionários. | Os dados deverão ser mostrados em uma planilha google|
+| **ID** | **Requisito Funcional**           | **Descrição**                                                                                                                                                       | **Regra de negócio**                                                                                     |
+| ------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| RF01   | Cadastro de dados biométricos     | O sistema deve ser capaz de receber novos dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e salvá-los em seu banco de dados. | O cadastro de dados deve ser feito de forma voluntária (a pessoa que colocará o dedo por conta própria). |
+| RF02   | Coleta de dados biométricos       | O sistema deve ser capaz de coletar os dados de impressões digitais dos alunos e funcionários através de um sensor biométrico e verificar a sua identidade.         | A verificação deve acontecer apenas dentro das áreas restritas da instituição                            |
+| RF03   | Feedback visual                   | O sistema deve ser capaz de acender uma luz quando o usuário colocar o dedo no leitor biométrico                                                                    | A luz deve ser verde para indicar sucesso na leitura e vermelho para erro.                               |
+| RF04   | Feedback sonoro                   | O sistema deve ser capaz de emitir um som quando o usuário colocar o dedo no leitor biométrico                                                                      | O som deve ser curto para sucesso e com dois bipes para erro.                                            |
+| RF05   | Marcação de ponto                 | O sistema deve ser capaz de realizar o ponto do funcionário quando ele colocar o dedo no leitor biométrico                                                          | O ponto deve ser registrado automaticamente no sistema quando o usuário for identificado                 |
+| RF06   | Acesso aos dados dos alunos       | O sistema deve ser capaz de gerar uma listagem dos dados de identificação, entrada e saída dos usuarios.                                                            | Os dados deverão ser mostrados em uma planilha google                                                    |
+| RF07   | Acesso aos dados dos funcionários | O sistema deve ser capaz de gerar uma listagem dos horários de pontos dos funcionários.                                                                             | Os dados deverão ser mostrados em uma planilha google                                                    |
 
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha. 
+&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha.
 
 &nbsp;&nbsp;&nbsp;Esses requisitos beneficiam diretamente todas as personas. O Antonio precisa ter e analisar os dados de alunos e funcionários, por isso, o cadastro (RF01), a coleta (RF02) e o acesso aos dados (RF06 e RF07) é de grande beneficio para ele. A Mariana, que é a aluna, precisará compreender se a solução está funcionando corretamente, por isso, os feedbacks sonoros (RF04) e visuais (RF03) é de grande importâcia para ela. Por fim, a Laura, que é a professora, terá uma nova maneira de bater ponto no instituto, por isso, esse requisito (RF05) é importante para ela.
 
 &nbsp;&nbsp;&nbsp;Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitos de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como a cor dos leds no feedback visual. Dessa maneira, com o planejamento de funcionalidades concluído, o time de desenvolvimento sabe por onde começar o projeto final e quais requisitos precisará cumprir.
 
-### 3.3.2. Requisitos Não Funcionais (sprint 2)	
+### 3.3.2. Requisitos Não Funcionais (sprint 2)
 
 _Descreva quais são os requisitos não funcionais e sua relação com aspectos de qualidade seguindo a norma ISO25010 (visão de aspectos de qualidade). Evolua estes requisitos conforme o desenvolvimento do projeto._
 
-| **RNF#** | **Descrição** | **Aspecto de qualidade** | 
-|----------|----------|----------|
-|RNF01|Ex. O painel dashboard deve estar disponível 99% do tempo|Ex. Disponibilidade|
-|RNF02|Preencha aqui seus requisitos|Preencha aqui o aspecto de qualidade|
+| **RNF#** | **Descrição**                                             | **Aspecto de qualidade**             |
+| -------- | --------------------------------------------------------- | ------------------------------------ |
+| RNF01    | Ex. O painel dashboard deve estar disponível 99% do tempo | Ex. Disponibilidade                  |
+| RNF02    | Preencha aqui seus requisitos                             | Preencha aqui o aspecto de qualidade |
 
 ### 3.3.4. Arquitetura da Solução (sprint 3)
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+\_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
 
 Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
 
-O diagrama de arquitetura deve:_
+O diagrama de arquitetura deve:\_
+
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
 - _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
 - _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
@@ -469,37 +531,36 @@ O diagrama de arquitetura deve:_
 - _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
 - _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
 
-
-### 3.3.5. Arquitetura do Protótipo(sprint 4)	
+### 3.3.5. Arquitetura do Protótipo(sprint 4)
 
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
-_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+\_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
 
-Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:_
+Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:\_
+
 - _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
 - _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
 - _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
 - _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
 - _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
 - _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-_Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+  _Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
 
-| **Componente** | **Descrição** | **Tipo** | 
-|----------|----------|----------|
-|E.g. ESP32 WROOM 32 Devkit|E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos...|E.g. Microcontrolador|
-|E.g. sensor XPTO|E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...|E.g. Sensor|
+| **Componente**             | **Descrição**                                                                                                                                                               | **Tipo**              |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| E.g. ESP32 WROOM 32 Devkit | E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos... | E.g. Microcontrolador |
+| E.g. sensor XPTO           | E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...                                                                                        | E.g. Sensor           |
 
-### 3.3.6. Arquitetura Refinada da Solução (sprint 5)	
+### 3.3.6. Arquitetura Refinada da Solução (sprint 5)
 
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
+\_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). `<br>`
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
+Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. `<br>`
 
-A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
+A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada.\_
 
-
-## 3.4. Resultados	
+## 3.4. Resultados
 
 _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
 
@@ -507,56 +568,57 @@ _Nesta seção, detalhe os resultados obtidos com a implementação, de acordo c
 
 _Preencha aqui o link para o protótipo inicial no Wokwi_
 
-_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
+_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
 
-**#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
-|----------|----------|----------|----------|----------|----------|----------|
-|01|ex. medidor de umidade relativa do ar|ex. “sensor de umidade XPTO”| < 100 | ex. led amarelo | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca
+| **#** | **Bloco**                             | **Componente de entrada**    | **Leitura da entrada** | **Componente de saída** | **Leitura da saída**        | **Descrição**                                    |
+| ----- | ------------------------------------- | ---------------------------- | ---------------------- | ----------------------- | --------------------------- | ------------------------------------------------ |
+| 01    | ex. medidor de umidade relativa do ar | ex. “sensor de umidade XPTO” | < 100                  | ex. led amarelo         | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca |
 
-### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
+### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
+_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** (opcional)
-|----------|----------|----------|----------|----------|----------|
-|01|ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado.| ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |
+| **#** | **Descrição**                                    | **Pré-condição**                  | **Procedimento de teste**                                                                                                 | **Pós-condição/Resultado esperado**                                                                         | **Observações** (opcional) |
+| ----- | ------------------------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------- |
+| 01    | ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado. | ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |                            |
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
+### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-**#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
-|----------|----------|----------|----------|
-|01|ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização | 
+| **#** | **Configuração do ambiente**                                                                                                                   | **Ação do usuário**                                                                     | **Resposta esperada do sistema**                                                                                                                 |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 01    | ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização |
 
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
+### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
+**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** `<br>`
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)	
+### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
+_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## <a name="c5"></a>5. Conclusões e Recomendações
+## `<a name="c5"></a>`5. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## <a name="c6"></a>6. Referências
+## `<a name="c6"></a>`6. Referências
 
-[^1]: Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
+1. Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
-[^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
+2. INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
-[^X]: JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
+X. JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
 
-[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+X. STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
-‌[^X] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
+‌X. Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
 
-[^X] Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+X. Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+
