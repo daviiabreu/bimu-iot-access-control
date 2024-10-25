@@ -304,9 +304,9 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
-### 3.2.1. Personas (sprint 1)	
+### 3.2.1. Personas
 
-&nbsp;&nbsp;&nbsp;Uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta essencial para que as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico. [3.2.1.1]. 
+&nbsp;&nbsp;&nbsp;Uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta essencial para que as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico. 
 
 &nbsp;&nbsp;&nbsp;Tendo isso em vista, o projeto aqui citado foi desenvolvido com base nas personas criadas abaixo:
 
