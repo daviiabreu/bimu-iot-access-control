@@ -705,7 +705,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 1</sub>
 <br>
 <br>
-<img src="../assets/secao_3/casoTeste1.png" width="100%">
+<img src="../assets/secao_3/casodeTeste1.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -717,7 +717,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura X - Caso de teste 2</sub>
 <br>
 <br>
-<img src="../assets/secao_3/casoTeste2.png" width="100%">
+<img src="../assets/secao_3/casodeTeste2.png" width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
