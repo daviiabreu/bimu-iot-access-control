@@ -866,6 +866,12 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)
 
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará a conexão com a internet, apenas as funcionalidades locais serão demonstradas. O objetivo é avaliar a experiênicia do usuário e o desempenho Os componentes em um ambiente controlado. Os equipamentos utilizados são:
+* **ESP-32:** Micro controlador
+* **LCD:** Para melhorar a usabilidade
+* **Leitor Biométrico:** Para autenticar usuários
+* **Sensor RFID:** Segundo meio de autenticação
+
 _Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
 
 _Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
