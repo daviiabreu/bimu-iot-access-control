@@ -641,6 +641,12 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### Requisitos Não Funcionais
 
+<br>
+<div align="center">
+<sub>Quadro 5 - Requisitos não Funcionais em forma de quadro</sub>
+</div>
+<br>
+<br>
 
 | **RNF#** | **Descrição**                                                             | **Aspecto de qualidade**              | **Referência ao Negócio**                                                                                                                                     | **Teste**                                                                                                                                                                                                                      |
 | -------- | ------------------------------------------------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -649,6 +655,18 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 | RNF03    | O sistema deve permitir o uso do RFID para acessibilidade de usuários sem digitais. | Usabilidade                           | Este requisito atende à demanda de inclusão, permitindo que pessoas sem impressões digitais utilizem o sistema biométrico.                                    | Conduzir testes de usabilidade, envolvendo usuários que não podem utilizar biometria. Avaliar se o sistema de RFID é facilmente utilizável.                                                                                     |
 | RNF04    | Os dados devem ser armazenados de forma clara, com colunas corretamente identificadas. | Usabilidade                           | Este requisito facilita a leitura e análise dos dados armazenados, permitindo que sejam usados de maneira eficiente.                                          | Realizar testes de verificação da estrutura de dados, analisando a organização e rotulagem das colunas. Validar com colaboradores para assegurar que a estrutura facilita a compreensão e a análise de dados.                     |
 | RNF05    | O sistema deve garantir que, em caso de falha de rede, os dados coletados sejam armazenados. | Confiabilidade e tolerância a falhas  | Este requisito assegura a confiabilidade do sistema, evitando perda de dados durante interrupções de rede.                                                   | Conduzir testes de falha de rede, desconectando o sistema da rede e verificando se os dados são armazenados localmente. Após a restauração da rede, confirmar a sincronização correta dos dados armazenados localmente com o servidor principal. |
+<div align="center">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;A partir dos requisitos não funcionais, é possível entender os objetivos do sistema, ou seja, o que a solução final precisa ter para funcionar da forma planejada. Com isso, o time de desenvolvimento pode iniciar a construção da aplicação, uma vez que todas as etapas estão definidas. Além disso, os requisitos não funcionais contam com o aspecto de qualidade, que garante a aplicação dos termos desempenho, usabilidade, confiabilidade, entre outros. Além do mais, também é descrito como requisitos podem ser testados, garantindo a funcionalidade total da solução.
+
+&nbsp;&nbsp;&nbsp;Esses requisitos beneficiam diretamente todas as personas. O Antonio precisa ter uma visualização organizada para facilitar o seu entendimento sobre os dados (RNF04) e, além disso, precisa ter acesso a todos os dados, por isso, nenhuma informação pode ser perdida, mesmo em caso de falhas do sistema (RNF05). A Mariana, que é a aluna, precisa ser reconhecida o mais rápido possível para ter acesso eficiente ao instituto (RNF01), também é necessário que seus dados sejam mantidos seguros (RNF02) e, por fim, é importante garantir o acesso da Mariana mesmo que ela tenha problemas com suas digitais, por isso, a criação de um cartão RFID é relevante (RNF03). A Laura, que é a professora, precisa que os dados de marcação de ponto sejam corretamente armazenados, sendo assim, se beneficia diretamente das RNF04 e RNF05.
+
+&nbsp;&nbsp;&nbsp;Com a análise dos requisitos funcionais e não funcionais finalizada, o desenvolvimento da solução é repartido em diversas _tasks_, que serão realizadas individualmente na elaboração da aplicação. Sendo assim, é possível organizar o processo de criação do item final, fazendo tarefas, testando-as e aprovando-as uma a uma, evitando quaisquer tipos de dependências entre elas. Com isso, a solução é facilitada e, por consequência, vai ser entregue com uma melhor qualidade.
 
 ### 3.3.4. Arquitetura da Solução (sprint 3)
 
