@@ -869,10 +869,16 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[3.4.2.1]](#6-referências)
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará conexão com a internet; apenas as funcionalidades locais serão demonstradas. O objetivo é avaliar a experiência do usuário e o desempenho dos componentes em um ambiente controlado. Os equipamentos utilizados são:
-* **ESP-32:** Micro controlador
-* **LCD:** Para melhorar a usabilidade
-* **Leitor Biométrico:** Para autenticar usuários
-* **Sensor RFID:** Segundo meio de autenticação
+
+| Componente       | Funcionalidade               | Aplicação                   |
+|------------------|------------------------------|-----------------------------|
+| ESP-32           | Microcontrolador             | Controle central do sistema |
+| LCD              | Display de LED 16x2          | Melhora a usabilidade       |
+| Leitor Biométrico| Autenticar usuários          | Segurança e acesso          |
+| Sensor RFID      | Segundo meio de autenticação | Segurança e acesso          |
+| Buzzer           | Emite ondas sonoras          | Melhora a usabilidade       |
+
+
 
 _Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
 
