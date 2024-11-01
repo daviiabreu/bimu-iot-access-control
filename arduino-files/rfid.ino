@@ -1,6 +1,8 @@
 #include <EEPROM.h>  // We are going to read and write PICC's UIDs from/to EEPROM
 #include <SPI.h>     // RC522 Module uses SPI protocol
 #include <MFRC522.h> // Library for Mifare RC522 Devices
+#include <Wire.h>
+#include <LiquidCrystal_I2C.h>
 
 constexpr uint8_t redLed = 26; // Set Led Pins
 constexpr uint8_t greenLed = 25;
@@ -23,6 +25,8 @@ byte masterCard[4]; // Stores master card's ID read from EEPROM
 constexpr uint8_t RST_PIN = 17; // Configurable, see typical pin layout above
 constexpr uint8_t SS_PIN = 5;   // Configurable, see typical pin layout above
 MFRC522 mfrc522(SS_PIN, RST_PIN);
+
+LiquidCrystal_I2C lcd(0x27, 16, 2);
 
 ///////////////////////////////////////// Setup ///////////////////////////////////
 void setup() {
@@ -55,6 +59,13 @@ void setup() {
         digitalWrite(redLed, HIGH);
         Serial.println(F("Botao de formatacao apertado"));
         Serial.println(F("Voce tem 10 segundos para cancelar"));
+
+        lcd.clear();
+        lcd.setCursor(0, 0);
+        lcd.print("Formatacao RFID");
+        lcd.setCursor(0, 1);
+        lcd.print("em 10 segundos");
+
         bool buttonState = monitorWipeButton(10000);
         if (buttonState && digitalRead(wipeButton) == LOW) {
             Serial.println(F("Inicio da formatacao da EEPROM"));
@@ -63,16 +74,31 @@ void setup() {
             }
             EEPROM.commit();
             Serial.println(F("EEPROM formatada com sucesso"));
+
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Formatacao bem");
+            lcd.setCursor(0, 1);
+            lcd.print("sucedida");
+
             flashRedLed();
         } else {
             Serial.println(F("Formatacao cancelada"));
             digitalWrite(redLed, LOW);
+
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Formatacao");
+            lcd.setCursor(0, 1);
+            lcd.print("cancelada");
         }
     }
 
     if (EEPROM.read(1) != 143) {
         Serial.println(F("Cartao Mestre nao definido"));
         Serial.println(F("Leia um chip para definir cartao Mestre"));
+        LCDmainCard();
+
         do {
             successRead = getID();
             digitalWrite(blueLed, HIGH);
@@ -87,7 +113,13 @@ void setup() {
         EEPROM.write(1, 143);
         EEPROM.commit();
         Serial.println(F("Cartao Mestre definido"));
-    }
+
+        lcd.clear();
+        lcd.setCursor(0, 0);
+        lcd.print("Cartao mestre");
+        lcd.setCursor(0, 1);
+        lcd.print("definido");
+      }
     
     Serial.println(F("-------------------"));
     Serial.println(F("UID do cartao Mestre"));
@@ -98,6 +130,14 @@ void setup() {
     Serial.println("");
     Serial.println(F("-------------------"));
     Serial.println(F("Tudo esta pronto"));
+
+    lcd.init();
+    lcd.backlight();
+    lcd.setCursor(0, 0);
+    lcd.print("Instituto");
+    lcd.setCursor(0, 1);
+    lcd.print("Apontar");
+
     cycleLeds();
     normalModeOn();
 }
@@ -110,14 +150,41 @@ void loop() {
         if (digitalRead(wipeButton) == LOW) {
             digitalWrite(redLed, HIGH);
             Serial.println(F("Botao de formatacao apertado"));
+            Serial.println(F("Voce tem 10 segundos para cancelar"));
+
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Formatacao RFID");
+            lcd.setCursor(0, 1);
+            lcd.print("em 10 segundos");
+
             bool buttonState = monitorWipeButton(10000);
             if (buttonState && digitalRead(wipeButton) == LOW) {
                 EEPROM.write(1, 0);
                 EEPROM.commit();
                 Serial.println(F("Cartao Mestre desvinculado do dispositivo"));
+
+                lcd.clear();
+                lcd.setCursor(0, 0);
+                lcd.print("Cartao mestre");
+                lcd.setCursor(0, 1);
+                lcd.print("desvinculado");
+
+                delay(2000);
+                lcd.clear();
+
                 ESP.restart();
             }
             Serial.println(F("Desvinculo do cartao Mestre cancelado"));
+
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Desvinculo");
+            lcd.setCursor(0, 1);
+            lcd.print("cancelado");
+
+            delay(1500);
+            lcd.clear();
         }
         if (programMode) {
             cycleLeds();
@@ -130,22 +197,46 @@ void loop() {
         if (isMaster(readCard)) {
             Serial.println(F("Leitura do cartao Mestre"));
             programMode = false;
+            beepBuzzerExitProgramMode();
+            lcd.clear();
             return;
         } else {
             if (findID(readCard)) {
                 Serial.println(F("Conheco este chip, removendo..."));
                 deleteID(readCard);
                 Serial.println(F("Leia um chip para adicionar ou remover da EEPROM"));
+
+                lcd.clear();
+                lcd.setCursor(0, 0);
+                lcd.print("Modo programacao");
+                lcd.setCursor(0, 1);
+                lcd.print("ativado");
+
             } else {
                 Serial.println(F("Nao conheco este chip, incluindo..."));
                 writeID(readCard);
                 Serial.println(F("Leia um chip para adicionar ou remover da EEPROM"));
+
+                lcd.clear();
+                lcd.setCursor(0, 0);
+                lcd.print("Modo programacao");
+                lcd.setCursor(0, 1);
+                lcd.print("ativado");
             }
         }
     } else {
         if (isMaster(readCard)) {
             programMode = true;
             Serial.println(F("Ola Mestre - Modo de programacao iniciado"));
+
+            beepBuzzerProgramMode();
+
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Modo programacao");
+            lcd.setCursor(0, 1);
+            lcd.print("ativado");
+
             uint8_t count = EEPROM.read(0);
             Serial.print(F("Existem ")); 
             Serial.print(count);
@@ -177,9 +268,18 @@ void granted(uint16_t setDelay) {
     digitalWrite(greenLed, HIGH);
     digitalWrite(relay, HIGH);
     beepBuzzerGranted();
+
+    lcd.clear();
+    lcd.setCursor(0, 0);
+    lcd.print("Bem-vindo(a)!");
+    lcd.setCursor(0, 1);
+    lcd.print("Abrindo porta...");
+
     delay(setDelay);
     digitalWrite(relay, LOW);
     delay(1000);
+
+    lcd.clear();
     digitalWrite(greenLed, LOW);
 }
 
@@ -188,7 +288,16 @@ void denied() {
     digitalWrite(blueLed, LOW);
     digitalWrite(redLed, HIGH);
     beepBuzzerDenied();
-    delay(1000);
+
+    lcd.clear();
+    lcd.setCursor(0, 0);
+    lcd.print("Cartao nao");
+    lcd.setCursor(0, 1);
+    lcd.print("identificado");
+
+    delay(2000);
+
+    lcd.clear();
 }
 
 uint8_t getID() {
@@ -235,6 +344,11 @@ void normalModeOn() {
     digitalWrite(redLed, LOW);
     digitalWrite(greenLed, LOW);
     digitalWrite(relay, LOW);
+
+    lcd.setCursor(0,0);
+    lcd.print("Instituto");
+    lcd.setCursor(0, 1);
+    lcd.print("Apontar");
 }
 
 boolean checkTwo(byte a[], byte b[]) {
@@ -310,12 +424,28 @@ void writeID(byte a[])
         }
         EEPROM.commit();
         successWrite();
+        beepBuzzerCardAdded();
         Serial.println(F("ID adicionado na EEPROM com sucesso"));
+
+        lcd.clear();
+        lcd.setCursor(0, 0);
+        lcd.print("Cartao");
+        lcd.setCursor(0, 1);
+        lcd.print("adicionado");
+
+        delay(1500);
+        lcd.clear();
     }
     else
     {
         failedWrite();
         Serial.println(F("Erro! Tem alguma coisa errada com o ID do chip ou problema na EEPROM"));
+
+        lcd.clear();
+        lcd.print("Erro");
+
+        delay(1500);
+        lcd.clear();
     }
 }
 
@@ -326,6 +456,12 @@ void deleteID(byte a[])
     {                  // Before we delete from the EEPROM, check to see if we have this card!
         failedWrite(); // If not
         Serial.println(F("Erro! Tem alguma coisa errada com o ID do chip ou problema na EEPROM."));
+
+        lcd.clear();
+        lcd.print("Erro");
+
+        delay(1500);
+        lcd.clear();
     }
     else
     {
@@ -350,7 +486,17 @@ void deleteID(byte a[])
         }
         EEPROM.commit();
         successDelete();
+        beepBuzzerCardRemoved();
         Serial.println(F("ID removido da EEPROM com sucesso."));
+
+        lcd.clear();
+        lcd.setCursor(0, 0);
+        lcd.print("Cartao removido");
+        lcd.setCursor(0, 1);
+        lcd.print("com sucesso");
+
+        delay(1500);
+        lcd.clear();
     }
 }
 
@@ -458,4 +604,77 @@ void beepBuzzerDenied()
   digitalWrite(buzzer, HIGH);
   delay(100);
   digitalWrite(buzzer, LOW);
+}
+
+void beepBuzzerProgramMode()
+{
+  digitalWrite(buzzer, HIGH);
+  delay(80);
+  digitalWrite(buzzer, LOW);
+  delay(80);
+  digitalWrite(buzzer, HIGH);
+  delay(80);
+  digitalWrite(buzzer, LOW);
+  delay(80);
+  digitalWrite(buzzer, HIGH);
+  delay(80);
+  digitalWrite(buzzer, LOW);
+}
+
+void beepBuzzerExitProgramMode()
+{
+  digitalWrite(buzzer, HIGH);
+  delay(100);
+  digitalWrite(buzzer, LOW);
+  delay(100);
+}
+
+void beepBuzzerCardAdded()
+{
+  digitalWrite(buzzer, HIGH);
+  delay(80);
+  digitalWrite(buzzer, LOW);
+}
+
+void beepBuzzerCardRemoved()
+{
+  digitalWrite(buzzer, HIGH);
+  delay(80);
+  digitalWrite(buzzer, LOW);
+  delay(80);
+  digitalWrite(buzzer, HIGH);
+  delay(80);
+  digitalWrite(buzzer, LOW);
+}
+
+void beepBuzzerMasterCardRemoved()
+{
+  digitalWrite(buzzer, HIGH);
+  delay(90);
+  digitalWrite(buzzer, LOW);
+  delay(90);
+  digitalWrite(buzzer, HIGH);
+  delay(90);
+  digitalWrite(buzzer, LOW);
+  delay(90);
+  digitalWrite(buzzer, HIGH);
+  delay(90);
+  digitalWrite(buzzer, LOW);
+}
+
+void LCDmainCard() 
+{
+  lcd.clear();
+  lcd.setCursor(0, 0);
+  lcd.print("Cartao mestre");
+  lcd.setCursor(0, 1);
+  lcd.print("nao definido");
+
+  delay(3000);
+
+  lcd.clear();
+  lcd.setCursor(0, 0);
+  lcd.print("Leia um cartao");
+  lcd.setCursor(0, 1);
+  lcd.print("para defini-lo");
 }
