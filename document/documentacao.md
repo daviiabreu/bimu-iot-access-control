@@ -226,6 +226,12 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 - _Fazer pelo menos um mapa de jornada do usuário_
 
 _Coloque aqui seu Storyboard:_
+**Storyboard**
+&nbsp;&nbsp;&nbsp; Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[3.2.2].
+
+&nbsp;&nbsp;&nbsp; A criação de um storyboard pode ser de extrema importância no desenvolvimeno de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[3.2.2]. Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
+
+
 - _Ilustração sequencial da interação do usuário com a solução._
 - _Enfatiza fluxo, interações e narrativa visual._
 - _Destaca pontos de atrito ou oportunidades na experiência._
@@ -354,6 +360,8 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [^1]: Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
 
 [^2]: INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
+
+[3.2.2]: “O Que é Storyboard? Como Fazer? Veja Modelos E Exemplos.” Disponível em: <https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?> Acesso em: 3 Nov. 2024.
 
 [^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
