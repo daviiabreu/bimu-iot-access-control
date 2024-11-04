@@ -224,7 +224,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 <br>
 
 Componente da solução | Critério de sucesso | Métrica de avaliação
-:---: | :---: | :---
+--- | --- | ---
 Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário <br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação
 Sistema de feedback ao usuário | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura <br> - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital <br> - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita
 Registro de horários | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo | - O sistema deve determinar o horário da leitura da impressão digital <br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura
@@ -860,7 +860,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 * **9 resistores:** Para diminuir a intensidade da corrente elétrica.
 
-* **Jumpers:** Para conectar os compeonentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
+* **Jumpers:** Para conectar os componentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e *RFID*, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões *RFID*, oferecendo feedback visual claro por meio dos *LEDs*. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
@@ -868,15 +868,28 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[3.4.2.1]](#6-referências)
 
-&nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará conexão com a internet; apenas as funcionalidades locais serão demonstradas. O objetivo é avaliar a experiência do usuário e o desempenho dos componentes em um ambiente controlado. Os equipamentos utilizados são:
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará conexão com a internet, apresentando somente as funcionalidades locais, como leitura de sensores e abertura de portas. O objetivo é avaliar a experiência do usuário e o desempenho dos componentes em um ambiente controlado. Os equipamentos utilizados nessa primeira versão da solução estão descritas a seguir, no Quadro 6:
 
-| Componente       | Funcionalidade               | Aplicação                   |
+<br>
+<div align='center'>
+<sup>Quadro 6 - Componentes principais da primeira versão do prótipo com suas funcionalidades</sup>
+</br>
+</br>
+
+| Componente       | Descrição               | Aplicação                   |
 |------------------|------------------------------|-----------------------------|
-| ESP-32           | Microcontrolador             | Controle central do sistema |
-| LCD              | Display de LED 16x2          | Melhora a usabilidade       |
-| Leitor Biométrico| Autenticar usuários          | Segurança e acesso          |
-| Sensor RFID      | Segundo meio de autenticação | Segurança e acesso          |
-| Buzzer           | Emite ondas sonoras          | Melhora a usabilidade       |
+| ESP-32           | Microcontrolador do protótipo                                | Controle central do sistema                                    |
+| Leitor Biométrico| Sensor de leitura de impressões digitais                     | Principal meio para identificação de usuários                  |
+| Sensor RFID      | Sensor para leitura de cartões e _tags_ de aproximação por radiofrequência    | Segundo meio de identificação de usuários     |
+| Módulo LCD       | Display de cristal líquido com 16x2 unidades para escrita    | Fornecer feedback visual sobre o funcionamento do sistema      |
+| LEDs             | LEDs nas cores vermelho e verde                              | Fornecer feedback visual sobre o funcionamento do sistema      |
+| Buzzer           | Componente capaz de emitir ondas sonoras                     | Fornecer feedback sonoro sobre o funcionamento do sistema      |
+
+</br>
+</br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+</br>
 
 
 
