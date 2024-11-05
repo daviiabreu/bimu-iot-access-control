@@ -600,7 +600,7 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 &nbsp;&nbsp;&nbsp; A criação de um storyboard pode ser de extrema importância no desenvolvimeno de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[3.2.2]. Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
 
 <div align="center" width="100%">
-<sub>Figura X - Storyboard 1.</sub>
+<sub>Figura X - Storyboard 1</sub>
 <img src="../assets/secao_3/UX/Storyboard_1.png">
 <sup>Fonte: Material produzido pelos autores (2024).</sup>
 </div>
@@ -609,10 +609,13 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 &nbsp;&nbsp;&nbsp; No primeiro quadro, vemos Mariana chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quadro final, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema.
 
 <div align="center" width="100%">
-<sub>Figura X - Storyboard 1.</sub>
-<img src="../assets/secao_3/UX/Storyboard_1.png">
+<sub>Figura X - Storyboard 2</sub>
+<img src="../assets/secao_3/UX/Storyboard_2.png">
 <sup>Fonte: Material produzido pelos autores (2024).</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp; Este storyboard ilustra a entrada e batimento de ponto da professora Laura através do sistema de acesso digital e da confirmação da presença dos alunos no sistema durante a aula
+&nbsp;&nbsp;&nbsp; No primeiro quadro, vemos Laura chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Laura, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema. No quinto quadro, Laura utiliza do seu notebook para fazer a chamada dos alunos que estão na sala. No quadrao final, a professora marca os alunos que estão presentes na sala para que depois essa lista seja comparada com a lista registrada pelo sensor biométrico.
 
 - _Ilustração sequencial da interação do usuário com a solução._
 - _Enfatiza fluxo, interações e narrativa visual._
