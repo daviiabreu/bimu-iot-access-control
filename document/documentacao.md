@@ -643,7 +643,7 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 <sub>Figura 12 - Storyboard Antônio.</sub>
 <br>
 <br>
-<img src="../assets/storyboard/quadro3-storyboard-antonio.png">
+<img src="../assets/secao_3/UX/Storyboard_3.png">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
