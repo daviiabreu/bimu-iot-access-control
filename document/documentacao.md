@@ -653,7 +653,9 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 
 &nbsp;&nbsp;&nbsp;No terceiro storyboard, acompanhamos a [persona de Antônio](#c8) chegando ao Instituto Apontar, onde ele trabalha como Analista de dados. Para entrar no Instituto, Antônio coloca o dedo no sensor biométrico ao lado da porta, o sensor reconhece sua digital e realiza 4 ações simultâneas, abre a porta para que Antônio possa entrar, aciona um buzzer por alguns milisegundos, um led verde e mostra no LCD a mensagem: "Bem-Vindo Antônio!" como feedbacks para o usuário entender que o sistema reconheceu sua digital.
 
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;Após essa ação, Antônio pode ver que o sistema biométrico se comunicou com a internet, enviando suas informações de entrada, como nome, cargo dentro do sistema, data e hora da leitura do sensor, dia da semana e por qual porta do Instituto ele entrou. Essas informações podem ser [vistas no notebook](https://www.figma.com/design/zI6zdBFoqs0z9RGKt2nK8r/Wireframe?node-id=0-1&t=rvSE809wkadUuJ1X-1) que ele carregava.
+
+&nbsp;&nbsp;&nbsp;Então, depois de entrar no Instituto, ele se dirige para sua mesa de trabalho para mais um dia, porém, no caminho ele passa por uma sala com alunos tendo uma aula. Ao olhar para os estudantes, ele lembra que pode verificar a presença deles, concedida pelo professor da aula, com as informações geradas pelo sistema de entrada do Apontar. Por fim, ao chegar em sua sala para mais um dia de trabalho, ele gera relatórios para os pais das crianças beneficiadas pelo Instituto Apontar de maneira mais precisa e rapida, uma vez que ele não precisa mais fazer isso de forma manual já que tem o auxílio do sistema de entrada e conferência de presença do grupo ESP-42.
 
 
 
