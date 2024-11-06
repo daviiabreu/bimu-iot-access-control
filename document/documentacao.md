@@ -657,8 +657,6 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 
 &nbsp;&nbsp;&nbsp;Então, depois de entrar no Instituto, ele se dirige para sua mesa de trabalho para mais um dia, porém, no caminho ele passa por uma sala com alunos tendo uma aula. Ao olhar para os estudantes, ele lembra que pode verificar a presença deles, concedida pelo professor da aula, com as informações geradas pelo sistema de entrada do Apontar. Por fim, ao chegar em sua sala para mais um dia de trabalho, ele gera relatórios para os pais das crianças beneficiadas pelo Instituto Apontar de maneira mais precisa e rapida, uma vez que ele não precisa mais fazer isso de forma manual já que tem o auxílio do sistema de entrada e conferência de presença do grupo ESP-42.
 
-
-
 ## 3.3. Solução Técnica
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
