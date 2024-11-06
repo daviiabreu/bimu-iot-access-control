@@ -584,7 +584,9 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura X), analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna (Figura X) é escolhida como secundária e a Laura (Figura X) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
+### 3.2.2. Jornada do Usuário e Storyboard
+
+#### 3.2.2.1. Jornada do Usuário
 
 _Coloque aqui seu Mapa de Jornada do Usuário:_
 
@@ -594,33 +596,67 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 - _Fazer pelo menos um mapa de jornada do usuário_
 
 
-**Storyboard**
-&nbsp;&nbsp;&nbsp; Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[3.2.2]](#6-referências).
+#### 3.3.2.2. Storyboard
 
-&nbsp;&nbsp;&nbsp; A criação de um storyboard pode ser de extrema importância no desenvolvimeno de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[3.2.2]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
+&nbsp;&nbsp;&nbsp;Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[3.2.2]](#6-referências).
 
+&nbsp;&nbsp;&nbsp;A criação de um storyboard pode ser de extrema importância no desenvolvimento de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[3.2.2]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
+
+<br>
 <div align="center" width="100%">
-<sub>Figura X - Storyboard 1</sub>
+
+<sub>Figura 12 - Storyboard Mariana.</sub>
+<br>
+<br>
 <img src="../assets/secao_3/UX/Storyboard_1.png">
-<sup>Fonte: Material produzido pelos autores (2024).</sup>
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
 </div>
+<br>
 
-&nbsp;&nbsp;&nbsp; Este storyboard ilustra a entrada de Mariana, uma estudante do Instituto Apontar, utilizando o sistema de acesso digital.
-&nbsp;&nbsp;&nbsp; No primeiro quadro, vemos Mariana chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quadro final, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema.
+&nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada de Mariana, uma estudante do Instituto Apontar, utilizando o sistema de acesso digital.
 
+&nbsp;&nbsp;&nbsp; No primeiro quadro, pode-se ver Mariana chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quadro final, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema.
+
+<br>
 <div align="center" width="100%">
-<sub>Figura X - Storyboard 2</sub>
+
+<sub>Figura 12 - Storyboard Professora Laura.</sub>
+<br>
+<br>
 <img src="../assets/secao_3/UX/Storyboard_2.png">
-<sup>Fonte: Material produzido pelos autores (2024).</sup>
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
 </div>
+<br>
 
-&nbsp;&nbsp;&nbsp; Este storyboard ilustra a entrada e batimento de ponto da professora Laura através do sistema de acesso digital e da confirmação da presença dos alunos no sistema durante a aula
-&nbsp;&nbsp;&nbsp; No primeiro quadro, vemos Laura chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Laura, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema. No quinto quadro, Laura se dirige a sala de aula para fazer a chamada dos alunos. No quadrao final, a professora marca os alunos que estão presentes na sala para que depois essa lista seja comparada com a lista registrada pelo sensor biométrico.
+&nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada e batimento de ponto da professora Laura através do sistema de acesso digital e da confirmação da presença dos alunos no sistema durante a aula
 
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+&nbsp;&nbsp;&nbsp;No primeiro quadro, pode-se ver Laura chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Laura, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema. No quinto quadro, Laura se dirige a sala de aula para fazer a chamada dos alunos. No quadrao final, a professora marca os alunos que estão presentes na sala para que depois essa lista seja comparada com a lista registrada pelo sensor biométrico.
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Antônio.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_3.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;No terceiro storyboard, é Antônio é visto chegando ao Instituto Apontar, onde ele trabalha como Analista de dados. Para entrar no Instituto, Antônio coloca o dedo no sensor biométrico ao lado da porta, o sensor reconhece sua digital e realiza 4 ações simultâneas, abre a porta para que Antônio possa entrar, aciona um buzzer por alguns milisegundos, um led verde e mostra no LCD a mensagem: "Bem-Vindo, Antônio!" como feedbacks para o usuário entender que o sistema reconheceu sua digital.
+
+&nbsp;&nbsp;&nbsp;Após essa ação, Antônio pode ver que o sistema biométrico se comunicou com a internet, enviando suas informações de entrada, como nome, cargo dentro do sistema, data e hora da leitura do sensor, dia da semana e por qual porta do Instituto ele entrou. Essas informações podem ser [vistas no notebook](https://www.figma.com/design/zI6zdBFoqs0z9RGKt2nK8r/Wireframe?node-id=0-1&t=rvSE809wkadUuJ1X-1) que ele carregava.
+
+&nbsp;&nbsp;&nbsp;Então, depois de entrar no instituto, ele se dirige para sua mesa de trabalho para mais um dia, porém, no caminho ele passa por uma sala com alunos tendo uma aula. Ao olhar para os estudantes, ele lembra que pode verificar a presença deles, concedida pelo professor da aula, com as informações geradas pelo sistema de entrada do Apontar. Por fim, ao chegar em sua sala para mais um dia de trabalho, ele gera relatórios para os pais das crianças beneficiadas pelo Instituto Apontar de maneira mais precisa e rapida, uma vez que ele não precisa mais fazer isso de forma manual já que tem o auxílio do sistema de entrada e conferência de presença do grupo ESP-42.
 
 ## 3.3. Solução Técnica
 
