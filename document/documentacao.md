@@ -595,9 +595,9 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 
 
 **Storyboard**
-&nbsp;&nbsp;&nbsp; Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[3.2.2].
+&nbsp;&nbsp;&nbsp; Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[3.2.2]](#6-referências).
 
-&nbsp;&nbsp;&nbsp; A criação de um storyboard pode ser de extrema importância no desenvolvimeno de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[3.2.2]. Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
+&nbsp;&nbsp;&nbsp; A criação de um storyboard pode ser de extrema importância no desenvolvimeno de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[3.2.2]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
 
 <div align="center" width="100%">
 <sub>Figura X - Storyboard 1</sub>
