@@ -590,6 +590,9 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 <br>
+
+&nbsp;&nbsp;&nbsp;O final da jonada acima é representado pela saída de Mariana do Instituto. Com isso, os insights são que, inicialmente, os alunos terão receio de que o equipamento não funcione corretamente, tornando-os apreensivos. Com isso, torna-se de suma importância a presença de algum funcionário do instituto na recepção para agir em caso de alguma falha no sistema. Isso, além de garantir o funcionamento do Instituto, faz com que os alunos se sintam mais seguros.
+
 <br>
 
 -  Relatórios: A jornada a seguir descreve as interações da persona Antonio, analista de dados, ao gerar um relatório para os pais dos alunos:
@@ -601,6 +604,9 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 </div>
 <br>
 
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo envio do relatório gerado para os pais e/ou responsáveis pelos alunos. Com isso, o principal insight que podemos tirar é que os dados devem ser precisos e completos. Assim, caso haja alguma falha no sistema, deve ser possível com que algum funcionário registre a entrada ou saída do aluno de maneira manual, para que no fim os relatórios estejam cem porcento coerentes com a realidade.
+<br>
+
 -  Entrada e saída do funcionário: A jornada a seguir descreve as interações da persona Laura, professora, ao entrar e sair do Instituto:
 
 <div align="center">
@@ -610,6 +616,9 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 </div>
 <br>
 
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pela saída da professora do Instituto. Com isso, o principal insight tirado é que, caso a funcionária seja a primeira a chegar e o sistema falhe, deve ter uma opção de registro manual para que seja registrada o início da jornada de trabalho. Assim, há uma segurança maior na professora ao interagir com o sistema.
+<br>
+
 -  Cadastro: A jornada a seguir descreve as interações necessárias para cadastrar novos alunos ou funcionários
 
 <div align="center">
@@ -617,6 +626,10 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <img src="../assets/secao_3/ux/jornada_4.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo cadastro e, posteriormente, teste do usuário. Com isso, percebe-se que há uma insegurança em relação aos dados. Pensando nisso, tem-se como insight a implementação de uma política de dados transparente, para que o usuário sinta-se seguro em relação aos dados coletados.
+
 <br>
 
 ## 3.3. Solução Técnica
