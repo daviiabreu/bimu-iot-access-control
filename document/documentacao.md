@@ -618,7 +618,7 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 
 &nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada de Mariana, uma estudante do Instituto Apontar, utilizando o sistema de acesso digital.
 
-&nbsp;&nbsp;&nbsp; No primeiro quadro, pode-se ver Mariana chegando ao instituto e encontrando a porta com um leitor digital de biometria. No segundo quadro, ela posiciona o dedo no leitor, conforme indicado pelo display do dispositivo. No terceiro quadro, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quadro final, a porta se abre, permitindo que Mariana entre no instituto após a validação de sua identidade pelo sistema.
+&nbsp;&nbsp;&nbsp; No primeiro quadro, pode-se ver Mariana chegando ao instituto com faz todo dia. No segundo quadro Mariana se dirige a porta com um leitor digital de biometria. No terceiro quadro, ela posiciona o dedo no leitor, conforme pedido pelo display do dispositivo, após isso, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Mariana entre no instituto. No quinto quadro Mariana dirige-se a sua sala. No quadro final mariana pode acompanhar sua aula após ter tido sua presença validada pelo dispostivo.
 
 <br>
 <div align="center" width="100%">
