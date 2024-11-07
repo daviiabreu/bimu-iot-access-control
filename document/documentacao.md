@@ -573,19 +573,13 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
+#### 3.2.2.1. Jornada do Usuário
 
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[3.2.2.1.1]](#6-referências). Através dessa análise, é possível etender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas. 
 
-_Coloque aqui seu Storyboard:_
+&nbsp;&nbsp;&nbsp;Essa ferramenta é utilizada quando um novo produto está sendo desenvolvido. É a partir dela que a empresa detalha, através de histórias, cada uma das interações, tornando a jornada mais otimizada, eficiente e intuitiva.
 
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+
 
 ## 3.3. Solução Técnica
 
@@ -955,4 +949,5 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 [3.4.2.1] Conceito: Protótipos. Disponível em: <https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html>.
 
-‌
+‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: <https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/>. Acesso em: 07 nov. 2024.
+
