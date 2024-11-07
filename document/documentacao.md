@@ -864,7 +864,9 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e *RFID*, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões *RFID*, oferecendo feedback visual claro por meio dos *LEDs*. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
-### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)
+### 3.4.2. Protótipo Físico do Projeto (offline)
+
+#### 3.4.2.1 Introdução e componentes utilizados
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[3.4.2.1]](#6-referências)
 
@@ -878,9 +880,10 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 | Componente       | Descrição               | Aplicação                   |
 |------------------|------------------------------|-----------------------------|
-| ESP-32           | Microcontrolador do protótipo                                | Controle central do sistema                                    |
+| ESP32           | Microcontrolador do protótipo                                | Controle central do sistema                                    |
 | Leitor Biométrico| Sensor de leitura de impressões digitais                     | Principal meio para identificação de usuários                  |
 | Sensor RFID      | Sensor para leitura de cartões e _tags_ de aproximação por radiofrequência    | Segundo meio de identificação de usuários     |
+| Relé      | "Interruptor elétrico". Equipamento capaz de controlar dispositivos com tensões superiores àquelas suportadas pelo ESP32, desligando ou ligando-os    | Intermediar o controle do ESP32 sobre a fechadura da porta     |
 | Módulo LCD       | Display de cristal líquido com 16x2 unidades para escrita    | Fornecer feedback visual sobre o funcionamento do sistema      |
 | LEDs             | LEDs nas cores vermelho e verde                              | Fornecer feedback visual sobre o funcionamento do sistema      |
 | Buzzer           | Componente capaz de emitir ondas sonoras                     | Fornecer feedback sonoro sobre o funcionamento do sistema      |
@@ -891,6 +894,148 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 </div>
 </br>
 
+#### 3.4.2.2. Funcionamento do sistema
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os componentes citados anteriormente integram diferentes aspectos do funcionamento do protótipo, como sistemas de feedback ao usuário ou mecanismos para interação com a solução. A disposição dos componentes no circuito físico pode ser vista a seguir, na Figura 17:
+
+<br>
+
+<div align="center">
+<sub>Figura 17 - Primeiro protótipo físico: visão superior do circuito</sub>
+<br>
+<br>
+<img src="" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A forma de organização exposta anteriormente visa facilidade na manutenção e manipulação das partes do circuito. A base sobre a qual os componente são presos é uma placa de fenolite, material isolante, perfurada e com os arredores dos furos recobertos em cobre, chamada de "placa ilhada". Essa placa é amplamente utilizada no contexto de produção de protótipos devido a sua facilidade de construção e uso. Nesta versão do projeto, enquanto os componentes estão acoplados de um lado da placa, do outro encontram-se as ligações elétricas, realizadas por meio da soldagem de pequenas hastes metálicas às ilhas de cobre. A seguir, na Figura 18, pode-se conferir essas ligações, com as indicações de onde estão cada dos componentes anteriores:
+
+<br>
+
+<div align="center">
+<sub>Figura 18 - Primeiro protótipo físico: visão inferior do circuito</sub>
+<br>
+<br>
+<img src="" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A partir da imagem anterior, é possível observar como os componentes se conectam entre entre si e como estão ligados à placa ESP32. Visando facilitar a compreensão de onde cada componente está ligado ao microcontrolador do projeto, no Quadro 7, pode-se conferir a relação de componente por pino da placa:
+
+<br>
+
+<div align="center">
+<sub>Quadro 7 - Relação de pino da placa ESP32 e componente</sub>
+<br>
+<br>
+
+| Pino da placa ESP32 |    Conexão do componente     | 
+|---------------------|------------------------------|
+| Pino 16             | Pino RX do sensor biométrico | 
+| Pino 17             | Pino TX do sensor biométrico | 
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe ressaltar que alguns dos pinos do ESP32 são compartilhados por diversos componentes, como os pinos 14, 32 e 38, que são entradas `gnd` (equivalente ao polo negativo de uma pilha), o pino 19, que é uma saída de alimentação de 5V, e o pino 1, uma saída de alimentação de 3,3V.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ademais, apesar do funcionamento desta versão da solução ser completamente offline, seu circuito e configuração física permanecerá muito semelhante no decorrer do desenvolvimento do projeto. Isso se deve ao fato de que, em termos de montagem, o circuito contém tudo necessários para seu funcionamento, havendo, primordialmente, a necessidade de implementação de atualizações no seu _firmware_ (i.e. código) para suporte a conexão Wi-Fi e transmissão de dados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda no contexto do _firmaware_ da solução, almejando seguir padrões largamente utilizados no cenário do desenvolvimento de dispositivos IoT, ao mesmo tempo que facilita-se o processo de manutenção e atualização do código do dispositivo, dividiu-se as diferentes funcionalidades da solução em bibliotecas. Bibliotecas são conjuntos de arquivos que encapsulam conjuntos de objetos e funções específicos para posterior uso dentro do código principal. Cada biblioteca é composta, em linhas gerais, por dois arquivos, sendo um _header_ (que possui a extensão `.h`), que cria um objeto que deve ser instanciado (neste caso, equivalente a criar uma "cópia") dentro do código principal, e o código de implementação (que possui a extensão `.cpp`), o qual define o quê a biblioteca é capaz de fazer. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, buscando compreender cada um dos processos da solução separadamente, trazendo maior profundidade parao seu funcionamento e implementação, propõe-se a partição do protótipo quanto à suas funcionalidades, abordando cada uma delas no que tange componentes utilizados, integração com código, sistemas de entrada e saída e conformidade com as [Personas](#321-personas), [Jornadas do Usuário](#322-jornada-do-usuário-e-storyboard-sprint-2) e [StoryBoards](#322-jornada-do-usuário-e-storyboard-sprint-2) desenvolvidos.
+
+**Identificação por sensor biométrico**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Como primeiro fluxo de interesse, tem-se o processo de identificação de usuários através do uso de biometria das impressões digitais. Nesse processo, o usuário interage com o dispositivo IoT colocando um dedo que possua impressão digital cadastrada sobre o sensor de leitura biométrica, como indica a Figura 19:
+
+<br>
+
+<div align="center">
+<sub>Figura 19 - Utilização de identificação por dado biométrico</sub>
+<br>
+<br>
+<img src="" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Uma vez inseridas as digitais, o sistema realizará o processo de validação dessa informação, comparando-a com aquelas cadastradas e emitindo uma saída dependendo do resultado dessa comparação.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso uma digital inserida seja encontrada nos registros de digitais cadastradas, o dispositivo IoT fornecerá 3 feedbacks para indicar que a ação foi bem sucedida, emitindo um sinal sonoro, acendendo um LED verde e dispondo na tela LCD uma mensagem de boas-vindas. Além desses retornos aos usuários, também ocorre a abertura de uma fechadura que simula aquela presente nas instalações do parceiro.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, caso a digital inserida não esteja nos registros do dispositivo, ocorrerá a emissão de um sinal sonoro, um LED vermelho acenderá e a tela LCD apresentará uma mensagem informando sobre a falha e solicitando que o usuário tente realizar a leitura novamente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A fim de contribuir para o entendimento desse processo, construiu-se o diagrama disponível na Figura 19, o qual apresenta as possíveis saídas do sistema dependendo do resultado das medições:
+
+<br>
+
+<div align="center">
+<sub>Figura 20 - Fluxo de saídas: Sensor biométrico</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/protipo offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Anterior ao processo acima descrito, há o cadastramento de novas digitais. Tal procedimento é imprescindível para o funcionamento da solução e deve ser feito para cada indivíduo que venha a utilizar a solução recorrentemente. Atualmente, considerando o caráter offline do dispositivo IoT, esse momento deve ocorrer com o auxílio de um computador conectado diretamente na aparelho, através do qual serão inseridas informações como o id associado à digital. Por meio deste computador conectado, também é possível receber feedbacks do funcionamento do e efetividade das ações de cadastramento, além de realizar a leitura de informações gerais, como quantidade de digitais cadastradas, ou mesmo excluir digitais do sistema. Todos esses procedimentos foram pensados para atender às necessidades do usuário descritas na [Seção 3.2.1.](#321-personas), especificamente, da persona de analista de dados do Instituto Apontar, o Antonio. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;A implementação do processos anteriormente representado é feita por meio de uma série de funções disponíveis na biblioteca construída pela equipe para o uso do sensor biométrico. Essas funções estão agrupadas com base no modo em que o sensor biométrico está operando. Cada modo de funcionamento diz respeito a operações diferentes que podemos realizar com as informações, sendo elas listar a quantidade de digitais cadastradas, verificar digital, cadastrar nova digital, apagar digital específica e limpar digitais cadastradas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A implementação de cada uma das funções mencionadas acima está disponível no _snippet_ de código a seguir, no qual o funcionamento específico de cada bloco e função pode ser compreendido através dos comentários no próprio código:
+
+```c++
+// Executa ações com base no modo
+switch (modo) {
+    case 'V': // Modo de Verificação
+        if (finger.getImage() == FINGERPRINT_OK) {
+            getFingerprintID(); // Busca id de determinada digital
+            mostrarMenu(); // Retorna ao menu de seleção
+        }
+        break;
+    case 'C': // Modo de Cadastro
+        if (Serial.available() > 0) {
+            uint8_t id = readnumber();
+            if (id != 0) {
+                Serial.print("Cadastrando ID #");
+                Serial.println(id);
+                getFingerprintEnroll(id);  // Coleta dados da impressão digital do usuário
+                modo = 'V';
+                mostrarMenu(); // Retorna ao menu de seleção
+            }
+        }
+        break;
+    case 'A': // Modo de Apagar Digital
+        if (Serial.available() > 0) {
+            uint8_t id = readnumber();
+            apagarDigitalPorID(id); // Apaga digital a partir do id fornecido
+            modo = 'V';
+            mostrarMenu(); // Retorna ao menu de seleção
+        }
+        break;
+}
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [`nomeDaPasta`](./caminhoDaPasta), especificamente no arquivo de implementação [`arquivoDeImplementação.cpp`](./caminhoDoArquivoDeImplementação).
 
 
 _Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
