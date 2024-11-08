@@ -912,7 +912,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A forma de organização exposta anteriormente visa facilidade na manutenção e manipulação das partes do circuito. A base sobre a qual os componente são presos é uma placa de fenolite, material isolante, perfurada e com os arredores dos furos recobertos em cobre, chamada de "placa ilhada". Essa placa é amplamente utilizada no contexto de produção de protótipos devido a sua facilidade de construção e uso. Nesta versão do projeto, enquanto os componentes estão acoplados de um lado da placa, do outro encontram-se as ligações elétricas, realizadas por meio da soldagem de pequenas hastes metálicas às ilhas de cobre. A seguir, na Figura 18, pode-se conferir essas ligações, com as indicações de onde estão cada dos componentes anteriores:
+<!-- &nbsp;&nbsp;&nbsp;&nbsp;A forma de organização exposta anteriormente visa facilidade na manutenção e manipulação das partes do circuito. A base sobre a qual os componente são presos é uma placa de fenolite, material isolante, perfurada e com os arredores dos furos recobertos em cobre, chamada de "placa ilhada". Essa placa é amplamente utilizada no contexto de produção de protótipos devido a sua facilidade de construção e uso. Nesta versão do projeto, enquanto os componentes estão acoplados de um lado da placa, do outro encontram-se as ligações elétricas, realizadas por meio da soldagem de pequenas hastes metálicas às ilhas de cobre. A seguir, na Figura 18, pode-se conferir essas ligações, com as indicações de onde estão cada dos componentes anteriores:
 
 <br>
 
@@ -926,7 +926,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
-<br>
+<br> -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir da imagem anterior, é possível observar como os componentes se conectam entre entre si e como estão ligados à placa ESP32. Visando facilitar a compreensão de onde cada componente está ligado ao microcontrolador do projeto, no Quadro 7, pode-se conferir a relação de componente por pino da placa:
 
@@ -1036,6 +1036,20 @@ switch (modo) {
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [`nomeDaPasta`](./caminhoDaPasta), especificamente no arquivo de implementação [`arquivoDeImplementação.cpp`](./caminhoDoArquivoDeImplementação).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Visando garantir o efetividade da funcionalidade descrita anteriormente, juntamente com a metrificação sobre essa efetividade, estabeleceu-se casos de teste, situações pelas quais o sistema passará que testarão sua integridade e capacidade em lidar com falhas. Os casso de teste elaborados seguem um padrão composto pela descrição do teste, as pré-condições necessárias para o funcionamento do teste, os procedimentos para testagem e os resultados esperados/alcançados. Por meio disso, a equipe poderá desenvolver uma solução mais robusta a falhas, sendo esta capaz de lidar com situações adversas enquanto permanece com seu funcionamento esperado.
+
+A seguir, no Quadro 8, estão descritos os casos de teste relativos à identificação e cadastramento de usuários por meio de dados biométricos:
+
+
+
+
+**Acesso por Tag RFID**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Como segundo fluxo de funcionamento da solução, tem-se a identificação e acesso através do uso de tags RFID. Tags RFID, do inglês "_Radio frequency identification_", identificação por radiofrequência, é uma tecnologia que utiliza chips instalados em cartões, etiquetas ou outros artefatos que são capazes de armazenar e trocar informações por meio de ondas de rádio. Essa tecnologia é amplamente utilizada em cartões por aproximação ou produtos como o "[Sem Parar](https://www.semparar.com.br/)".
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa implementação visa atender usuários que apresentem dificuldades físicas com o uso de sistemas de identificação biométrica. Além disso, essa outra forma de utilizar a solução serve como alternativa ao sistema anterior em casos que o acesso seja pontual, evitando a necessidade de cadastramento por meio da coleta de dados biométricos. Nesse sentido, caso, por exemplo, seja realizada uma visita externa ao Instituto Apontar, o uso da solução ocorrerá de maneira mais simples, com representantes da Instituto previamente realizando o cadastro do visitante e, posteriormente, fornecendo um cartão cadastrado para entrada desse indivíduo nas
+
 
 
 _Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
