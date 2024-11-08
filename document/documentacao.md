@@ -408,7 +408,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp;&nbsp;&nbsp; Esta Política de Privacidade fornece uma visão geral de nossas práticas de privacidade e das escolhas que você pode fazer, bem como direitos que você pode exercer em relação aos Dados Pessoais tratados por nós. Se você tiver alguma dúvida sobre o uso de Dados Pessoais, entre em contato com o instituto através do email contato@institutoapontar.org.br.
 
-&nbsp;&nbsp;&nbsp; Além disso, a Política de Privacidade não se aplica a quaisquer aplicativos, produtos, serviços, site ou recursos de mídia social de terceiros que possam ser oferecidos ou acessados por meio do instituo. O acesso a esses links fará com que você deixe a Loja e possa resultar na coleta ou compartilhamento de informações sobre você por terceiros. Nós não controlamos, endossamos ou fazemos quaisquer representações sobre esses sites de terceiros ou suas práticas de privacidade, que podem ser diferentes das nossas. Recomendamos que você revise a política de privacidade de qualquer site com o qual você interaja antes de permitir a coleta e o uso de seus Dados Pessoais.
+&nbsp;&nbsp;&nbsp; Aléxm disso, a Política de Privacidade não se aplica a quaisquer aplicativos, produtos, serviços, site ou recursos de mídia social de terceiros que possam ser oferecidos ou acessados por meio do instituo. O acesso a esses links fará com que você deixe a Loja e possa resultar na coleta ou compartilhamento de informações sobre você por terceiros. Nós não controlamos, endossamos ou fazemos quaisquer representações sobre esses sites de terceiros ou suas práticas de privacidade, que podem ser diferentes das nossas. Recomendamos que você revise a política de privacidade de qualquer site com o qual você interaja antes de permitir a coleta e o uso de seus Dados Pessoais.
 
 &nbsp;&nbsp;&nbsp; Caso você nos envie Dados Pessoais referentes a outras pessoas físicas, você declara ter a competência para fazê-lo e declara ter obtido o consentimento necessário para autorizar o uso de tais informações nos termos desta Política de Privacidade.
 
@@ -575,7 +575,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 #### 3.2.2.1. Jornada do Usuário
 
-&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[3.2.2.1.1]](#6-referências). Através dessa análise, é possível etender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas. 
+&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[3.2.2.1.1]](#6-referências). Através dessa análise, é possível entender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas. 
 
 &nbsp;&nbsp;&nbsp;Essa ferramenta é utilizada quando um novo produto está sendo desenvolvido. É a partir dela que a empresa detalha, através de histórias, cada uma das interações, tornando a jornada mais otimizada, eficiente e intuitiva. A seguir estão as jornadas do usuário desenvolvidas para o projeto aqui descrito.
 
@@ -588,7 +588,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;O final da jonada acima é representado pela saída de Mariana do Instituto. Com isso, os insights são que, inicialmente, os alunos terão receio de que o equipamento não funcione corretamente, tornando-os apreensivos. Com isso, torna-se de suma importância a presença de algum funcionário do instituto na recepção para agir em caso de alguma falha no sistema. Isso, além de garantir o funcionamento do Instituto, faz com que os alunos se sintam mais seguros.
+&nbsp;&nbsp;&nbsp;O final da jonada acima é representado pela saída de Mariana do Instituto. Com isso, os insights são que, inicialmente, os alunos terão receio de que o equipamento não funcione corretamente, tornando-os apreensivos. Com isso, torna-se essencial a presença de algum funcionário do instituto na recepção para agir em caso de alguma falha no sistema. Isso, além de garantir o funcionamento do Instituto, faz com que os alunos se sintam mais seguros.
 
 <br>
 
@@ -613,7 +613,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pela saída da professora do Instituto. Com isso, o principal insight tirado é que, caso a funcionária seja a primeira a chegar e o sistema falhe, deve ter uma opção de registro manual para que seja registrada o início da jornada de trabalho. Assim, há uma segurança maior na professora ao interagir com o sistema.
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pela saída da professora do Instituto. Com isso, o principal insight tirado é que, caso a funcionária seja a primeira a chegar e o sistema falhe, deve ter uma opção de registro manual para que seja registrada o início da jornada de trabalho. Assim, há uma segurança maior da professora ao interagir com o sistema.
 <br>
 
 -  Cadastro: A jornada a seguir descreve as interações necessárias para cadastrar novos alunos ou funcionários
