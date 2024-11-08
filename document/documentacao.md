@@ -571,21 +571,63 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura X), analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna (Figura X) é escolhida como secundária e a Laura (Figura X) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
+### 3.2.2. Jornada do Usuário e Storyboard
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
+#### 3.2.2.1. Jornada do Usuário
 
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[3.2.2.1.1]](#6-referências). Através dessa análise, é possível entender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas. 
 
-_Coloque aqui seu Storyboard:_
+&nbsp;&nbsp;&nbsp;Essa ferramenta é utilizada quando um novo produto está sendo desenvolvido. É a partir dela que a empresa detalha, através de histórias, cada uma das interações, tornando a jornada mais otimizada, eficiente e intuitiva. A seguir estão as jornadas do usuário desenvolvidas para o projeto aqui descrito.
 
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+- Entrada e saída do aluno: A jornada a seguir descreve as interações da persona Mariana, aluna, ao entrar e sair do Instituto:
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Entrada de Aluno</sub>
+<img src="../assets/secao_3/ux/jornada_1.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jonada acima é representado pela saída de Mariana do Instituto. Com isso, os insights são que, inicialmente, os alunos terão receio de que o equipamento não funcione corretamente, tornando-os apreensivos. Com isso, torna-se essencial a presença de algum funcionário do instituto na recepção para agir em caso de alguma falha no sistema. Isso, além de garantir o funcionamento do Instituto, faz com que os alunos se sintam mais seguros.
+
+<br>
+
+-  Relatórios: A jornada a seguir descreve as interações da persona Antonio, analista de dados, ao gerar um relatório para os pais dos alunos:
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Geração de Relatórios</sub>
+<img src="../assets/secao_3/ux/jornada_2.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo envio do relatório gerado para os pais e/ou responsáveis pelos alunos. Com isso, o principal insight que podemos tirar é que os dados devem ser precisos e completos. Assim, caso haja alguma falha no sistema, deve ser possível com que algum funcionário registre a entrada ou saída do aluno de maneira manual, para que no fim os relatórios estejam cem porcento coerentes com a realidade.
+<br>
+
+-  Entrada e saída do funcionário: A jornada a seguir descreve as interações da persona Laura, professora, ao entrar e sair do Instituto:
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Entrada de Funcionários</sub>
+<img src="../assets/secao_3/ux/jornada_3.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pela saída da professora do Instituto. Com isso, o principal insight tirado é que, caso a funcionária seja a primeira a chegar e o sistema falhe, deve ter uma opção de registro manual para que seja registrada o início da jornada de trabalho. Assim, há uma segurança maior da professora ao interagir com o sistema.
+<br>
+
+-  Cadastro: A jornada a seguir descreve as interações necessárias para cadastrar novos alunos ou funcionários
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Cadastro</sub>
+<img src="../assets/secao_3/ux/jornada_4.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo cadastro e, posteriormente, teste do usuário. Com isso, percebe-se que há uma insegurança em relação aos dados. Pensando nisso, tem-se como insight a implementação de uma política de dados transparente, para que o usuário sinta-se seguro em relação aos dados coletados.
+
+&nbsp;&nbsp;&nbsp;Por fim, conclui-se que através da jornada do usuário é possível identificar várias possíveis melhorias em relação a usabilidade e acessibiidade, baseando-se no sentimento do usuário ao interagir com a solução proposta. Como mencionado acima, foi possível extrair ao menos um insight por jornada criada, de modo a melhorar o produto e a sua futura implementação real, ajudando principalmente na mitigação de possíveis problemas e frustrações que poderia causar no usuário.
 
 ## 3.3. Solução Técnica
 
@@ -955,4 +997,5 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 [3.4.2.1] Conceito: Protótipos. Disponível em: <https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html>.
 
-‌
+‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: <https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/>. Acesso em: 07 nov. 2024.
+
