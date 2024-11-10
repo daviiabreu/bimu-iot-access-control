@@ -964,7 +964,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <br>
 
 <div align="center">
-<sub>Figura 19 - Utilização de identificação por dado biométrico</sub>
+<sub>Figura 18 - Utilização de identificação por dado biométrico</sub>
 <br>
 <br>
 <img src="" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
@@ -986,7 +986,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <br>
 
 <div align="center">
-<sub>Figura 20 - Fluxo de saídas: Sensor biométrico</sub>
+<sub>Figura 19 - Fluxo de saídas: Sensor biométrico</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/protipo offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
@@ -1041,16 +1041,88 @@ switch (modo) {
 
 A seguir, no Quadro 8, estão descritos os casos de teste relativos à identificação e cadastramento de usuários por meio de dados biométricos:
 
+<br>
 
+<div align="center">
+<sub>Quadro 8 - Casos de teste identificação por biometria</sub>
+<br>
+<br>
+
+| **#** | **Descrição**  | **Pré-condição**   | **Procedimento de teste**   | **Pós-condição/Resultado esperado**   | **Observações**     |
+| ----- | -------------- | ------------------ | --------------------------- | ------------------------------------- | ------------------- |
+| 01    | Identificação com leitura de biometria | Dispositivo ativo; biometria cadastrada   | Posicionar o dedo no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                   | LED verde acende; o display exibe “Acesso autorizado”; fechadura é destrancada.                                         | Confirmar alinhamento do sensor.                      |
+| 02    | Identificação de leitura de biometria    | Dispositivo ativo; biometria desconhecida | Posicionar um dedo não cadastrado no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                               | LED vermelho acende; display exibe “Acesso negado”.                                            | Teste para situações de erro.                         |
+| 03    | Cadastro de nova biometria            | Dispositivo ativo; novo usuário           | Posicionar o dedo no sensor biométrico para realizar o cadastro da impressão digital. | LED azul acende indicando sucesso no cadastro; display exibe “Cadastro concluído com sucesso”. | Confirmar armazenamento seguro dos dados biométricos. |
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
 
 
 **Acesso por Tag RFID**
 
 &nbsp;&nbsp;&nbsp;&nbsp;Como segundo fluxo de funcionamento da solução, tem-se a identificação e acesso através do uso de tags RFID. Tags RFID, do inglês "_Radio frequency identification_", identificação por radiofrequência, é uma tecnologia que utiliza chips instalados em cartões, etiquetas ou outros artefatos que são capazes de armazenar e trocar informações por meio de ondas de rádio. Essa tecnologia é amplamente utilizada em cartões por aproximação ou produtos como o "[Sem Parar](https://www.semparar.com.br/)".
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa implementação visa atender usuários que apresentem dificuldades físicas com o uso de sistemas de identificação biométrica. Além disso, essa outra forma de utilizar a solução serve como alternativa ao sistema anterior em casos que o acesso seja pontual, evitando a necessidade de cadastramento por meio da coleta de dados biométricos. Nesse sentido, caso, por exemplo, seja realizada uma visita externa ao Instituto Apontar, o uso da solução ocorrerá de maneira mais simples, com representantes da Instituto previamente realizando o cadastro do visitante e, posteriormente, fornecendo um cartão cadastrado para entrada desse indivíduo nas
+&nbsp;&nbsp;&nbsp;&nbsp;Essa implementação visa atender usuários que apresentem dificuldades físicas com o uso de sistemas de identificação biométrica. Além disso, essa outra forma de utilizar a solução serve como alternativa ao sistema anterior em casos que o acesso seja pontual, evitando a necessidade de cadastramento por meio da coleta de dados biométricos. Nesse sentido, caso, por exemplo, seja realizada uma visita externa ao Instituto Apontar, o uso da solução ocorrerá de maneira mais simples, com representantes do Instituto previamente realizando o cadastro do visitante e, posteriormente, fornecendo um cartão cadastrado para entrada desse indivíduo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa alternativa se dá pela aproximação de um cartão cadastrado no sensor específico da solução. É importante destacar que não há a necessidade de contato do cartão com o sensor, permitindo que, posteriormente, o módulo responsável pela leitura do cartão seja colocado no interior de uma estrutura que vise sua proteção e prolongue seu tempo de funcionamento. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Após isso, os dados presentes no cartão serão lidos e comparados com aqueles presentes na base de dados do Instituto. Caso seja verificado que este é um cartão cadastrado, o dispositivo IoT irá fornecer 3 feedbacks sobre o sucesso da operação, sendo eles o acendimento de um LED verde, um sinal sonoro e uma mensagem de boas-vindas no visor LCD, além de ocorrer a abertura da fechadura. Caso a leitura falhe ou seja utilizado um cartão não autorizado, serão também emitidos 3 sinais indicando a falha de operação, sendo eles o acendimento de um LED vermelho, um sinal sonoro e uma solicitação, no visor LCD, que o usuário tente novamente o processo de leitura.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Visando facilitar a compreensão do processo acima descrito, tem-se, na Figura 20, um diagrama que expõe como ocorre o fluxo de entradas e saídas no contexto de uso da identificação por tag RFID:
+
+<br>
+
+<div align="center">
+<sub>Figura 20 - Fluxo de saídas: Leitor RFID</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/protipo offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Assim como ocorria no processo de cadastramento de digitais para o uso do reconhecimento por biometria, aqui também é necessário que seja feito o cadastro de novos cartões/tags para o funcionamento da solução. Esse cadastro é realizado por meio da utilização de um "cartão mestre", um cartão que, quando lido pelo sensor, ativa o modo de cadastramento de novos dispositivos com tecnologia RFID. Sendo assim, para efetivar o cadastro de um novo cartão, basta aproximar o cartão mestre do leitor, para iniciar o modo de cadastro, seguido do posicionamento o cartão/tag que será cadastrado. Com os passos anteriores concluídos, basta que o cartão mestre seja reaproximado para finalizar o modo de cadastro.No estágio atual da solução, há somente um dispositivo responsável pelo cadastro e leitura na solução, entretanto, planeja-se, futuramente, a separação dessas função, gerando um dispositivo que terá uso exclusivo de leitura e um destinado somente a cadastramento, aumentando assim a segurança do sistema e permitindo que a solução atenda mais diretamente a Persona do Analista de Dados Antonio, descrita na [Seção 3.2.1.](#321-personas)
+
+&nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura ou cadastramento), estando essa organização exposta a seguir:
+
+```c++
+void inserirCodigo(aqui){
+  char* obs = "Apagar este trecho após adicionar código"
+}
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [`nomeDaPasta`](./caminhoDaPasta), especificamente, no arquivo de implementação [`arquivoDeImplementação.cpp`](./caminhoDoArquivoDeImplementação).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, objetivando averiguar o funcionamento da solução em variadas situações, elaborou-se casos de teste para o dispositivo IoT. Tais situações, suas descrições, requisitos, resultados esperados e observações são apresentados a seguir, no Quadro 9:
 
 
+<br>
+
+<div align="center">
+<sub>Quadro 9 - Casos de teste identificação por RFID</sub>
+<br>
+<br>
+
+| **#** | **Descrição**  | **Pré-condição**   | **Procedimento de teste**   | **Pós-condição/Resultado esperado**   | **Observações**     |
+| ----- | -------------- | ------------------ | --------------------------- | ------------------------------------- | ------------------- |
+| 01    | Identificação de RFID com sucesso      | Dispositivo ativo; cartão RFID válido    | Aproximar o cartão ao sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                                    | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado via RFID”; fechadura é destrancada. | Confirmar comunicação do RFID com a placa ESP32.                        |
+| 02    | Falha na identificação com RFID         | Dispositivo ativo; cartão RFID inválido    | Aproximar cartão não cadastrado do sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                       | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |                         |
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+#### 3.4.2.3. Casos de teste
 
 _Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
 
