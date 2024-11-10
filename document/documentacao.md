@@ -22,7 +22,7 @@
 
 <br>
 
-# <a name="c1"></a>1. Introdução
+# `<a name="c1"></a>`1. Introdução
 
 &nbsp;&nbsp;&nbsp;&nbsp;O presente trabalho tem como objetivo descrever o processo de elaboração do projeto construído pelo Grupo 5 (ESP-42) da Turma 14 do primeiro ano de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/) em parceria com o [Instituto Apontar](https://institutoapontar.org.br/). A parceria de projeto configura-se como parte do sistema de ensino do Inteli, no qual estudantes devem desenvolver projetos que solucionem problemas reais das empresas parceiras enquanto constroem habilidades de gestão de projetos, desenvolvimento de software e liderança através da combinação de teoria e prática ao longo de um período de 10 semanas.
 
@@ -34,11 +34,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, visando melhorar a qualidade dos serviços prestados pela ONG e ter uma visão mais ampla de como ocorrem os fluxos de pessoas dentro do imóvel, tem-se como objetivo automatizar o processo supracitado.[[2]](#6-referências)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o problema enfrentado pelo parceiro e sobre os objetivos do projeto estão disponíveis na [Seção 3.1.3.1.](#3131-qual-é-o-problema-a-ser-resolvido) 
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o problema enfrentado pelo parceiro e sobre os objetivos do projeto estão disponíveis na [Seção 3.1.3.1.](#3131-qual-é-o-problema-a-ser-resolvido)
 
 ## 1.2 Proposta da solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
+&nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.)>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
 
 Detalhes sobre a proposta de solução para a questão do parceiro estão disponíveis na [Seção 3.1.3.2.](#3132-qual-a-solução-proposta-visão-de-negócios).
 
@@ -46,19 +46,17 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 
 &nbsp;&nbsp;&nbsp;&nbsp;Compreendendo as necessidades do parceiro, a solução tem dois pontos centrais na superação da problemática apresentada, sendo eles o uso de dados biométricos e a geração de dados sobre o fluxo de pessoas no prédio.
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;A priori, o uso de dados biométricos na solução almeja garantir a veracidade das informações coletadas no momento de registro de novos visitantes, visto a irreprodutibilidade desses dados. Os dados biométricos usados na solução se propõe a ser provenientes da impressão digital dos visitantes. Além disso, a solução busca ainda fornecer informações relevantes sobre como ocorrem os fluxos de pessoas na sede do parceiro, coletando dados sobre o tempo de permanência nas instalações do instituto e a frequência das visitas de cada visitante, armazenando-as para acesso do parceiro.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa maneira, a solução se destaca não só por contribuir para a segurança e controle de fluxo de pessoas nas instalações do parceiro, mas também por permitir a tomada de decisões estratégicas sobre o espaço em questão por meio dos dados gerados e armazenados pelos seus sistemas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida) 
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida)
 
-# <a name="c2"></a>2. Metodologia (sprint 3)
+# `<a name="c2"></a>`2. Metodologia (sprint 3)
 
 _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
 
-
-# <a name="c3"></a>3. Desenvolvimento e Resultados
+# `<a name="c3"></a>`3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -118,17 +116,17 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 &nbsp;&nbsp;&nbsp;&nbsp;A **ameaça de produtos e serviços substitutos**, que trata do risco de os produtos ou serviços de uma empresa serem substituídos por alternativas que atendem às mesmas necessidades ou desejos dos clientes de maneira semelhante ou mais eficiente, está localizada no canto inferior direito da imagem.
 
-&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, há uma particularidade que deve ser considerada, pois, apesar de, no Brasil, a quantidade de EdTechs, empresas que desenvolvem soluções tecnológicas para a oferta de serviços relacionados à educação, que poderiam oferecer serviços substitutos àqueles do Instituto, ser grande, a organização ainda se sobresai em seu nicho. 
+&nbsp;&nbsp;&nbsp;&nbsp;No caso do Instituto Apontar, há uma particularidade que deve ser considerada, pois, apesar de, no Brasil, a quantidade de EdTechs, empresas que desenvolvem soluções tecnológicas para a oferta de serviços relacionados à educação, que poderiam oferecer serviços substitutos àqueles do Instituto, ser grande, a organização ainda se sobresai em seu nicho.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Tal fato ocorre porque as EdTechs enxergam a educação como oportunidade de negócio, e, por isso, oferem serviços buscando a lucratividade. Já o apontar presta seus serviços buscando impacto social, atingindo crianças e adolescentes em estado de vulnerabilidade social que, provavelmente, não poderiam acessar os produtos oferecidos pelas EdTechs, e, por isso, não tem um risco alto de ser substituído por outras soluções do mercado.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, apesar dessas EdTechs apresentarem soluções que possam substituir o Apontar, sua segmentação para trabalhar com crianças de baixa renda o tornam menos substituível, com poucas opções semelhantes, como escolas públicas com recursos para superdotados [[10]](#6-referências) e outras raras instituições focadas em educação especial que oferecem auxílio aos alunos necessitados. 
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, apesar dessas EdTechs apresentarem soluções que possam substituir o Apontar, sua segmentação para trabalhar com crianças de baixa renda o tornam menos substituível, com poucas opções semelhantes, como escolas públicas com recursos para superdotados [[10]](#6-referências) e outras raras instituições focadas em educação especial que oferecem auxílio aos alunos necessitados.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, ao centro tem-se a **rivalidade entre concorrentes** representando o grau de competição existente entre as empresas que atuam em um mesmo mercado ou setor. Apesar de, quando trata-se de terceiro setor, ser incomum a ideia de concorrência, ela existe no quesito de captação de recursos [[11]](#6-referências).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, as organizações do Terceiro Setor hoje procuram estratégias que garantam sua sustentabilidade frente ao ambiente que muda constantemente. Com o aumento do número de instituições, há a concorrência por recursos financeiros e humanos nesse setor, ou seja, doações e voluntários. Esse número cresceu 7,8% entre 2021 e 2023, passando de 815.677 para 879.326 organizações [[12]](#6-referências), sendo que as ONGs relacionadas à educação são o quarto tipo mais comum de organizações sem fins lucrativos [[13]](#6-referências).
 
-&nbsp;&nbsp;&nbsp;&nbsp;Apesar de todos esses fatores, o Instituto Apontar possui um grande número de parcerias e doadores já estabelecidos, sendo  16 empresas e organizações e 54 doadores pessoa física [[14]](#6-referências). Além disso, eles já tem alguns anos de mercado, atuando desde 2007 no Rio de Janeiro, e uma base de crianças e adolescentes beneficiados bem estabelecida, com cerca de 850 alunos atualmente com seus programas, o que aumenta sua credibilidade com relação a outras ONGs, e, por consequência, limita a força que se refere à rivalide entre concorrentes, deixando-a como média.
+&nbsp;&nbsp;&nbsp;&nbsp;Apesar de todos esses fatores, o Instituto Apontar possui um grande número de parcerias e doadores já estabelecidos, sendo 16 empresas e organizações e 54 doadores pessoa física [[14]](#6-referências). Além disso, eles já tem alguns anos de mercado, atuando desde 2007 no Rio de Janeiro, e uma base de crianças e adolescentes beneficiados bem estabelecida, com cerca de 850 alunos atualmente com seus programas, o que aumenta sua credibilidade com relação a outras ONGs, e, por consequência, limita a força que se refere à rivalide entre concorrentes, deixando-a como média.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a análise das 5 Forças de Porter do mercado no qual o Instituto Apontar se encontra situado demonstra alguns pontos de atenção e desafios, especialmente com relação aos recursos do Instituto, mas também pontos fortes que garantem a sustentabilidade e crescimento, como seus anos de mercado e parcerias já estabelecidas com outras instituições.
 
@@ -168,14 +166,13 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - **Adoção crescente de tecnologias educacionais** : A tecnologia, como o aprendizado adaptativo, oferece oportunidades para o Instituto melhorar a qualidade de seus programas e automatizar processos, tornando sua gestão mais eficiente.
 - **Crescimento da conscientização sobre educação inclusiva** : O aumento da conscientização global sobre a necessidade de inclusão de jovens com superdotação no sistema educacional cria uma demanda crescente por programas como os oferecidos pelo Instituto Apontar. Essa tendência pode abrir novas portas para colaborações com governos e organizações internacionais.
 
-
 **Ameaças ( _Threats_ ):**
 
 - **Mudanças nas políticas de incentivo fiscal** : A sustentabilidade financeira do Instituto pode ser ameaçada por alterações em leis como a Lei Rouanet, que afetam diretamente a captação de recursos via incentivos fiscais. A dependência de tais políticas públicas torna a organização vulnerável a instabilidades legislativas.
 - **Concorrência por doações** : Com o aumento do número de ONGs e projetos sociais disputando recursos e atenção de doadores, o Instituto Apontar precisa constantemente justificar seu impacto e importância para se manter competitivo no setor de captação de recursos.
 - **Crises econômicas** : Em tempos de recessão econômica, as doações tendem a diminuir, o que pode impactar diretamente a capacidade de financiamento do Instituto. Empresas e indivíduos podem reduzir suas contribuições para projetos sociais durante crises financeiras, o que representa uma ameaça constante à saúde financeira da ONG.
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida	
+### 3.1.3. Descrição da Solução a ser Desenvolvida
 
 #### 3.1.3.1. Qual é o problema a ser resolvido
 
@@ -187,7 +184,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### 3.1.3.2. Qual a solução proposta (visão de negócios)
 
-&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução consiste em uma solução em IoT para realização do registro de entradas no Instituto, bem como mapear a localização e permanência de pessoas no edifício. 
+&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução consiste em uma solução em IoT para realização do registro de entradas no Instituto, bem como mapear a localização e permanência de pessoas no edifício.
 
 &nbsp;&nbsp;&nbsp;&nbsp; O sistema se utilizará de coleta de biometria das impressões digitais para validação da identidade dos entrantes, garantindo a segurança dos estudantes e colaboradores do Instituto. Espera-se, também, que por meio desta solução seja possível fazer o controle de horários de entrada e saída de colaboradores da ONG, permitindo a contagem e averiguação do cumprimento de horas de serviço para pagamento.
 
@@ -200,7 +197,7 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - **Preparação de ambiente:** O dispositivo IoT deve ser posicionado ao lado das portas que dão acesso ao Instituto, devendo ser colocados tanto internamente, quanto no ambiente externo. Cabe lembrar que esse é o dispositivo responsável pela averiguação de identidade e coleta de dados biométricos do usuário.
 - **Cadastramento e primeiro uso:** No primeiro uso do dispositivo, é necessário realizar o cadastro de novos usuários, e, para isso, deve ser feita coleta da biometria das impressões digitais do indivíduo, esse processo garante a segurança do dispositivo. É importante destacar que o cadastramento deve ser feito em cada um dos dispositivos implantados por razões de segurança. Caso algum aluno ou colaborador não possua impressões digitais legíveis para uso na solução, esta etapa pode ser substituída pelo uso de um conjunto de fatores de identificação de identidade, como uso de _tags RFID_ disponibilizadas juntamente com o dispositivo principal.
 - **Uso para abertura de portas e registro de entradas/saídas:** Após o cadastramento, para usar o dispositivo para abrir portas ou para registrar a entrada/saída de indivíduos de determinada parte do Instituto, basta que a digital cadastrada seja posicionada sobre o sensor biométrico. Após a leitura, o acesso pode ser liberado ou pode ser solicitada uma nova tentativa. O horário de entrada/saída é automaticamente registrado e enviado para o banco de dados da solução. Por fim, caso algum aluno ou colaborador não possua impressões digitais legíveis para uso na solução, esta etapa pode ser substituída pelo uso de um conjunto de fatores de identificação de identidade, como uso de _tags RFID_ disponibilizadas juntamente com o dispositivo principal.
-- **Visualização de dados de fluxo de pessoas:** Os dados coletados pelo dispositivo IoT, após serem enviados para o banco de dados da solução, ficam disponíveis e podem ser acessados pela equipe autorizada do Instituto Apontar. Com isso, a equipe fica habilitada a realizar operações para visualização desses dados, além da capacidade de fazer o _download_ dessas informações para outras análises. 
+- **Visualização de dados de fluxo de pessoas:** Os dados coletados pelo dispositivo IoT, após serem enviados para o banco de dados da solução, ficam disponíveis e podem ser acessados pela equipe autorizada do Instituto Apontar. Com isso, a equipe fica habilitada a realizar operações para visualização desses dados, além da capacidade de fazer o _download_ dessas informações para outras análises.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ressalta-se que detalhes de uso da solução e do funcionamento de cada uma dessas etapas pode ser encontrados no [Manual de Uso](./outros/placeholder.md).
 
@@ -211,7 +208,6 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 - **Maior controle de entrada:** Com a implementação da solução, o Instituto Apontar será capaz de identificar as pessoas que frequentam seus espaços, permitindo que eles tenham uma gestão precisa de entradas e saídas, aumentando a segurança da sua sede;
 - **Acompanhamento das atividades dos alunos:** Os registros de horários de entrada e saída serão utilizados para traçar a frequência dos estudantes na sede do Instituto, permitindo que as atividades individuais em desenvolvimento pelos alunos sejam contabilizadas e assistidas; e
 - **Registro de horas dos colaboradores:** De maneira semelhante ao quê ocorre com os estudantes, os momentos de entrada e saída dos colaboradores do instituto também serão registrados, permitindo, desta vez, que seja realizado o controle de horas de trabalho para remuneração.
-
 
 #### 3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 
@@ -232,12 +228,13 @@ Sistema de aviso de erro | O sistema deve ser capaz de informar equipe do Instit
 Liberação de acesso | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores) | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto <br> - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar <br> - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado
 Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto <br> - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações <br> - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas 
 
+
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo ESP-42 (2024)</sup>
+`<sup>`Fonte: Material produzido pelos grupo ESP-42 (2024)`</sup>`
+
 </div>
-
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por meio desses critérios, a equipe de trabalho poderá desenvolver a solução objetivando a criação de uma produto que consegue atender aos requisitos do parceiro ao mesmo tempo que é capaz de averiguar seu progresso em termos de critérios atingidos.
 
@@ -252,18 +249,18 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 3 - Canvas de Valor.</sub>
-<br>
-<br>
-<img src="../assets/secao_3/negocios/canvasValor.jpg">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
+`<sub>`Figura 3 - Canvas de Valor.`</sub>`
+`<br>`
+`<br>`
+`<img src="../assets/secao_3/negocios/canvasValor.jpg">`
+`<br>`
+`<br>`
+`<sup>`Fonte: Material produzido pelo grupo ESP 42 (2024).`</sup>`
 
 </div>
 <br>
 
-### 1. Dores: 
+### 1. Dores:
 
 &nbsp;&nbsp;&nbsp;As dores de clientes são as questões que geram problemas em suas vidas. São esses fatores que motivam a busca por uma solução.
 
@@ -271,14 +268,14 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 - **Processos pouco objetivos**: A frequência dos alunos é controlada através de chamadas feitas no papel e o ponto dos funcionários também é registrado no papel. Dessa forma, é um processo muito pouco objetivo e suscetível a erros.
 - **Perda frequente de dados**: Pelos processos pouco objetivos, muitos dados acabam sendo perdidos, uma vez que o responsável pode se esquecer de anotar, ou não lembrar onde alguma folha de papel com informações foi guardada.
 
-### 2. Ganhos: 
+### 2. Ganhos:
 
 &nbsp;&nbsp;&nbsp;Aqui é descrito quais serão os ganhos que os clientes obterão caso consigam a solução correta. Para essa parte do Canvas de Valor, é levado em conta o desejo, ou seja, o melhor cenário possível.
 
 - **Facilidade e Rapidez na obtenção dos dados**: A partir de uma solução real, os dados de pontos de funcionários e frequência de alunos serão obtidos automaticamente, evitando esforços humanos e diminuindo a quantidade de erros.
 - **Monitoramento Preciso e em Tempo Real**: Todos os dados obtidos serão salvos em tempo real em uma planilha Google, por isso, essas informações estarão disponíveis instantaneamente para colaboradores interessados.
 
-### 3. Tarefas do consumidor: 
+### 3. Tarefas do consumidor:
 
 &nbsp;&nbsp;&nbsp;Essa parte do Canvas de Valor tenta entender quais são as tarefas que o consumidor está buscando executar. Isso ajuda a deixar claro que tipo de solução precisa ser obtida.
 
@@ -286,7 +283,7 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 - **Monitoramento de frequência e tempo passado nos espaços da instituição**: Com os dados obtidos e salvos em uma planilha, o Instituto Apontar conseguirá saber quantas vezes o aluno esteve dentro da instituição em um período de dias a escolha do funcionário, além de medir o tempo passado no prédio em cada um desses dias.
 - **Controle de ponto do funcionário**: A solução também contabilizará e armazenará o ponto dos funcionários.
 
-### 4. Analgésicos: 
+### 4. Analgésicos:
 
 &nbsp;&nbsp;&nbsp;Os analgésico criam a perspectiva de como o produto solucionará as dores do cliente. É necessário pensar em produtos que diminuam ou resolvam as dores propostas na análise feita anteriormente.
 
@@ -294,7 +291,7 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 - **Objetividade nos processos de controle**: As frequências dos alunos e pontos dos funcionários que eram feitas no papel agora são realizadas de forma automatizada, tornando os processos de controle mais objetivos.
 - **Armazenamento seguro dos dados**: Por ser 100% de responsabilidade humana, as informações poderiam ser esquecidas ou perdidas. Com a solução, esses dados são armazenados na nuvem de forma automática e sem erros.
 
-### 5. Criadores de ganho: 
+### 5. Criadores de ganho:
 
 &nbsp;&nbsp;&nbsp;Aqui é descrito como as funcionalidades e propostas são capazes de gerar valor às pessoas, pensando em cumprir objetivos maiores do que os que eram esperados pelo cliente.
 
@@ -311,7 +308,7 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 
 &nbsp;&nbsp;&nbsp; Dessa forma, com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos na instituição, além de trazer uma nova forma de registro de pontos dos funcionários. Com essa solução, o parceiro terá um avanço nos métodos de coleta de dados, diminuindo a carga de trabalho humana e aumentando o nível de precisão das informações obtidas. Por fim, o instituto se tornará mais sustentável e terá a opção de aumentar o escopo do projeto, ampliando cada vez mais o nível de tecnologia dentro dos seus prédios.
 
-### 3.1.5. Matriz de Riscos	
+### 3.1.5. Matriz de Riscos
 
 &nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta usada no processo de desenvolvimento de projetos, que facilita a identificação, análise e priorização de riscos que podem impactar os resultados esperados. No contexto do projeto de controle de acesso e frequência do Instituto Apontar, essa metodologia tem como objetivo antecipar possíveis obstáculos, propondo estratégias que minimizem os impactos negativos e, ao mesmo tempo, explorem oportunidades que possam agregar valor ao projeto. Além disso, sua forte relação com os riscos torna a matriz de risco uma excelente ferramenta para ser utilizada em conjunto com outras análises de cenário, como a [Análise SWOT](https://asana.com/pt/resources/swot-analysis), possibilitando mensurar e explorar mais detalhadamente alguns dos tópicos abordados nessas outras análises [[17]](#6-referências).
 
@@ -338,7 +335,6 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 
 <br>
 
-
 <div align="center">
 <sub>Quadro 2 - Matriz de risco detalhada em forma de quadro</sub>
 <br>
@@ -360,7 +356,6 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 | 10  | Atrasos na implementação do sistema                          | Pode comprometer o cronograma geral e a eficácia do projeto.                   | Muito Alto     | 30%                        | Monitorar o progresso regularmente e estabelecer marcos claros de entrega.                                          |
 | 11  | Circuito apresentar falhas graves                            | Pode comprometer o funcionamento do sistema e gerar atrasos.                   | Muito Alto     | 70%                        | Realizar manutenção preventiva e testes regulares nos circuitos para evitar falhas.                                 |
 
-
 <div align="center">
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -371,8 +366,7 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 &nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro acima, a matriz está dividida em "Ameaças", onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Foi realizado também, no Quadro X, uma legenda para a matriz indicando a oportunidades do projeto:
-<br>
-
+`<br>`
 
 <div align="center">
 <sub>Quadro 3 - Matriz de oportunidades detalhada em forma de quadro</sub>
@@ -385,17 +379,15 @@ Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informaç�
 | 01  | Automatização do controle de acesso                | Melhoraria a eficiência na entrada e saída de alunos e colaboradores.                   | Alto                  | 90%                        | Implementar um sistema automatizado com integração ao Google Workspace para agilizar o controle. |
 | 02  | Integração com outros sistemas do Google Workspace | Poderia centralizar informações e melhorar a gestão do tempo.                           | Alto                  | 30%                        | Explorar a integração com calendários e e-mails para um controle de frequência mais robusto.     |
 | 03  | Coleta de dados biométricos                        | Permite análises preditivas sobre a frequência e padrões de entrada.                    | Moderado              | 70%                        | Criar algoritmos que utilizem os dados biométricos para relatórios preditivos.                   |
-| 04  | Possibilidade de patente           | Possibilidade do protótipo virar uma patente             | Alto                  | 70%                        | Desenvolver uma versão estável do sistema para ser confiável e aplicável.               |
+| 04  | Possibilidade de patente                           | Possibilidade do protótipo virar uma patente                                            | Alto                  | 70%                        | Desenvolver uma versão estável do sistema para ser confiável e aplicável.                        |
 | 05  | Criação de um histórico de frequência              | Facilitaria o monitoramento do desempenho e presença dos alunos ao longo do tempo.      | Alto                  | 50%                        | Implementar uma ferramenta de análise histórica para avaliar padrões de comportamento.           |
 | 06  | Melhoria da segurança de dados                     | Com maior segurança, o Instituto poderia se tornar uma referência em proteção de dados. | Muito Alto            | 70%                        | Aplicar as melhores práticas de segurança e proteção de dados para garantir a privacidade.       |
-
 
 <div align="center">
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 <br>
-
 
 &nbsp;&nbsp;&nbsp;&nbsp;Da mesma maneira do quadro de riscos, a seção "Oportunidades" apresenta aspectos positivos que podem ser explorados ao longo do projeto. Cada oportunidade é analisada de acordo com seu possível impacto no projeto, com a coluna "Análise da Oportunidade" destacando os benefícios que podem ser obtidos. A coluna "Nível de Oportunidade" avalia a relevância e o potencial de retorno de cada uma, enquanto a coluna "Plano de Ação" sugere medidas para melhorar essas oportunidades e integrá-las ao projeto.
 
@@ -481,7 +473,7 @@ Para os fins desta Política de Privacidade:
 
 ### 3.2.1. Personas
 
-&nbsp;&nbsp;&nbsp;Segundo a RD Station [[18]](#6-referências) uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta para as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico. 
+&nbsp;&nbsp;&nbsp;Segundo a RD Station [[18]](#6-referências) uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta para as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico.
 
 &nbsp;&nbsp;&nbsp;Pensando no projeto, a criação de personas facilita o entendimento da rotina dos alunos e colaboradores do Instituto Apontar. Através delas, são mapeados os principais perfis, como o analista (Figura 6), o aluno (Figura 7) e o professor (Figura 8). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
 
@@ -490,75 +482,71 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 6 - Persona principal.</sub>
-<br>
-<br>
-<img src="../assets/secao_3/negocios/persona1.png">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
+`<sub>`Figura 6 - Persona principal.`</sub>`
+`<br>`
+`<br>`
+`<img src="../assets/secao_3/negocios/persona1.png">`
+`<br>`
+`<br>`
+`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
 
 </div>
 <br>
 
+A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que vão além da funcionalidade do sistema de controle de acesso e frequência para o Instituto Apontar. Esses requisitos são essenciais para garantir que o sistema funcione de forma eficiente, segura e intuitiva, atendendo às necessidades de desempenho e de escalabilidade exigidas pelo Instituto. Além disso, eles abordam a integridade dos dados, a proteção das informações pessoais dos usuários, e a compatibilidade com a infraestrutura tecnológica existente, como o Google Workspace. A implementação adequada desses requisitos contribuirá para uma experiência de usuário fluida, confiável e adaptada ao ambiente educacional da instituição.
+
 &nbsp;&nbsp;&nbsp;O Antonio é o analista de dados do Instituto Apontar, dessa forma, ele é o responsável pela análise de dados tanto dos alunos quanto dos funcionários da instituição. Por esse motivo, o Antonio é a persona principal, uma vez que o projeto busca auxiliar o monitoramento dos dados, que é o trabalho realizado por ele. O Antonio tem 42 anos de idade, nasceu na Tijuca-RJ e se interessou pelo Instituto Apontar justamente por ter um filho com TEA (Transtorno do Espectro Autista), e ao pesquisar sobre instituições que auxiliam crianças neurodivergentes, encontrou o instituto.
 
-* Dores, necessidades e desejos: Um grande problema enfrentado pelo Antonio é a marcação de presença de alunos do Instituto Apontar. Ele recebe uma lista no papel dos professores e é o responsável por transferir todos os dados para uma planilha. Seu principal desejo é não precisar fazer isso manualmente, utilizando alguma tecnologia que reunisse essas informações de forma automática.
-
-* Interesses e hábitos relacionados ao sistema ou produto: A partir da solução a contagem será feita diretamente no leitor biométrico. Com isso, o Antonio conseguirá eliminar essa tarefa e gastar mais tempo em outras atividades, como a análise e envio dos dados. A tecnologia implementada será utilizada todos os dias pelo Antonio, que acompanhará o nível de frequência dos alunos e funcionários.
-
-* Nível de letramento digital: O Antonio é um analista de dados bastante capaz de exercer seu trabalho, ele domina áreas da tecnologia como o Google Excel e sabe algumas linguagens de programação. Por esse motivo, ela terá uma maior facilidade ao se adaptar à solução.
+- Dores, necessidades e desejos: Um grande problema enfrentado pelo Antonio é a marcação de presença de alunos do Instituto Apontar. Ele recebe uma lista no papel dos professores e é o responsável por transferir todos os dados para uma planilha. Seu principal desejo é não precisar fazer isso manualmente, utilizando alguma tecnologia que reunisse essas informações de forma automática.
+- Interesses e hábitos relacionados ao sistema ou produto: A partir da solução a contagem será feita diretamente no leitor biométrico. Com isso, o Antonio conseguirá eliminar essa tarefa e gastar mais tempo em outras atividades, como a análise e envio dos dados. A tecnologia implementada será utilizada todos os dias pelo Antonio, que acompanhará o nível de frequência dos alunos e funcionários.
+- Nível de letramento digital: O Antonio é um analista de dados bastante capaz de exercer seu trabalho, ele domina áreas da tecnologia como o Google Excel e sabe algumas linguagens de programação. Por esse motivo, ela terá uma maior facilidade ao se adaptar à solução.
 
 &nbsp;&nbsp;&nbsp;Com isso, as dores do Antonio serão remediadas, ou seja, o trabalho manual de verificação de presença será eliminado, o que trará um tempo maior para o foco em novas atividades. Em suma, a solução não trará complicações ou dificuldades para o Antonio, por mais que ele tenha conhecimento técnico, ele não precisará dele para usar a solução, uma vez que vai receber os dados no mesmo formato antigo.
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 7 - Persona secundária.</sub>
-<br>
-<br>
-<img src="../assets/secao_3/negocios/persona2.png">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
+`<sub>`Figura 7 - Persona secundária.`</sub>`
+`<br>`
+`<br>`
+`<img src="../assets/secao_3/negocios/persona2.png">`
+`<br>`
+`<br>`
+`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
 
 </div>
 
 <br>
 
-&nbsp;&nbsp;&nbsp;A Mariana Souza é uma estudante do Instituto Apontar. Ela vive na periferia do Rio de Janeiro com sua mãe e três irmãos, além disso, é uma aluna muito esforçada, mas, por conta do seu desempenho, sofria _bullying_ na escola e recentemente foi diagnosticada com altas habilidades. 
+&nbsp;&nbsp;&nbsp;A Mariana Souza é uma estudante do Instituto Apontar. Ela vive na periferia do Rio de Janeiro com sua mãe e três irmãos, além disso, é uma aluna muito esforçada, mas, por conta do seu desempenho, sofria _bullying_ na escola e recentemente foi diagnosticada com altas habilidades.
 
-* Dores, necessidades e desejos: Sua principal dor é o tempo de espera para acessar o prédio do instituto, uma vez que a liberação é feita através de algum funcionário da instituição. Por isso, sua principal necessidade é um método mais rápido de liberação na entrada.
-
-* Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a identificação será feita automaticamente pela leitura biométrica, agilizando o processo de liberação das portas. A Mariana utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
-
-* Nível de letramento digital: A Mariana tem um computador e consegue utilizá-lo muito bem, tendo diversos sistemas instalados que a auxilia no seu desempenho escolar. Entretanto, esses conhecimentos não serão necessários para a aluna, visto que a única utilização que ela fará vai ser a verificação da identidade na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
+- Dores, necessidades e desejos: Sua principal dor é o tempo de espera para acessar o prédio do instituto, uma vez que a liberação é feita através de algum funcionário da instituição. Por isso, sua principal necessidade é um método mais rápido de liberação na entrada.
+- Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a identificação será feita automaticamente pela leitura biométrica, agilizando o processo de liberação das portas. A Mariana utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
+- Nível de letramento digital: A Mariana tem um computador e consegue utilizá-lo muito bem, tendo diversos sistemas instalados que a auxilia no seu desempenho escolar. Entretanto, esses conhecimentos não serão necessários para a aluna, visto que a única utilização que ela fará vai ser a verificação da identidade na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
 
 &nbsp;&nbsp;&nbsp;Sabendo que a solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, a Mariana está diretamente ligada à solução, mesmo que não tenha um benefício direto. Por isso, ela é a persona secundária do projeto.
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 8 - Persona terceária.</sub>
-<br>
-<br>
-<img src="../assets/secao_3/negocios/persona3.png">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
+`<sub>`Figura 8 - Persona terceária.`</sub>`
+`<br>`
+`<br>`
+`<img src="../assets/secao_3/negocios/persona3.png">`
+`<br>`
+`<br>`
+`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
 
 </div>
 
 <br>
-&nbsp;&nbsp;&nbsp;Laura é professora no Instituto Apontar e é apaixonada por física, o que também despertou sua vocação para o ensino. Para seguir esse caminho, ela se formou em pedagogia e candidatou-se a uma vaga de professora no Instituto Apontar, onde foi contratada.
+   Laura é professora no Instituto Apontar e é apaixonada por física, o que também despertou sua vocação para o ensino. Para seguir esse caminho, ela se formou em pedagogia e candidatou-se a uma vaga de professora no Instituto Apontar, onde foi contratada.
 
 &nbsp;&nbsp;&nbsp;Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
 
-* Dores, necessidades e desejos: Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês, que é trabalhoso e chato, além de ser contra o meio ambiente.
-
-* Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a marcação do ponto será feita automaticamente por meio da leitura biométrica, agilizando o processo e diminuindo desperdícios. A Laura utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
-
-* Nível de letramento digital: A Laura é formada e consegue lidar com o básico das tecnologias em geral, ela tem conhecimento intermediário em Word, Excel, PowerPoint e Canvas. Entretanto, esses conhecimentos não serão necessários, visto que a única funcionalidade que ela precisa é colocar sua digital na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
+- Dores, necessidades e desejos: Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês, que é trabalhoso e chato, além de ser contra o meio ambiente.
+- Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a marcação do ponto será feita automaticamente por meio da leitura biométrica, agilizando o processo e diminuindo desperdícios. A Laura utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
+- Nível de letramento digital: A Laura é formada e consegue lidar com o básico das tecnologias em geral, ela tem conhecimento intermediário em Word, Excel, PowerPoint e Canvas. Entretanto, esses conhecimentos não serão necessários, visto que a única funcionalidade que ela precisa é colocar sua digital na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
 
 Para melhor visualização das personas, clique [aqui](https://www.canva.com/design/DAGUOgtY9Q0/UD8wSyc_wDAgJPwgyF6eXg/edit?utm_content=DAGUOgtY9Q0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
@@ -569,13 +557,13 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 9 - Impacto da solução.</sub>
-<br>
-<br>
-<img src="../assets/secao_3/negocios/personasESP.png">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
+`<sub>`Figura 9 - Impacto da solução.`</sub>`
+`<br>`
+`<br>`
+`<img src="../assets/secao_3/negocios/personasESP.png">`
+`<br>`
+`<br>`
+`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
 
 </div>
 <br>
@@ -584,21 +572,134 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura X), analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna (Figura X) é escolhida como secundária e a Laura (Figura X) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)
+### 3.2.2. Jornada do Usuário e Storyboard
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
+#### 3.2.2.1. Jornada do Usuário
 
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[3.2.2.1.1]](#6-referências). Através dessa análise, é possível entender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas. 
 
-_Coloque aqui seu Storyboard:_
+&nbsp;&nbsp;&nbsp;Essa ferramenta é utilizada quando um novo produto está sendo desenvolvido. É a partir dela que a empresa detalha, através de histórias, cada uma das interações, tornando a jornada mais otimizada, eficiente e intuitiva. A seguir estão as jornadas do usuário desenvolvidas para o projeto aqui descrito.
 
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+- Entrada e saída do aluno: A jornada a seguir descreve as interações da persona Mariana, aluna, ao entrar e sair do Instituto:
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Entrada de Aluno</sub>
+<img src="../assets/secao_3/ux/jornada_1.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jonada acima é representado pela saída de Mariana do Instituto. Com isso, os insights são que, inicialmente, os alunos terão receio de que o equipamento não funcione corretamente, tornando-os apreensivos. Com isso, torna-se essencial a presença de algum funcionário do instituto na recepção para agir em caso de alguma falha no sistema. Isso, além de garantir o funcionamento do Instituto, faz com que os alunos se sintam mais seguros.
+
+<br>
+
+-  Relatórios: A jornada a seguir descreve as interações da persona Antonio, analista de dados, ao gerar um relatório para os pais dos alunos:
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Geração de Relatórios</sub>
+<img src="../assets/secao_3/ux/jornada_2.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo envio do relatório gerado para os pais e/ou responsáveis pelos alunos. Com isso, o principal insight que podemos tirar é que os dados devem ser precisos e completos. Assim, caso haja alguma falha no sistema, deve ser possível com que algum funcionário registre a entrada ou saída do aluno de maneira manual, para que no fim os relatórios estejam cem porcento coerentes com a realidade.
+<br>
+
+-  Entrada e saída do funcionário: A jornada a seguir descreve as interações da persona Laura, professora, ao entrar e sair do Instituto:
+
+### 3.2.2. Jornada do Usuário e Storyboard
+
+#### 3.2.2.1. Jornada do Usuário
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Entrada de Funcionários</sub>
+<img src="../assets/secao_3/ux/jornada_3.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pela saída da professora do Instituto. Com isso, o principal insight tirado é que, caso a funcionária seja a primeira a chegar e o sistema falhe, deve ter uma opção de registro manual para que seja registrada o início da jornada de trabalho. Assim, há uma segurança maior da professora ao interagir com o sistema.
+<br>
+
+-  Cadastro: A jornada a seguir descreve as interações necessárias para cadastrar novos alunos ou funcionários
+
+<div align="center">
+<sub>Figura 4 - Jornada do Usuário de Cadastro</sub>
+<img src="../assets/secao_3/ux/jornada_4.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo cadastro e, posteriormente, teste do usuário. Com isso, percebe-se que há uma insegurança em relação aos dados. Pensando nisso, tem-se como insight a implementação de uma política de dados transparente, para que o usuário sinta-se seguro em relação aos dados coletados.
+
+&nbsp;&nbsp;&nbsp;Por fim, conclui-se que através da jornada do usuário é possível identificar várias possíveis melhorias em relação a usabilidade e acessibiidade, baseando-se no sentimento do usuário ao interagir com a solução proposta. Como mencionado acima, foi possível extrair ao menos um insight por jornada criada, de modo a melhorar o produto e a sua futura implementação real, ajudando principalmente na mitigação de possíveis problemas e frustrações que poderia causar no usuário.
+
+#### 3.3.2.2. Storyboard
+
+&nbsp;&nbsp;&nbsp;Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[3.2.2]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;A criação de um storyboard pode ser de extrema importância no desenvolvimento de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[3.2.2]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Mariana.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_1.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada de Mariana, uma estudante do Instituto Apontar, utilizando o sistema de acesso digital.
+
+&nbsp;&nbsp;&nbsp; No primeiro quadro, pode-se ver Mariana chegando ao instituto com faz todo dia. No segundo quadro Mariana se dirige a porta com um leitor digital de biometria. No terceiro quadro, ela posiciona o dedo no leitor, conforme pedido pelo display do dispositivo, após isso, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Mariana entre no instituto. No quinto quadro Mariana dirige-se a sua sala. No quadro final mariana pode acompanhar sua aula após ter tido sua presença validada pelo dispostivo.
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Professora Laura.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_2.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada e batimento de ponto da professora Laura através do sistema de acesso digital e da confirmação da presença dos alunos no sistema durante a aula
+
+&nbsp;&nbsp;&nbsp;No primeiro quadro, pode-se ver Laura chegando ao instituto com faz todo dia. No segundo quadro Laura se dirige a porta com um leitor digital de biometria. No terceiro quadro, ela posiciona o dedo no leitor, conforme pedido pelo display do dispositivo, após isso, o sistema responde ao reconhecimento da digital de Laura registrando seu ponto e confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Laura entre no instituto. No quinto quadro Mariana dirige-se a sua sala. No quadrao final, a professora marca os alunos que estão presentes na sala para que depois essa lista seja comparada com a lista registrada pelo sensor biométrico.
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Antônio.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_3.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;No terceiro storyboard, é Antônio é visto chegando ao Instituto Apontar, onde ele trabalha como Analista de dados. Para entrar no Instituto, Antônio coloca o dedo no sensor biométrico ao lado da porta, o sensor reconhece sua digital e realiza 4 ações simultâneas, abre a porta para que Antônio possa entrar, aciona um buzzer por alguns milisegundos, um led verde e mostra no LCD a mensagem: "Bem-Vindo, Antônio!" como feedbacks para o usuário entender que o sistema reconheceu sua digital.
+
+&nbsp;&nbsp;&nbsp;Após essa ação, Antônio pode entrar no instituto. Ele se encaminha para sua sala, passando por uma sala de aula, para começar seu dia de trabalho. Ao chegar lá, a primeira coisa que ele faz é visualizar as entradas e saídas da catraca, para verificar se não houve nenhuma tentativa de burlar o sistema enquanto ele estava fora. Ele pode [ver informações](https://www.figma.com/design/zI6zdBFoqs0z9RGKt2nK8r/Wireframe?node-id=0-1&t=rvSE809wkadUuJ1X-1) como o nome da pessoa que entrou, a hora, cargo no instituto e a porta por qual ela entreou. E no caso de tentativas que foram barradas, a hora e a porta.
+
+&nbsp;&nbsp;&nbsp;Então, depois dessa verificação de rotina, por ser o fim do mês, Antônio também gera o relatório de presença dos estudantes do Instituto. Esse relatório é gerado com grande precisão, já que são cruzadas as informações das chamadas que os professores fazem em sala de aula com o sistema de monitoramento e controle de acesso do instituto. Esse relatório é feito de forma rápida, comparada à muitas outras escolas que fazem isso manualmente, já que Antônio tem o auxílio do sistema de entrada e conferência de presença do grupo BiMu, que automatiza esse processo.
+
+&nbsp;&nbsp;&nbsp;Por fim, com relação aos 3 storyboards abordados ao longo desta seção (3.3.2.2.) podemos ter uma melhor visualização de como a solução desenvolvida aparece no dia a dia de cada uma das personas do projeto, já que agora temos essas pequenas "histórias em quadrinhos" de cada uma delas. Isso nos permite identificar mais oportunidades para o produto e entender mais profundamente cada jornada. 
+
+&nbsp;&nbsp;&nbsp;Em conclusão, o uso de storyboards e jornadas de usuários é de extrema importância, pois fornecem uma visão detalhada da experiência do usuário mapeando suas emoções, interações com a solução e pontos críticos de cada uma dessas etapas. Com o uso dessas ferramentas, a equipe torna-se capaz de adaptar a solução de forma mais eficaz garantindo assim um produto final alinhado com as expectativas e necessidades do cliente.
+
 
 ## 3.3. Solução Técnica
 
@@ -631,20 +732,43 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 <br>
-&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha.
+   A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha.
 
 &nbsp;&nbsp;&nbsp;Esses requisitos beneficiam diretamente todas as personas. O Antonio precisa ter e analisar os dados de alunos e funcionários, por isso, o cadastro (RF01), a coleta (RF02) e o acesso aos dados (RF06 e RF07) é de grande beneficio para ele. A Mariana, que é a aluna, precisará compreender se a solução está funcionando corretamente, por isso, os feedbacks sonoros (RF04) e visuais (RF03) é de grande importâcia para ela. Por fim, a Laura, que é a professora, terá uma nova maneira de bater ponto no instituto, por isso, esse requisito (RF05) é importante para ela.
 
 &nbsp;&nbsp;&nbsp;Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitos de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como a cor dos leds no feedback visual. Dessa maneira, com o planejamento de funcionalidades concluído, o time de desenvolvimento sabe por onde começar o projeto final e quais requisitos precisará cumprir.
 
-### 3.3.2. Requisitos Não Funcionais (sprint 2)
+### 3.3.2. Requisitos Não Funcionais
 
-_Descreva quais são os requisitos não funcionais e sua relação com aspectos de qualidade seguindo a norma ISO25010 (visão de aspectos de qualidade). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp;&nbsp;&nbsp;A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que vão além da funcionalidade do sistema de controle de acesso e frequência para o Instituto Apontar. Esses requisitos são essenciais para garantir que o sistema funcione de forma eficiente, segura e intuitiva, atendendo às necessidades de desempenho e de escalabilidade exigidas pelo Instituto. Além disso, eles abordam a integridade dos dados, a proteção das informações pessoais dos usuários, e a compatibilidade com a infraestrutura tecnológica existente. A implementação adequada desses requisitos contribuirá para uma experiência de usuário fluida, confiável e adaptada ao ambiente educacional da instituição.
 
-| **RNF#** | **Descrição**                                             | **Aspecto de qualidade**             |
-| -------- | --------------------------------------------------------- | ------------------------------------ |
-| RNF01    | Ex. O painel dashboard deve estar disponível 99% do tempo | Ex. Disponibilidade                  |
-| RNF02    | Preencha aqui seus requisitos                             | Preencha aqui o aspecto de qualidade |
+<br>
+<div align="center">
+<sub>Quadro 5 - Requisitos não Funcionais em forma de quadro</sub>
+</div>
+<br>
+<br>
+
+| **RNF#** | **Descrição**                                                                                              | **Aspecto de qualidade** | **Referência ao Negócio**                                                                                                                                          | **Teste**                                                                                                                                                                                                                                           | **Caso de Aceite**                                                                                                                                                     | **Caso de Recusa**                                                                                                                                                       | **Prioridade** |
+| -------- | ---------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
+| RNF01    | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.                           | Eficiência de performance | Este requisito atende à demanda por um sistema rápido e eficiente, garantindo agilidade no processo de identificação.                                               | Realizar testes de desempenho para medir o tempo de resposta do sistema em condições normais e em condições de pico de uso. Repetir o teste várias vezes para garantir que o tempo médio permaneça dentro dos limites especificados.                | O sistema identifica corretamente os usuários em menos de 5 segundos em 95% das tentativas.                                                                            | O sistema demora mais de 5 segundos em 5% ou mais das tentativas, indicando baixa eficiência.                                                                           |Não           |
+| RNF02    | O sistema deve garantir a confidencialidade dos dados biométricos.                                         | Segurança                | Este requisito atende à necessidade de proteger dados sensíveis dos usuários, conforme regulamentos de privacidade e segurança (LGPD).                              | Conduzir testes de autenticação e autorização, verificando o acesso a dados biométricos por usuários não autorizados. Realizar testes de invasão para simular possíveis ataques e avaliar a robustez das medidas de proteção de dados.             | Usuários não autorizados são bloqueados ao tentar acessar dados biométricos, e tentativas de invasão são identificadas e prevenidas.                                  | Usuários não autorizados conseguem acessar dados biométricos ou o sistema não identifica tentativas de invasão.                                                         | Sim          |
+| RNF03    | O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados.         | Confiabilidade           | Este requisito assegura a confiabilidade do sistema, evitando perda de dados durante interrupções de rede.                                                          | Conduzir testes de falha de rede, desconectando o sistema da rede e verificando se os dados são armazenados localmente. Após a restauração da rede, confirmar a sincronização correta dos dados armazenados localmente com o servidor principal.  | O sistema armazena os dados localmente durante a falha de rede e sincroniza todos os dados com o servidor assim que a conexão é restabelecida.                         | Dados são perdidos durante a falha de rede, ou não sincronizam corretamente ao restaurar a conexão.                                                                     | Sim           |
+| RNF04    | O sistema deve conseguir armazenar dados de 10.000 alunos.                                | Manutenibilidade         | Este requisito proporciona escalabilidade, já que o instituto atualmente conta com menos de 1.000 alunos, permitindo o crescimento do volume de dados sem comprometer a performance do sistema.                                   | Realizar testes de estresse para verificar se o sistema consegue armazenar e acessar dados com um volume 10 vezes maior do que o atual sem perda significativa de desempenho. | O sistema armazena e acessa informações de até 10.000 alunos sem perda perceptível de desempenho ou erros de processamento.                                            | O sistema apresenta lentidão significativa ou falhas ao acessar ou armazenar dados para volumes próximos de 10.000 alunos.                                              | Não           |
+| RNF05    | O sistema de cadastro de digital seja feita em um computador separado da catraca.                                 | Usabilidade            | Este requisito permite maior flexibilidade no uso do sistema, pois o cadastro de digital pode ser realizado em qualquer ponto de acesso.                           | Testar o cadastro de digitais em computadores do instituto e verificar se o acesso é autenticado corretamente.| A digital cadastrada em qualquer computador do instituto permite o acesso correto pelo sistema.                                                                        | A digital cadastrada em um computador não é reconhecida pelo sistema, ou o acesso não é autenticado corretamente nas catracas.                                          | Não           |
+
+<div align="center">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;A ISO25010 é um padrão de qualidade de software utilizado para a criação dos requisitos não funcionais acima. Ela define características importantes como a usabilidade, confiabilidade, segurança, entre outras [[3.3.2]](#6-referências). A partir disso, os requisitos não funcionais são desenvolvidos e auxiliam a entender os objetivos do sistema, ou seja, o quê a solução final precisa ter para funcionar da forma planejada. A partir disso, o time de desenvolvimento pode iniciar a construção da aplicação, uma vez que todas as etapas estão definidas. Além disso, os requisitos não funcionais contam com o aspecto de qualidade, garantindo atributos como desempenho, usabilidade e confiabilidade para a aplicação, entre outros. Ademais, também é descrito como requisitos podem ser testados, garantindo a funcionalidade total da solução.
+
+&nbsp;&nbsp;&nbsp;Esses requisitos beneficiam diretamente todas as personas. O Antonio precisa cadastrar os alunos sem se preocupar em locomoção (RNF05) e, além disso, precisa ter acesso a todos os dados, por isso, nenhuma informação pode ser perdida, mesmo em caso de falhas do sistema (RNF03), por fim, ele não quer se preocupar com reformular o sistema com o aumento de alunos no futuro (RNF04). A Mariana, que é a aluna, precisa ser reconhecida o mais rápido possível para ter acesso eficiente ao instituto (RNF01), também é necessário que seus dados sejam mantidos seguros (RNF02). A Laura, que é a professora, precisa que os dados de marcação de ponto sejam corretamente armazenados, sendo assim, se beneficia diretamente RNF03. As RNF06 e RNF07 envolvem diretamente todas as personas, uma vez que auxiliam a qualidade do sistema, pensando no presente e no futuro e evitando eventuais problemas.
+
+&nbsp;&nbsp;&nbsp;Com a análise dos requisitos funcionais e não funcionais finalizada, o desenvolvimento da solução é repartido em diversas _tasks_, que serão realizadas individualmente na elaboração da aplicação. Sendo assim, é possível organizar o processo de criação do item final, fazendo tarefas, testando-as e aprovando-as uma a uma, evitando quaisquer tipos de dependências entre elas. Com isso, a solução é facilitada, melhorando a qualidade do produto final.
 
 ### 3.3.4. Arquitetura da Solução (sprint 3)
 
@@ -679,10 +803,10 @@ Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, 
 - _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
   _Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
 
-| **Componente**             | **Descrição**                                                                                                                                                               | **Tipo**              |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| E.g. *ESP32* WROOM 32 Devkit | E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos... | E.g. Microcontrolador |
-| E.g. sensor XPTO           | E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...                                                                                        | E.g. Sensor           |
+| **Componente**              | **Descrição**                                                                                                                                                               | **Tipo**              |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| E.g._ESP32_ WROOM 32 Devkit | E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos... | E.g. Microcontrolador |
+| E.g. sensor XPTO            | E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...                                                                                        | E.g. Sensor           |
 
 ### 3.3.6. Arquitetura Refinada da Solução (sprint 5)
 
@@ -696,18 +820,17 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, *LEDs* e sensores, integrados a uma placa de desenvolvimento *ESP32*. 
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, _LEDs_ e sensores, integrados a uma placa de desenvolvimento _ESP32_.
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Wokwi [[20]](#6-referências) é um simulador de eletrônica online que pode ser utilizado para simular arduíno, *ESP32* e várias outras placas. Utilizando o simulador de *ESP32* desse site, construiu-se o protótipo a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp;O Wokwi [[20]](#6-referências) é um simulador de eletrônica online que pode ser utilizado para simular arduíno, _ESP32_ e várias outras placas. Utilizando o simulador de _ESP32_ desse site, construiu-se o protótipo a seguir:
 
 [Clique aqui para acessar a simulação](https://wokwi.com/projects/412756928914677761)
 
-&nbsp;&nbsp;&nbsp;&nbsp;A seguir, registramos diversas situações de teste, incluindo diferentes interações de entrada (como o pressionar de botões) e as respostas de saída (como o acionamento de *LEDs*) geradas pelo sistema no simulador. Esses testes foram projetados para garantir que o sistema responda corretamente a diferentes cenários, abrangendo tanto casos de sucesso quanto possíveis falhas.
+&nbsp;&nbsp;&nbsp;&nbsp;A seguir, registramos diversas situações de teste, incluindo diferentes interações de entrada (como o pressionar de botões) e as respostas de saída (como o acionamento de _LEDs_) geradas pelo sistema no simulador. Esses testes foram projetados para garantir que o sistema responda corretamente a diferentes cenários, abrangendo tanto casos de sucesso quanto possíveis falhas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os testes cobrem várias funcionalidades do protótipo, como o registro de ponto, a validação de biometria e o uso de *RFID*, sempre considerando tanto o alinhamento técnico quanto a experiência do usuário. A tabela abaixo exemplifica essas interações, seguindo as nomenclaturas já estabelecidas anteriormente. Além disso, figuras do simulador serão utilizadas para ilustrar os testes realizados, destacando o comportamento do protótipo em situações representativas.
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes cobrem várias funcionalidades do protótipo, como o registro de ponto, a validação de biometria e o uso de _RFID_, sempre considerando tanto o alinhamento técnico quanto a experiência do usuário. A tabela abaixo exemplifica essas interações, seguindo as nomenclaturas já estabelecidas anteriormente. Além disso, figuras do simulador serão utilizadas para ilustrar os testes realizados, destacando o comportamento do protótipo em situações representativas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para a simulação deste projeto no Wokwi, foi necessário adaptar alguns componentes, uma vez que o simulador não possui suporte para o sensor biométrico e o módulo *RFID*. Como alternativa, o sensor biométrico foi substituído por três botões, que simulam diferentes resultados de leitura biométrica, enquanto o módulo *RFID* foi substituído por dois botões, representando as respostas de sucesso e falha na validação do *RFID*. Essas adaptações permitem a simulação das principais funcionalidades do sistema, garantindo que o comportamento esperado seja reproduzido de forma próxima ao ambiente real.
-
+&nbsp;&nbsp;&nbsp;&nbsp;Para a simulação deste projeto no Wokwi, foi necessário adaptar alguns componentes, uma vez que o simulador não possui suporte para o sensor biométrico e o módulo _RFID_. Como alternativa, o sensor biométrico foi substituído por três botões, que simulam diferentes resultados de leitura biométrica, enquanto o módulo _RFID_ foi substituído por dois botões, representando as respostas de sucesso e falha na validação do _RFID_. Essas adaptações permitem a simulação das principais funcionalidades do sistema, garantindo que o comportamento esperado seja reproduzido de forma próxima ao ambiente real.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta fase do projeto serve como base para os testes futuros com o protótipo físico, garantindo que os componentes essenciais estejam operando de acordo com as expectativas antes da construção do hardware real (Quadro 5).
 
@@ -718,23 +841,21 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <br>
 <br>
 
-| **#** | **Bloco**                        | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída**        | **Descrição**                                                                                                                                                  |
-| :---: | -------------------------------- | ------------------------- | ---------------------- | ----------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  01   | Registro de Ponto                | Botão Azul                | Pressionado            | LED Azul                | Aceso                       | Quando o botão azul é pressionado, o sistema registra o ponto e o LED azul acende para indicar sucesso.3.4.2. Protótipo Físico do Projeto (offline) (sprint 2) |
-|  02   | Validação de Biometria (Sucesso) | Botão Verde               | Pressionado            | LED Verde               | Aceso                       | Quando o botão verde é pressionado, o sistema indica sucesso na validação da biometria e o LED verde acende.                                                   |
-|  03   | Validação de Biometria (Falha)   | Botão Vermelho da direita          | Pressionado            | LED Vermelho            | Aceso                       | Quando o botão vermelho é pressionado, o sistema indica falha na biometria e o LED vermelho acende                                                             |
-|  04   | Processamento                    | -                         | -                      | LED Amarelo             | Aceso durante processamento | O LED amarelo acende enquanto o sistema está processando uma operação (registro de ponto, biometria, *RFID*).                                                    |
-|  05   | Validação *RFID* (Sucesso)         | Botão Amarelo             | Pressionado            | LED Verde               | Aceso                       | Quando o botão amarelo é pressionado, o sistema lê o *RFID* com sucesso e o LED verde acende.                                                                    |
-|  06   | Validação *RFID* (Falha)           | Botão Vermelho da esquerda           | Pressionado            | LED Vermelho            | Aceso                       | Se a leitura do *RFID* falhar, ao pressionar o botão, o LED vermelho acende para indicar falha.                                                                  |
+| **#** | **Bloco**                        | **Componente de entrada**  | **Leitura da entrada** | **Componente de saída** | **Leitura da saída**        | **Descrição**                                                                                                                                                  |
+| :---: | -------------------------------- | -------------------------- | ---------------------- | ----------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  01   | Registro de Ponto                | Botão Azul                 | Pressionado            | LED Azul                | Aceso                       | Quando o botão azul é pressionado, o sistema registra o ponto e o LED azul acende para indicar sucesso.3.4.2. Protótipo Físico do Projeto (offline) (sprint 2) |
+|  02   | Validação de Biometria (Sucesso) | Botão Verde                | Pressionado            | LED Verde               | Aceso                       | Quando o botão verde é pressionado, o sistema indica sucesso na validação da biometria e o LED verde acende.                                                   |
+|  03   | Validação de Biometria (Falha)   | Botão Vermelho da direita  | Pressionado            | LED Vermelho            | Aceso                       | Quando o botão vermelho é pressionado, o sistema indica falha na biometria e o LED vermelho acende                                                             |
+|  04   | Processamento                    | -                          | -                      | LED Amarelo             | Aceso durante processamento | O LED amarelo acende enquanto o sistema está processando uma operação (registro de ponto, biometria,_RFID_).                                                   |
+|  05   | Validação*RFID* (Sucesso)        | Botão Amarelo              | Pressionado            | LED Verde               | Aceso                       | Quando o botão amarelo é pressionado, o sistema lê o*RFID* com sucesso e o LED verde acende.                                                                   |
+|  06   | Validação*RFID* (Falha)          | Botão Vermelho da esquerda | Pressionado            | LED Vermelho            | Aceso                       | Se a leitura do*RFID* falhar, ao pressionar o botão, o LED vermelho acende para indicar falha.                                                                 |
 
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 <br>
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;O circuíto abaixo foi desenvolvido com o objetivo de simular todas as interações com o usuário e entender como o sistema pode funcionar positivamente ou negativamente. A partir disso, correções e melhorias são apliacadas (Figura 10).
-
 
 <br>
 <div align="center">
@@ -794,7 +915,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 4**: O led amarelo aceso indica que o sistema está processando algum tipo de informação, seja de *RFID*, sensor biométrico ou similares (Figura 14).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 4**: O led amarelo aceso indica que o sistema está processando algum tipo de informação, seja de _RFID_, sensor biométrico ou similares (Figura 14).
 
 <br>
 
@@ -810,7 +931,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 5**: O aluno impossibilitado de utilizar o acesso por meio de leitura biométrica receberá um cartão com *RFID*. O botão amarelo simula a passagem do cartão e, ao acender o LED verde, indica que o processo ocorreu exatamente como o planejado, ou seja, o sistema conseguiu ler o cartão *RFID* (Figura 15).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 5**: O aluno impossibilitado de utilizar o acesso por meio de leitura biométrica receberá um cartão com _RFID_. O botão amarelo simula a passagem do cartão e, ao acender o LED verde, indica que o processo ocorreu exatamente como o planejado, ou seja, o sistema conseguiu ler o cartão _RFID_ (Figura 15).
 
 <br>
 
@@ -826,7 +947,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 6**: Este teste replica o teste acima. Entretanto, simula um erro na leitura do cartão. Dessa forma, o botão vermelho representa o leitor *RFID* e o led vermelho aceso indica uma falha na leitura (Figura 16).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 6**: Este teste replica o teste acima. Entretanto, simula um erro na leitura do cartão. Dessa forma, o botão vermelho representa o leitor _RFID_ e o led vermelho aceso indica uma falha na leitura (Figura 16).
 
 <br>
 
@@ -844,25 +965,17 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para realização da simulação foram utilizados os seguintes componentes:
 
-* **LCD:** Para mostrar ao usuário uma mensagem positiva caso ele seja identificado ou uma negativa, caso não esteja cadastrado no sistema
+- **LCD:** Para mostrar ao usuário uma mensagem positiva caso ele seja identificado ou uma negativa, caso não esteja cadastrado no sistema
+- **Buzzer:** Para fazer um sinal sonoro de sucesso ou falha, a depender do resultado da identificação
+- **Motor Micro Servo:** Para simular a abertura ou fechamento da porta.
+- **ESP 32:** Micro controlador para fazer aplicações _IOT_
+- **Protoboard:** Para conectar os itens entre si.
+- **5 botões:** Para simular o usuário inserindo a digital ou o cartão _RFID_
+- **4 leds:** Para simular o sucesso, a falha ou o processamento de alguma informação.
+- **9 resistores:** Para diminuir a intensidade da corrente elétrica.
+- **Jumpers:** Para conectar os compeonentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
 
-* **Buzzer:** Para fazer um sinal sonoro de sucesso ou falha, a depender do resultado da identificação
-
-* **Motor Micro Servo:** Para simular a abertura ou fechamento da porta.
-
-* **ESP 32:** Micro controlador para fazer aplicações _IOT_
-
-* **Protoboard:** Para conectar os itens entre si.
-
-* **5 botões:** Para simular o usuário inserindo a digital ou o cartão *RFID*
-
-* **4 leds:** Para simular o sucesso, a falha ou o processamento de alguma informação.
-
-* **9 resistores:** Para diminuir a intensidade da corrente elétrica.
-
-* **Jumpers:** Para conectar os componentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e *RFID*, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões *RFID*, oferecendo feedback visual claro por meio dos *LEDs*. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
+&nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e _RFID_, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões _RFID_, oferecendo feedback visual claro por meio dos _LEDs_. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
 ### 3.4.2. Protótipo Físico do Projeto (offline)
 
@@ -1152,51 +1265,56 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## <a name="c5"></a>5. Conclusões e Recomendações
+## `<a name="c5"></a>`5. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## <a name="c6"></a>6. Referências
+## `<a name="c6"></a>`6. Referências
 
-[1] Instituto Apontar. Disponível em: <https://institutoapontar.org.br/>. Acesso em: 16 out. 2024.
+[1] Instituto Apontar. Disponível em: [https://institutoapontar.org.br/](https://institutoapontar.org.br/). Acesso em: 16 out. 2024.
 
 [2] INTELI – Instituto de Tecnologia e Liderança. Escritório de Projetos Inteli. Projeto parceiro Instituto Apontar 4° módulo - Modelo IoT. São Paulo, 14 out. 2024.
 
 [4] CASAROTTO, C. As 5 forças de Porter: o que são, para que servem e como aplicar? Rock Content, 11 dez. 2020. Acesso em: 17 out. 2024.
 
-[5] Maioria das empresas no país não dura 10 anos, e 1 de 5 fecha após 1 ano. Disponível em: <https://valor.globo.com/brasil/noticia/2020/10/22/maioria-das-empresas-no-pais-nao-dura-10-anos-e-1-de-5-fecha-apos-1-ano.ghtml>. Acesso em: 20 out. 2024.
+[5] Maioria das empresas no país não dura 10 anos, e 1 de 5 fecha após 1 ano. Disponível em: [https://valor.globo.com/brasil/noticia/2020/10/22/maioria-das-empresas-no-pais-nao-dura-10-anos-e-1-de-5-fecha-apos-1-ano.ghtml](https://valor.globo.com/brasil/noticia/2020/10/22/maioria-das-empresas-no-pais-nao-dura-10-anos-e-1-de-5-fecha-apos-1-ano.ghtml). Acesso em: 20 out. 2024.
 
-[6] APONTANDO CAMINHOS Relatório anual de atividades 2023. Disponível em: <https://institutoapontar.org.br/wp-content/uploads/2024/07/Relatorio-de-Atividades-2023_Instituto-Apontar.pdf>. Acesso em: 20 out. 2024.
+[6] APONTANDO CAMINHOS Relatório anual de atividades 2023. Disponível em: [https://institutoapontar.org.br/wp-content/uploads/2024/07/Relatorio-de-Atividades-2023_Instituto-Apontar.pdf](https://institutoapontar.org.br/wp-content/uploads/2024/07/Relatorio-de-Atividades-2023_Instituto-Apontar.pdf). Acesso em: 20 out. 2024.
 
-‌[7] Transparência – Instituto Apontar. Disponível em: <https://institutoapontar.org.br/transparencia/>. Acesso em: 21 out. 2024.
+‌[7] Transparência – Instituto Apontar. Disponível em: [https://institutoapontar.org.br/transparencia/](https://institutoapontar.org.br/transparencia/). Acesso em: 21 out. 2024.
 
 ‌[8] VASCONCELOS, J. C. et al. Infraestrutura escolar e investimentos públicos em Educação no Brasil: a importância para o desempenho educacional. Ensaio: Avaliação e Políticas Públicas em Educação, v. 29, p. 874–898, 2 set. 2020. Acesso em: 21 out. 2024.
 
-[9] Tecnologia nas escolas: como superar a falta de infraestrutura. Disponível em: <https://blog.portabilis.com.br/tecnologia-nas-escolas/>. Acesso em: 21 out. 2024.
+[9] Tecnologia nas escolas: como superar a falta de infraestrutura. Disponível em: [https://blog.portabilis.com.br/tecnologia-nas-escolas/](https://blog.portabilis.com.br/tecnologia-nas-escolas/). Acesso em: 21 out. 2024.
 
-‌[10] FIA; NETO, E. S. Edtechs: O que são, Importância e Mercado (Guia Completo). Disponível em: <https://fia.com.br/blog/edtechs/>. Acesso em: 21 out. 2024.
+‌[10] FIA; NETO, E. S. Edtechs: O que são, Importância e Mercado (Guia Completo). Disponível em: [https://fia.com.br/blog/edtechs/](https://fia.com.br/blog/edtechs/). Acesso em: 21 out. 2024.
 
-[11] Superdotação - Ministério da Educação. Disponível em: <http://portal.mec.gov.br/component/tags/tag/32300>. Acesso em: 21 out. 2024.
+[11] Superdotação - Ministério da Educação. Disponível em: [http://portal.mec.gov.br/component/tags/tag/32300](http://portal.mec.gov.br/component/tags/tag/32300). Acesso em: 21 out. 2024.
 
-‌[12] Captação de Recursos no Terceiro Setor | Abrindo portas para o mundo. Disponível em: <https://www.vivendadacrianca.com.br/captacao-de-recursos-no-terceiro-setor/>. Acesso em: 23 out. 2024.
+‌[12] Captação de Recursos no Terceiro Setor | Abrindo portas para o mundo. Disponível em: [https://www.vivendadacrianca.com.br/captacao-de-recursos-no-terceiro-setor/](https://www.vivendadacrianca.com.br/captacao-de-recursos-no-terceiro-setor/). Acesso em: 23 out. 2024.
 
-‌[13] COSTA, R. R. DA. Ipea - Instituto de Pesquisa Econômica Aplicada. Disponível em: <https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/15065-brasil-tem-mais-de-879-mil-organizacoes-da-sociedade-civil-ativas>. Acesso em: 21 out. 2024.
+‌[13] COSTA, R. R. DA. Ipea - Instituto de Pesquisa Econômica Aplicada. Disponível em: [https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/15065-brasil-tem-mais-de-879-mil-organizacoes-da-sociedade-civil-ativas](https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/15065-brasil-tem-mais-de-879-mil-organizacoes-da-sociedade-civil-ativas). Acesso em: 21 out. 2024.
 
-‌[14] LIMA, V. Um panorama das ONGs no Brasil. Disponível em: <https://www.fecap.br/2023/08/15/um-panorama-das-ongs-no-brasil/>. Acesso em: 21 out. 2024.
+‌[14] LIMA, V. Um panorama das ONGs no Brasil. Disponível em: [https://www.fecap.br/2023/08/15/um-panorama-das-ongs-no-brasil/](https://www.fecap.br/2023/08/15/um-panorama-das-ongs-no-brasil/). Acesso em: 21 out. 2024.
 
 [15] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
 [‌16] Canvas de proposta de valor: para que serve e como preencher. Disponível em: https://blog.somostera.com/product-management/canvas-de-proposta-de-valor. Acesso em: 16 out. 2024.
 
-[17] JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: <https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o>. Acesso em: 20 out. 2024.
+[17] JONES ROBERTO NUZZI. Matriz de Risco e Oportunidades - Jones Roberto Nuzzi - Medium. Disponível em: [https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o](https://medium.com/@jonesroberto/matriz-de-risco-e-oportunidades-89a3d5f708ad#:~:text=A%20Matriz%20de%20Risco%20Oportunidades%20%C3%A9%20uma%20ferramenta%20de%20classifica%C3%A7%C3%A3o). Acesso em: 20 out. 2024.
 
-[18] Persona: o que é e como criar uma para a sua empresa. Disponível em: <https://www.rdstation.com/blog/marketing/persona-o-que-e/>.
+[18] Persona: o que é e como criar uma para a sua empresa. Disponível em: [https://www.rdstation.com/blog/marketing/persona-o-que-e/](https://www.rdstation.com/blog/marketing/persona-o-que-e/).
 
-[19] Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: <https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais>.
+[19] Requisitos funcionais e não funcionais: o que são, diferenças e exemplos. Disponível em: [https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais](https://querobolsa.com.br/revista/requisitos-funcionais-e-nao-funcionais).
 
-[20] Bem vindo ao Wokwi! | Wokwi Docs. Disponível em: <https://docs.wokwi.com/pt-BR/>. Acesso em: 25 out. 2024.
+[20]. Bem vindo ao Wokwi! | Wokwi Docs. Disponível em: <https://docs.wokwi.com/pt-BR/>. Acesso em: 25 out. 2024.
+
+[3.3.2]. SILVA, R. ISO/IEC 25010 e a qualidade de software - Blog One Day Testing. Disponível em: <https://blog.onedaytesting.com.br/iso-iec-25010/>.
+
+[3.2.2]: “O Que é Storyboard? Como Fazer? Veja Modelos E Exemplos.” Disponível em: <https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?> Acesso em: 3 Nov. 2024.
+
+[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
 
 [3.4.2.1] Conceito: Protótipos. Disponível em: <https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html>.
 
-‌
-‌
+‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: <https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/>. Acesso em: 07 nov. 2024.
