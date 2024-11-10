@@ -606,6 +606,10 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 -  Entrada e saída do funcionário: A jornada a seguir descreve as interações da persona Laura, professora, ao entrar e sair do Instituto:
 
+### 3.2.2. Jornada do Usuário e Storyboard
+
+#### 3.2.2.1. Jornada do Usuário
+
 <div align="center">
 <sub>Figura 4 - Jornada do Usuário de Entrada de Funcionários</sub>
 <img src="../assets/secao_3/ux/jornada_3.png" width="100%">
@@ -628,6 +632,73 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 &nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo cadastro e, posteriormente, teste do usuário. Com isso, percebe-se que há uma insegurança em relação aos dados. Pensando nisso, tem-se como insight a implementação de uma política de dados transparente, para que o usuário sinta-se seguro em relação aos dados coletados.
 
 &nbsp;&nbsp;&nbsp;Por fim, conclui-se que através da jornada do usuário é possível identificar várias possíveis melhorias em relação a usabilidade e acessibiidade, baseando-se no sentimento do usuário ao interagir com a solução proposta. Como mencionado acima, foi possível extrair ao menos um insight por jornada criada, de modo a melhorar o produto e a sua futura implementação real, ajudando principalmente na mitigação de possíveis problemas e frustrações que poderia causar no usuário.
+
+#### 3.3.2.2. Storyboard
+
+&nbsp;&nbsp;&nbsp;Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[3.2.2]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;A criação de um storyboard pode ser de extrema importância no desenvolvimento de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[3.2.2]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução: 
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Mariana.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_1.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada de Mariana, uma estudante do Instituto Apontar, utilizando o sistema de acesso digital.
+
+&nbsp;&nbsp;&nbsp; No primeiro quadro, pode-se ver Mariana chegando ao instituto com faz todo dia. No segundo quadro Mariana se dirige a porta com um leitor digital de biometria. No terceiro quadro, ela posiciona o dedo no leitor, conforme pedido pelo display do dispositivo, após isso, o sistema responde ao reconhecimento da digital de Mariana, confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Mariana entre no instituto. No quinto quadro Mariana dirige-se a sua sala. No quadro final mariana pode acompanhar sua aula após ter tido sua presença validada pelo dispostivo.
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Professora Laura.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_2.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Este storyboard ilustra a entrada e batimento de ponto da professora Laura através do sistema de acesso digital e da confirmação da presença dos alunos no sistema durante a aula
+
+&nbsp;&nbsp;&nbsp;No primeiro quadro, pode-se ver Laura chegando ao instituto com faz todo dia. No segundo quadro Laura se dirige a porta com um leitor digital de biometria. No terceiro quadro, ela posiciona o dedo no leitor, conforme pedido pelo display do dispositivo, após isso, o sistema responde ao reconhecimento da digital de Laura registrando seu ponto e confirmando a verificação com a emissão de um sinal sonoro, um aviso de LED e uma mensagem de confirmação no display. No quarto quadro, a porta se abre, permitindo que Laura entre no instituto. No quinto quadro Mariana dirige-se a sua sala. No quadrao final, a professora marca os alunos que estão presentes na sala para que depois essa lista seja comparada com a lista registrada pelo sensor biométrico.
+
+<br>
+<div align="center" width="100%">
+
+<sub>Figura 12 - Storyboard Antônio.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_3.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;No terceiro storyboard, é Antônio é visto chegando ao Instituto Apontar, onde ele trabalha como Analista de dados. Para entrar no Instituto, Antônio coloca o dedo no sensor biométrico ao lado da porta, o sensor reconhece sua digital e realiza 4 ações simultâneas, abre a porta para que Antônio possa entrar, aciona um buzzer por alguns milisegundos, um led verde e mostra no LCD a mensagem: "Bem-Vindo, Antônio!" como feedbacks para o usuário entender que o sistema reconheceu sua digital.
+
+&nbsp;&nbsp;&nbsp;Após essa ação, Antônio pode entrar no instituto. Ele se encaminha para sua sala, passando por uma sala de aula, para começar seu dia de trabalho. Ao chegar lá, a primeira coisa que ele faz é visualizar as entradas e saídas da catraca, para verificar se não houve nenhuma tentativa de burlar o sistema enquanto ele estava fora. Ele pode [ver informações](https://www.figma.com/design/zI6zdBFoqs0z9RGKt2nK8r/Wireframe?node-id=0-1&t=rvSE809wkadUuJ1X-1) como o nome da pessoa que entrou, a hora, cargo no instituto e a porta por qual ela entreou. E no caso de tentativas que foram barradas, a hora e a porta.
+
+&nbsp;&nbsp;&nbsp;Então, depois dessa verificação de rotina, por ser o fim do mês, Antônio também gera o relatório de presença dos estudantes do Instituto. Esse relatório é gerado com grande precisão, já que são cruzadas as informações das chamadas que os professores fazem em sala de aula com o sistema de monitoramento e controle de acesso do instituto. Esse relatório é feito de forma rápida, comparada à muitas outras escolas que fazem isso manualmente, já que Antônio tem o auxílio do sistema de entrada e conferência de presença do grupo BiMu, que automatiza esse processo.
+
+&nbsp;&nbsp;&nbsp;Por fim, com relação aos 3 storyboards abordados ao longo desta seção (3.3.2.2.) podemos ter uma melhor visualização de como a solução desenvolvida aparece no dia a dia de cada uma das personas do projeto, já que agora temos essas pequenas "histórias em quadrinhos" de cada uma delas. Isso nos permite identificar mais oportunidades para o produto e entender mais profundamente cada jornada. 
+
+&nbsp;&nbsp;&nbsp;Em conclusão, o uso de storyboards e jornadas de usuários é de extrema importância, pois fornecem uma visão detalhada da experiência do usuário mapeando suas emoções, interações com a solução e pontos críticos de cada uma dessas etapas. Com o uso dessas ferramentas, a equipe torna-se capaz de adaptar a solução de forma mais eficaz garantindo assim um produto final alinhado com as expectativas e necessidades do cliente.
+
 
 ## 3.3. Solução Técnica
 
@@ -995,7 +1066,10 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 [3.3.2]. SILVA, R. ISO/IEC 25010 e a qualidade de software - Blog One Day Testing. Disponível em: <https://blog.onedaytesting.com.br/iso-iec-25010/>.
 
+[3.2.2]: “O Que é Storyboard? Como Fazer? Veja Modelos E Exemplos.” Disponível em: <https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?> Acesso em: 3 Nov. 2024.
+
+[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+
 [3.4.2.1] Conceito: Protótipos. Disponível em: <https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html>.
 
 ‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: <https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/>. Acesso em: 07 nov. 2024.
-
