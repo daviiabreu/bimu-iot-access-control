@@ -1154,7 +1154,7 @@ switch (modo) {
 }
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [`nomeDaPasta`](./caminhoDaPasta), especificamente no arquivo de implementação [`arquivoDeImplementação.cpp`](./caminhoDoArquivoDeImplementação).
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [`biblioteca_biometrico`](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [`ControleBiometrico.cpp`](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Visando garantir o efetividade da funcionalidade descrita anteriormente, juntamente com a metrificação sobre essa efetividade, estabeleceu-se casos de teste, situações pelas quais o sistema passará que testarão sua integridade e capacidade em lidar com falhas. Os casso de teste elaborados seguem um padrão composto pela descrição do teste, as pré-condições necessárias para o funcionamento do teste, os procedimentos para testagem e os resultados esperados/alcançados. Por meio disso, a equipe poderá desenvolver uma solução mais robusta a falhas, sendo esta capaz de lidar com situações adversas enquanto permanece com seu funcionamento esperado.
 
@@ -1249,7 +1249,7 @@ switch (comando) {
 }
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [`nomeDaPasta`](./caminhoDaPasta), especificamente, no arquivo de implementação [`arquivoDeImplementação.cpp`](./caminhoDoArquivoDeImplementação).
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [`biblioteca_rfid`](./../src/firmware/sensor_rfid/biblioteca_rfid/), especificamente, no arquivo de implementação [`Controle.RFID.cpp`](./../src/firmware/sensor_rfid/biblioteca_rfid/Controle.RFID.cpp).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, objetivando averiguar o funcionamento da solução em variadas situações, elaborou-se casos de teste para o dispositivo IoT. Tais situações, suas descrições, requisitos, resultados esperados e observações são apresentados a seguir, no Quadro 9:
 
