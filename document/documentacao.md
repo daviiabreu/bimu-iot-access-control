@@ -973,7 +973,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 - **5 botões:** Para simular o usuário inserindo a digital ou o cartão _RFID_
 - **4 leds:** Para simular o sucesso, a falha ou o processamento de alguma informação.
 - **9 resistores:** Para diminuir a intensidade da corrente elétrica.
-- **Jumpers:** Para conectar os compeonentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
+- **Jumpers:** Para conectar os componentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e _RFID_, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões _RFID_, oferecendo feedback visual claro por meio dos _LEDs_. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
@@ -987,7 +987,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <br>
 <div align='center'>
-<sup>Quadro 6 - Componentes principais da primeira versão do prótipo com suas funcionalidades</sup>
+<sup>Quadro 6 - Componentes principais da primeira versão do protótipo com suas funcionalidades</sup>
 </br>
 </br>
 
@@ -1072,7 +1072,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 **Identificação por sensor biométrico**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Como primeiro fluxo de interesse, tem-se o processo de identificação de usuários através do uso de biometria das impressões digitais. Nesse processo, o usuário interage com o dispositivo IoT colocando um dedo que possua impressão digital cadastrada sobre o sensor de leitura biométrica, como indica a Figura 19:
+&nbsp;&nbsp;&nbsp;&nbsp;Como primeiro fluxo de interesse, tem-se o processo de identificação de usuários através do uso de biometria das impressões digitais. Nesse processo, o usuário interage com o dispositivo IoT colocando um dedo que possua impressão digital cadastrada sobre o sensor de leitura biométrica, como indica a Figura 18:
 
 <br>
 
@@ -1201,20 +1201,37 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Assim como ocorria no processo de cadastramento de digitais para o uso do reconhecimento por biometria, aqui também é necessário que seja feito o cadastro de novos cartões/tags para o funcionamento da solução. Esse cadastro é realizado por meio da utilização de um "cartão mestre", um cartão que, quando lido pelo sensor, ativa o modo de cadastramento de novos dispositivos com tecnologia RFID. Sendo assim, para efetivar o cadastro de um novo cartão, basta aproximar o cartão mestre do leitor, para iniciar o modo de cadastro, seguido do posicionamento o cartão/tag que será cadastrado. Com os passos anteriores concluídos, basta que o cartão mestre seja reaproximado para finalizar o modo de cadastro.No estágio atual da solução, há somente um dispositivo responsável pelo cadastro e leitura na solução, entretanto, planeja-se, futuramente, a separação dessas função, gerando um dispositivo que terá uso exclusivo de leitura e um destinado somente a cadastramento, aumentando assim a segurança do sistema e permitindo que a solução atenda mais diretamente a Persona do Analista de Dados Antonio, descrita na [Seção 3.2.1.](#321-personas)
+&nbsp;&nbsp;&nbsp;&nbsp;Assim como ocorria no processo de cadastramento de digitais para o uso do reconhecimento por biometria, aqui também é necessário que seja feito o cadastro de novos cartões/tags para o funcionamento da solução. No estágio atual da solução, há somente um dispositivo responsável pelo cadastro e leitura das tags RFID, entretanto planeja-se, futuramente, a separação dessas funções, gerando um dispositivo que terá uso exclusivo de leitura e um destinado somente a cadastramento, aumentando assim a segurança do sistema e permitindo que a solução atenda mais diretamente a Persona do Analista de Dados Antonio, descrita na [Seção 3.2.1.](#321-personas)
 
-&nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura ou cadastramento), estando essa organização exposta a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura, listagem de cartões cadastrados, remoção ou cadastramento de novos cartões), estando essa organização exposta a seguir:
 
 ```c++
-void inserirCodigo(aqui){
-  char* obs = "Apagar este trecho após adicionar código"
+switch (comando) {
+  case '1': // Modo de cadastro de novos cartões
+    Serial.println("\nAproxime o cartão para cadastro...");
+    modoCadastro = true; // Ativa o modo de cadastro
+    break;
+  case '2': // Modo de remoção de determinado cartão
+    removerCartao(); // Remove cartão da base de dados de cartões válidos
+    break;
+  case '3': // Modo de listagem de cartões válidos
+    listarCartoes(); // Lista todos os IDs dos cartões válidos
+    mostrarMenu();
+    break;
+  case '4': // Modo de limpeza 
+    apagarTodosCartoes(); // Limpa base de dados de cartões válidos
+    mostrarMenu();
+    break;
+  default: // Opção para contenção de falhas
+    Serial.println("Opção inválida!"); 
+    mostrarMenu();
+    break;
 }
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [`nomeDaPasta`](./caminhoDaPasta), especificamente, no arquivo de implementação [`arquivoDeImplementação.cpp`](./caminhoDoArquivoDeImplementação).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, objetivando averiguar o funcionamento da solução em variadas situações, elaborou-se casos de teste para o dispositivo IoT. Tais situações, suas descrições, requisitos, resultados esperados e observações são apresentados a seguir, no Quadro 9:
-
 
 <br>
 
@@ -1237,13 +1254,38 @@ void inserirCodigo(aqui){
 
 #### 3.4.2.3. Casos de teste
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
+&nbsp;&nbsp;&nbCasos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[3.4.2.3.1.]](#a-namec6a6-referências)
 
-_Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-| **#** | **Descrição**                                    | **Pré-condição**                  | **Procedimento de teste**                                                                                                 | **Pós-condição/Resultado esperado**                                                                         | **Observações** (opcional) |
-| ----- | ------------------------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------- |
-| 01    | ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado. | ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |                            |
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a seguir, no Quadro 10, estão reunidos os casos de teste elaborados para as funcionalidades anteriormente descritas juntamente com testes relacionados a integração dessas partes:
+
+<br>
+
+<div align="center">
+<sub>Quadro 10 - Casos de teste</sub>
+<br>
+<br>
+
+| **#** | **Descrição**  | **Pré-condição**   | **Procedimento de teste**   | **Pós-condição/Resultado esperado**   | **Observações**     |
+| ----- | -------------- | ------------------ | --------------------------- | ------------------------------------- | ------------------- |
+| 01    | Identificação com leitura de biometria | Dispositivo ativo; biometria cadastrada   | Posicionar o dedo no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                   | LED verde acende; o display exibe “Acesso autorizado”; fechadura é destrancada.                                         | Confirmar alinhamento do sensor.                      |
+| 02    | Identificação de leitura de biometria    | Dispositivo ativo; biometria desconhecida | Posicionar um dedo não cadastrado no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                               | LED vermelho acende; display exibe “Acesso negado”.                                            | Teste para situações de erro.                         |
+| 03    | Cadastro de nova biometria            | Dispositivo ativo; novo usuário           | Posicionar o dedo no sensor biométrico para realizar o cadastro da impressão digital. | LED azul acende indicando sucesso no cadastro; display exibe “Cadastro concluído com sucesso”. | Confirmar armazenamento seguro dos dados biométricos. |
+| 04    | Identificação de RFID com sucesso      | Dispositivo ativo; cartão RFID válido    | Aproximar o cartão ao sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                                    | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado via RFID”; fechadura é destrancada. | Confirmar comunicação do RFID com a placa ESP32.                        |
+| 05    | Falha na identificação com RFID         | Dispositivo ativo; cartão RFID inválido    | Aproximar cartão não cadastrado do sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                       | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |                         |
+| 06    | Dupla leitura válida        | Dispositivo ativo; cartão RFID válido; biometria cadastrada    | Aproximar cartão válido do sensor RFID enquanto é realizada a leitura de biometria cadastrada.        | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, os dois inputs autorizam a entrada, mas a mensagem final é a do sensor biométrico. |
+| 07    | Dupla leitura: biometria válida e cartão inválido       | Dispositivo ativo; cartão RFID inválido; biometria cadastrada    | Aproximar cartão inválido do sensor RFID enquanto é realizada a leitura de biometria cadastrada.        | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, o input do cartão recebe como output "acesso negado", entretanto, quando a leitura da biometria válida é concluída, a entrada é autorizada e mensagem final é a do sensor biométrico. |
+| 08    | Dupla leitura: biometria inválida e cartão válido       | Dispositivo ativo; cartão RFID válido; biometria não cadastrada    | Aproximar cartão válido do sensor RFID enquanto é realizada a leitura de biometria não cadastrada.        | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, o input do cartão recebe como output "acesso autorizado", entretanto, quando a leitura da biometria inválida é concluída, a entrada é negada e mensagem final é a do sensor biométrico. |
+| 08    | Dupla leitura inválida       | Dispositivo ativo; cartão RFID inválido; biometria não cadastrada    | Aproximar cartão inválido do sensor RFID enquanto é realizada a leitura de biometria não cadastrada.        | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, os dois inputs têm a entrada negada, mas a mensagem final é a do sensor biométrico. |
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
@@ -1318,3 +1360,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [3.4.2.1] Conceito: Protótipos. Disponível em: <https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html>.
 
 ‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: <https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/>. Acesso em: 07 nov. 2024.
+
+[3.4.2.3.1.] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: <https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa>.
+
+‌
