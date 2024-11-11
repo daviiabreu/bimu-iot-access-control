@@ -219,14 +219,15 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 <br>
 <br>
 
-|      Componente da solução       |                                                                                              Critério de sucesso                                                                                              | Métrica de avaliação                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| :------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Leitor biométrico do sistema IoT |                               O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura                               | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário `<br>` - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação                                                                                                                                                                                                                                                                                                    |
-|  Sistema de feedback ao usuário  | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura `<br>` - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital `<br>` - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita                                                                                                 |
-|       Registro de horários       |                                   O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo                                   | - O sistema deve determinar o horário da leitura da impressão digital `<br>` - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura                                                                                                                                                                                                                             |
-|     Sistema de aviso de erro     |                    O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação                    | - Sistema é capaz de enviar aviso para a equipe técnica relatando a tentativa de entrada                                                                                                                                                                                                                                                                                                                                                                                           |
-|       Liberação de acesso        |                                       O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores)                                        | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto `<br>` - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar `<br>` - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado                                                                                                                                                |
-|       Dashboard do sistema       |                                                      O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar                                                      | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto `<br>` - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações `<br>` - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas |
+Componente da solução | Critério de sucesso | Métrica de avaliação
+--- | --- | ---
+Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário <br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação
+Sistema de feedback ao usuário | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura <br> - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital <br> - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita
+Registro de horários | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo | - O sistema deve determinar o horário da leitura da impressão digital <br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura
+Sistema de aviso de erro | O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação | - Sistema é capaz de enviar aviso para a equipe técnica relatando a tentativa de entrada 
+Liberação de acesso | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores) | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto <br> - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar <br> - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado
+Dashboard do sistema | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto <br> - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações <br> - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas 
+
 
 <br>
 <br>
@@ -972,33 +973,339 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 - **5 botões:** Para simular o usuário inserindo a digital ou o cartão _RFID_
 - **4 leds:** Para simular o sucesso, a falha ou o processamento de alguma informação.
 - **9 resistores:** Para diminuir a intensidade da corrente elétrica.
-- **Jumpers:** Para conectar os compeonentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
+- **Jumpers:** Para conectar os componentes da solução entre si. Foram utilizados 2 jumpers para cada led, 3 para cada botão, 4 para o LCD, 2 para o buzzer e 3 para o servo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e _RFID_, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões _RFID_, oferecendo feedback visual claro por meio dos _LEDs_. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
-### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)
+### 3.4.2. Protótipo Físico do Projeto (offline)
+
+#### 3.4.2.1 Introdução e componentes utilizados
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[3.4.2.1]](#6-referências)
 
-&nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará conexão com a internet; apenas as funcionalidades locais serão demonstradas. O objetivo é avaliar a experiência do usuário e o desempenho dos componentes em um ambiente controlado. Os equipamentos utilizados são:
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará conexão com a internet, apresentando somente as funcionalidades locais, como leitura de sensores e abertura de portas. O objetivo é avaliar a experiência do usuário e o desempenho dos componentes em um ambiente controlado. Os equipamentos utilizados nessa primeira versão da solução estão descritas a seguir, no Quadro 6:
 
-| Componente       | Funcionalidade               | Aplicação                   |
+<br>
+<div align='center'>
+<sup>Quadro 6 - Componentes principais da primeira versão do protótipo com suas funcionalidades</sup>
+</br>
+</br>
+
+| Componente       | Descrição               | Aplicação                   |
 |------------------|------------------------------|-----------------------------|
-| ESP-32           | Microcontrolador             | Controle central do sistema |
-| LCD              | Display de LED 16x2          | Melhora a usabilidade       |
-| Leitor Biométrico| Autenticar usuários          | Segurança e acesso          |
-| Sensor RFID      | Segundo meio de autenticação | Segurança e acesso          |
-| Buzzer           | Emite ondas sonoras          | Melhora a usabilidade       |
+| ESP32           | Microcontrolador do protótipo                                | Controle central do sistema                                    |
+| Leitor Biométrico| Sensor de leitura de impressões digitais                     | Principal meio para identificação de usuários                  |
+| Sensor RFID      | Sensor para leitura de cartões e _tags_ de aproximação por radiofrequência    | Segundo meio de identificação de usuários     |
+| Relé      | "Interruptor elétrico". Equipamento capaz de controlar dispositivos com tensões superiores àquelas suportadas pelo ESP32, desligando ou ligando-os    | Intermediar o controle do ESP32 sobre a fechadura da porta     |
+| Módulo LCD       | Display de cristal líquido com 16x2 unidades para escrita    | Fornecer feedback visual sobre o funcionamento do sistema      |
+| LEDs             | LEDs nas cores vermelho e verde                              | Fornecer feedback visual sobre o funcionamento do sistema      |
+| Buzzer           | Componente capaz de emitir ondas sonoras                     | Fornecer feedback sonoro sobre o funcionamento do sistema      |
+
+</br>
+</br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+</br>
+
+#### 3.4.2.2. Funcionamento do sistema
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os componentes citados anteriormente integram diferentes aspectos do funcionamento do protótipo, como sistemas de feedback ao usuário ou mecanismos para interação com a solução. A disposição dos componentes no circuito físico pode ser vista a seguir, na Figura 17:
+
+<br>
+
+<div align="center">
+<sub>Figura 17 - Primeiro protótipo físico: visão superior do circuito</sub>
+<br>
+<br>
+<img src="/assets/secao_3/protipo offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+<!-- &nbsp;&nbsp;&nbsp;&nbsp;A forma de organização exposta anteriormente visa facilidade na manutenção e manipulação das partes do circuito. A base sobre a qual os componente são presos é uma placa de fenolite, material isolante, perfurada e com os arredores dos furos recobertos em cobre, chamada de "placa ilhada". Essa placa é amplamente utilizada no contexto de produção de protótipos devido a sua facilidade de construção e uso. Nesta versão do projeto, enquanto os componentes estão acoplados de um lado da placa, do outro encontram-se as ligações elétricas, realizadas por meio da soldagem de pequenas hastes metálicas às ilhas de cobre. A seguir, na Figura 18, pode-se conferir essas ligações, com as indicações de onde estão cada dos componentes anteriores:
+
+<br>
+
+<div align="center">
+<sub>Figura 18 - Primeiro protótipo físico: visão inferior do circuito</sub>
+<br>
+<br>
+<img src="" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br> -->
+
+&nbsp;&nbsp;&nbsp;&nbsp;A partir da imagem anterior, é possível observar como os componentes se conectam entre entre si e como estão ligados à placa ESP32. Visando facilitar a compreensão de onde cada componente está ligado ao microcontrolador do projeto, no Quadro 7, pode-se conferir a relação de componente por pino da placa:
+
+<br>
+
+<div align="center">
+<sub>Quadro 7 - Relação de pino da placa ESP32 e componente</sub>
+<br>
+<br>
+
+| Pino da placa ESP32 |    Conexão do componente     | 
+|---------------------|------------------------------|
+| Pino 4              | Pino RST do leitor RFID  | 
+| Pino 5              | Pino SS do Leitor RFID | 
+| Pino 5              | Pino SDA do leitor RFID  | 
+| Pino 16             | Pino RX do sensor biométrico | 
+| Pino 17             | Pino TX do sensor biométrico | 
+| Pino 18             | Pino SCK do Leitor RFID  | 
+| Pino 19             | Pino MISO do leitor RFID | 
+| Pino 23             | Pino MOSI do leitor RFID | 
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe ressaltar que alguns dos pinos do ESP32 são compartilhados por diversos componentes, como os pinos 14, 32 e 38, que são entradas `gnd` (equivalente ao polo negativo de uma pilha), o pino 19, que é uma saída de alimentação de 5V, e o pino 1, uma saída de alimentação de 3,3V.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ademais, apesar do funcionamento desta versão da solução ser completamente offline, seu circuito e configuração física permanecerá muito semelhante no decorrer do desenvolvimento do projeto. Isso se deve ao fato de que, em termos de montagem, o circuito contém tudo necessários para seu funcionamento, havendo, primordialmente, a necessidade de implementação de atualizações no seu _firmware_ (i.e. código) para suporte a conexão Wi-Fi e transmissão de dados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda no contexto do _firmaware_ da solução, almejando seguir padrões largamente utilizados no cenário do desenvolvimento de dispositivos IoT, ao mesmo tempo que facilita-se o processo de manutenção e atualização do código do dispositivo, dividiu-se as diferentes funcionalidades da solução em bibliotecas. Bibliotecas são conjuntos de arquivos que encapsulam conjuntos de objetos e funções específicos para posterior uso dentro do código principal. Cada biblioteca é composta, em linhas gerais, por dois arquivos, sendo um _header_ (que possui a extensão `.h`), que cria um objeto que deve ser instanciado (neste caso, equivalente a criar uma "cópia") dentro do código principal, e o código de implementação (que possui a extensão `.cpp`), o qual define o quê a biblioteca é capaz de fazer. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, buscando compreender cada um dos processos da solução separadamente, trazendo maior profundidade parao seu funcionamento e implementação, propõe-se a partição do protótipo quanto à suas funcionalidades, abordando cada uma delas no que tange componentes utilizados, integração com código, sistemas de entrada e saída e conformidade com as [Personas](#321-personas), [Jornadas do Usuário](#322-jornada-do-usuário-e-storyboard-sprint-2) e [StoryBoards](#322-jornada-do-usuário-e-storyboard-sprint-2) desenvolvidos.
+
+**Identificação por sensor biométrico**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Como primeiro fluxo de interesse, tem-se o processo de identificação de usuários através do uso de biometria das impressões digitais. Nesse processo, o usuário interage com o dispositivo IoT colocando um dedo que possua impressão digital cadastrada sobre o sensor de leitura biométrica, como indica a Figura 18:
+
+<br>
+
+<div align="center">
+<sub>Figura 18 - Utilização de identificação por dado biométrico</sub>
+<br>
+<br>
+<img src="/assets/secao_3/protipo offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Uma vez inseridas as digitais, o sistema realizará o processo de validação dessa informação, comparando-a com aquelas cadastradas e emitindo uma saída dependendo do resultado dessa comparação.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso uma digital inserida seja encontrada nos registros de digitais cadastradas, o dispositivo IoT fornecerá 3 feedbacks para indicar que a ação foi bem sucedida, emitindo um sinal sonoro, acendendo um LED verde e dispondo na tela LCD uma mensagem de boas-vindas. Além desses retornos aos usuários, também ocorre a abertura de uma fechadura que simula aquela presente nas instalações do parceiro.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, caso a digital inserida não esteja nos registros do dispositivo, ocorrerá a emissão de um sinal sonoro, um LED vermelho acenderá e a tela LCD apresentará uma mensagem informando sobre a falha e solicitando que o usuário tente realizar a leitura novamente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A fim de contribuir para o entendimento desse processo, construiu-se o diagrama disponível na Figura 19, o qual apresenta as possíveis saídas do sistema dependendo do resultado das medições:
+
+<br>
+
+<div align="center">
+<sub>Figura 19 - Fluxo de saídas: Sensor biométrico</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/protipo offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Anterior ao processo acima descrito, há o cadastramento de novas digitais. Tal procedimento é imprescindível para o funcionamento da solução e deve ser feito para cada indivíduo que venha a utilizar a solução recorrentemente. Atualmente, considerando o caráter offline do dispositivo IoT, esse momento deve ocorrer com o auxílio de um computador conectado diretamente na aparelho, através do qual serão inseridas informações como o id associado à digital. Por meio deste computador conectado, também é possível receber feedbacks do funcionamento do e efetividade das ações de cadastramento, além de realizar a leitura de informações gerais, como quantidade de digitais cadastradas, ou mesmo excluir digitais do sistema. Todos esses procedimentos foram pensados para atender às necessidades do usuário descritas na [Seção 3.2.1.](#321-personas), especificamente, da persona de analista de dados do Instituto Apontar, o Antonio. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;A implementação do processos anteriormente representado é feita por meio de uma série de funções disponíveis na biblioteca construída pela equipe para o uso do sensor biométrico. Essas funções estão agrupadas com base no modo em que o sensor biométrico está operando. Cada modo de funcionamento diz respeito a operações diferentes que podemos realizar com as informações, sendo elas listar a quantidade de digitais cadastradas, verificar digital, cadastrar nova digital, apagar digital específica e limpar digitais cadastradas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A implementação de cada uma das funções mencionadas acima está disponível no _snippet_ de código a seguir, no qual o funcionamento específico de cada bloco e função pode ser compreendido através dos comentários no próprio código:
+
+```c++
+// Executa ações com base no modo
+switch (modo) {
+    case 'V': // Modo de Verificação
+        if (finger.getImage() == FINGERPRINT_OK) {
+            getFingerprintID(); // Busca id de determinada digital
+            mostrarMenu(); // Retorna ao menu de seleção
+        }
+        break;
+    case 'C': // Modo de Cadastro
+        if (Serial.available() > 0) {
+            uint8_t id = readnumber();
+            if (id != 0) {
+                Serial.print("Cadastrando ID #");
+                Serial.println(id);
+                getFingerprintEnroll(id);  // Coleta dados da impressão digital do usuário
+                modo = 'V';
+                mostrarMenu(); // Retorna ao menu de seleção
+            }
+        }
+        break;
+    case 'A': // Modo de Apagar Digital
+        if (Serial.available() > 0) {
+            uint8_t id = readnumber();
+            apagarDigitalPorID(id); // Apaga digital a partir do id fornecido
+            modo = 'V';
+            mostrarMenu(); // Retorna ao menu de seleção
+        }
+        break;
+}
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [`biblioteca_biometrico`](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [`ControleBiometrico.cpp`](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Visando garantir o efetividade da funcionalidade descrita anteriormente, juntamente com a metrificação sobre essa efetividade, estabeleceu-se casos de teste, situações pelas quais o sistema passará que testarão sua integridade e capacidade em lidar com falhas. Os casso de teste elaborados seguem um padrão composto pela descrição do teste, as pré-condições necessárias para o funcionamento do teste, os procedimentos para testagem e os resultados esperados/alcançados. Por meio disso, a equipe poderá desenvolver uma solução mais robusta a falhas, sendo esta capaz de lidar com situações adversas enquanto permanece com seu funcionamento esperado.
+
+A seguir, no Quadro 8, estão descritos os casos de teste relativos à identificação e cadastramento de usuários por meio de dados biométricos:
+
+<br>
+
+<div align="center">
+<sub>Quadro 8 - Casos de teste identificação por biometria</sub>
+<br>
+<br>
+
+| **#** | **Descrição**  | **Pré-condição**   | **Procedimento de teste**   | **Pós-condição/Resultado esperado**   | **Observações**     |
+| ----- | -------------- | ------------------ | --------------------------- | ------------------------------------- | ------------------- |
+| 01    | Identificação com leitura de biometria | Dispositivo ativo; biometria cadastrada   | Posicionar o dedo no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                   | LED verde acende; o display exibe “Acesso autorizado”; fechadura é destrancada.                                         | Confirmar alinhamento do sensor.                      |
+| 02    | Identificação de leitura de biometria    | Dispositivo ativo; biometria desconhecida | Posicionar um dedo não cadastrado no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                               | LED vermelho acende; display exibe “Acesso negado”.                                            | Teste para situações de erro.                         |
+| 03    | Cadastro de nova biometria            | Dispositivo ativo; novo usuário           | Posicionar o dedo no sensor biométrico para realizar o cadastro da impressão digital. | LED azul acende indicando sucesso no cadastro; display exibe “Cadastro concluído com sucesso”. | Confirmar armazenamento seguro dos dados biométricos. |
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
 
 
+**Acesso por Tag RFID**
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. `<br>`_
+&nbsp;&nbsp;&nbsp;&nbsp;Como segundo fluxo de funcionamento da solução, tem-se a identificação e acesso através do uso de tags RFID. Tags RFID, do inglês "_Radio frequency identification_", identificação por radiofrequência, é uma tecnologia que utiliza chips instalados em cartões, etiquetas ou outros artefatos que são capazes de armazenar e trocar informações por meio de ondas de rádio. Essa tecnologia é amplamente utilizada em cartões por aproximação ou produtos como o "[Sem Parar](https://www.semparar.com.br/)".
 
-_Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+&nbsp;&nbsp;&nbsp;&nbsp;Essa implementação visa atender usuários que apresentem dificuldades físicas com o uso de sistemas de identificação biométrica. Além disso, essa outra forma de utilizar a solução serve como alternativa ao sistema anterior em casos que o acesso seja pontual, evitando a necessidade de cadastramento por meio da coleta de dados biométricos. Nesse sentido, caso, por exemplo, seja realizada uma visita externa ao Instituto Apontar, o uso da solução ocorrerá de maneira mais simples, com representantes do Instituto previamente realizando o cadastro do visitante e, posteriormente, fornecendo um cartão cadastrado para entrada desse indivíduo.
 
-| **#** | **Descrição**                                    | **Pré-condição**                  | **Procedimento de teste**                                                                                                 | **Pós-condição/Resultado esperado**                                                                         | **Observações** (opcional) |
-| ----- | ------------------------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------- |
-| 01    | ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado. | ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |                            |
+&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa alternativa se dá pela aproximação de um cartão cadastrado no sensor específico da solução. É importante destacar que não há a necessidade de contato do cartão com o sensor, permitindo que, posteriormente, o módulo responsável pela leitura do cartão seja colocado no interior de uma estrutura que vise sua proteção e prolongue seu tempo de funcionamento.
+
+<br>
+
+<div align="center">
+<sub>Figura 20 - Utilização de identificação por cartão RFID</sub>
+<br>
+<br>
+<img src="/assets/secao_3/protipo offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Após isso, os dados presentes no cartão serão lidos e comparados com aqueles presentes na base de dados do Instituto. Caso seja verificado que este é um cartão cadastrado, o dispositivo IoT irá fornecer 3 feedbacks sobre o sucesso da operação, sendo eles o acendimento de um LED verde, um sinal sonoro e uma mensagem de boas-vindas no visor LCD, além de ocorrer a abertura da fechadura. Caso a leitura falhe ou seja utilizado um cartão não autorizado, serão também emitidos 3 sinais indicando a falha de operação, sendo eles o acendimento de um LED vermelho, um sinal sonoro e uma solicitação, no visor LCD, que o usuário tente novamente o processo de leitura.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Visando facilitar a compreensão do processo acima descrito, tem-se, na Figura 20, um diagrama que expõe como ocorre o fluxo de entradas e saídas no contexto de uso da identificação por tag RFID:
+
+<br>
+
+<div align="center">
+<sub>Figura 20 - Fluxo de saídas: Leitor RFID</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/protipo offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Assim como ocorria no processo de cadastramento de digitais para o uso do reconhecimento por biometria, aqui também é necessário que seja feito o cadastro de novos cartões/tags para o funcionamento da solução. No estágio atual da solução, há somente um dispositivo responsável pelo cadastro e leitura das tags RFID, entretanto planeja-se, futuramente, a separação dessas funções, gerando um dispositivo que terá uso exclusivo de leitura e um destinado somente a cadastramento, aumentando assim a segurança do sistema e permitindo que a solução atenda mais diretamente a Persona do Analista de Dados Antonio, descrita na [Seção 3.2.1.](#321-personas)
+
+&nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura, listagem de cartões cadastrados, remoção ou cadastramento de novos cartões), estando essa organização exposta a seguir:
+
+```c++
+switch (comando) {
+  case '1': // Modo de cadastro de novos cartões
+    Serial.println("\nAproxime o cartão para cadastro...");
+    modoCadastro = true; // Ativa o modo de cadastro
+    break;
+  case '2': // Modo de remoção de determinado cartão
+    removerCartao(); // Remove cartão da base de dados de cartões válidos
+    break;
+  case '3': // Modo de listagem de cartões válidos
+    listarCartoes(); // Lista todos os IDs dos cartões válidos
+    mostrarMenu();
+    break;
+  case '4': // Modo de limpeza 
+    apagarTodosCartoes(); // Limpa base de dados de cartões válidos
+    mostrarMenu();
+    break;
+  default: // Opção para contenção de falhas
+    Serial.println("Opção inválida!"); 
+    mostrarMenu();
+    break;
+}
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [`biblioteca_rfid`](./../src/firmware/sensor_rfid/biblioteca_rfid/), especificamente, no arquivo de implementação [`Controle.RFID.cpp`](./../src/firmware/sensor_rfid/biblioteca_rfid/Controle.RFID.cpp).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, objetivando averiguar o funcionamento da solução em variadas situações, elaborou-se casos de teste para o dispositivo IoT. Tais situações, suas descrições, requisitos, resultados esperados e observações são apresentados a seguir, no Quadro 9:
+
+<br>
+
+<div align="center">
+<sub>Quadro 9 - Casos de teste identificação por RFID</sub>
+<br>
+<br>
+
+| **#** | **Descrição**  | **Pré-condição**   | **Procedimento de teste**   | **Pós-condição/Resultado esperado**   | **Observações**     |
+| ----- | -------------- | ------------------ | --------------------------- | ------------------------------------- | ------------------- |
+| 01    | Identificação de RFID com sucesso      | Dispositivo ativo; cartão RFID válido    | Aproximar o cartão ao sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                                    | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado via RFID”; fechadura é destrancada. | Confirmar comunicação do RFID com a placa ESP32.                        |
+| 02    | Falha na identificação com RFID         | Dispositivo ativo; cartão RFID inválido    | Aproximar cartão não cadastrado do sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                       | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |                         |
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+#### 3.4.2.3. Casos de teste
+
+&nbsp;&nbsp;&nbCasos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[3.4.2.3.1.]](#a-namec6a6-referências)
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a seguir, no Quadro 10, estão reunidos os casos de teste elaborados para as funcionalidades anteriormente descritas juntamente com testes relacionados a integração dessas partes:
+
+<br>
+
+<div align="center">
+<sub>Quadro 10 - Casos de teste</sub>
+<br>
+<br>
+
+| **#** | **Descrição**  | **Pré-condição**   | **Procedimento de teste**   | **Pós-condição/Resultado esperado**   | **Observações**     |
+| ----- | -------------- | ------------------ | --------------------------- | ------------------------------------- | ------------------- |
+| 01    | Identificação com leitura de biometria | Dispositivo ativo; biometria cadastrada   | Posicionar o dedo no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                   | LED verde acende; o display exibe “Acesso autorizado”; fechadura é destrancada.                                         | Confirmar alinhamento do sensor.                      |
+| 02    | Identificação de leitura de biometria    | Dispositivo ativo; biometria desconhecida | Posicionar um dedo não cadastrado no sensor biométrico e aguardar a conclusão da leitura (indicado no visor LCD)                               | LED vermelho acende; display exibe “Acesso negado”.                                            | Teste para situações de erro.                         |
+| 03    | Cadastro de nova biometria            | Dispositivo ativo; novo usuário           | Posicionar o dedo no sensor biométrico para realizar o cadastro da impressão digital. | LED azul acende indicando sucesso no cadastro; display exibe “Cadastro concluído com sucesso”. | Confirmar armazenamento seguro dos dados biométricos. |
+| 04    | Identificação de RFID com sucesso      | Dispositivo ativo; cartão RFID válido    | Aproximar o cartão ao sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                                    | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado via RFID”; fechadura é destrancada. | Confirmar comunicação do RFID com a placa ESP32.                        |
+| 05    | Falha na identificação com RFID         | Dispositivo ativo; cartão RFID inválido    | Aproximar cartão não cadastrado do sensor RFID e aguardar que a leitura seja concluída (indicado no visor LCD).                                       | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |                         |
+| 06    | Dupla leitura válida        | Dispositivo ativo; cartão RFID válido; biometria cadastrada    | Aproximar cartão válido do sensor RFID enquanto é realizada a leitura de biometria cadastrada.        | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, os dois inputs autorizam a entrada, mas a mensagem final é a do sensor biométrico. |
+| 07    | Dupla leitura: biometria válida e cartão inválido       | Dispositivo ativo; cartão RFID inválido; biometria cadastrada    | Aproximar cartão inválido do sensor RFID enquanto é realizada a leitura de biometria cadastrada.        | LED verde acende; buzzer emite som de confirmação; display exibe “Acesso autorizado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, o input do cartão recebe como output "acesso negado", entretanto, quando a leitura da biometria válida é concluída, a entrada é autorizada e mensagem final é a do sensor biométrico. |
+| 08    | Dupla leitura: biometria inválida e cartão válido       | Dispositivo ativo; cartão RFID válido; biometria não cadastrada    | Aproximar cartão válido do sensor RFID enquanto é realizada a leitura de biometria não cadastrada.        | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, o input do cartão recebe como output "acesso autorizado", entretanto, quando a leitura da biometria inválida é concluída, a entrada é negada e mensagem final é a do sensor biométrico. |
+| 08    | Dupla leitura inválida       | Dispositivo ativo; cartão RFID inválido; biometria não cadastrada    | Aproximar cartão inválido do sensor RFID enquanto é realizada a leitura de biometria não cadastrada.        | LED vermelho acende; buzzer emite som de erro; display exibe “Acesso negado”.                  |  Como o sensor de leitura biométrica consome mais tempo de funcionamento, sua validação ocorre com um atraso em relação ao leitor RFID. Sendo assim, os dois inputs têm a entrada negada, mas a mensagem final é a do sensor biométrico. |
+
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
@@ -1073,3 +1380,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [3.4.2.1] Conceito: Protótipos. Disponível em: <https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html>.
 
 ‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: <https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/>. Acesso em: 07 nov. 2024.
+
+[3.4.2.3.1.] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: <https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa>.
+
+‌
