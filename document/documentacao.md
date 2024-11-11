@@ -1017,7 +1017,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 17 - Primeiro protótipo físico: visão superior do circuito</sub>
 <br>
 <br>
-<img src="" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<img src="/assets/secao_3/protipo offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1052,8 +1052,14 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 | Pino da placa ESP32 |    Conexão do componente     | 
 |---------------------|------------------------------|
+| Pino 4              | Pino RST do leitor RFID  | 
+| Pino 5              | Pino SS do Leitor RFID | 
+| Pino 5              | Pino SDA do leitor RFID  | 
 | Pino 16             | Pino RX do sensor biométrico | 
 | Pino 17             | Pino TX do sensor biométrico | 
+| Pino 18             | Pino SCK do Leitor RFID  | 
+| Pino 19             | Pino MISO do leitor RFID | 
+| Pino 23             | Pino MOSI do leitor RFID | 
 
 <br>
 <br>
@@ -1080,7 +1086,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 18 - Utilização de identificação por dado biométrico</sub>
 <br>
 <br>
-<img src="" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
+<img src="/assets/secao_3/protipo offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1181,7 +1187,21 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 
 &nbsp;&nbsp;&nbsp;&nbsp;Essa implementação visa atender usuários que apresentem dificuldades físicas com o uso de sistemas de identificação biométrica. Além disso, essa outra forma de utilizar a solução serve como alternativa ao sistema anterior em casos que o acesso seja pontual, evitando a necessidade de cadastramento por meio da coleta de dados biométricos. Nesse sentido, caso, por exemplo, seja realizada uma visita externa ao Instituto Apontar, o uso da solução ocorrerá de maneira mais simples, com representantes do Instituto previamente realizando o cadastro do visitante e, posteriormente, fornecendo um cartão cadastrado para entrada desse indivíduo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa alternativa se dá pela aproximação de um cartão cadastrado no sensor específico da solução. É importante destacar que não há a necessidade de contato do cartão com o sensor, permitindo que, posteriormente, o módulo responsável pela leitura do cartão seja colocado no interior de uma estrutura que vise sua proteção e prolongue seu tempo de funcionamento. 
+&nbsp;&nbsp;&nbsp;&nbsp;O uso dessa alternativa se dá pela aproximação de um cartão cadastrado no sensor específico da solução. É importante destacar que não há a necessidade de contato do cartão com o sensor, permitindo que, posteriormente, o módulo responsável pela leitura do cartão seja colocado no interior de uma estrutura que vise sua proteção e prolongue seu tempo de funcionamento.
+
+<br>
+
+<div align="center">
+<sub>Figura 20 - Utilização de identificação por cartão RFID</sub>
+<br>
+<br>
+<img src="/assets/secao_3/protipo offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Após isso, os dados presentes no cartão serão lidos e comparados com aqueles presentes na base de dados do Instituto. Caso seja verificado que este é um cartão cadastrado, o dispositivo IoT irá fornecer 3 feedbacks sobre o sucesso da operação, sendo eles o acendimento de um LED verde, um sinal sonoro e uma mensagem de boas-vindas no visor LCD, além de ocorrer a abertura da fechadura. Caso a leitura falhe ou seja utilizado um cartão não autorizado, serão também emitidos 3 sinais indicando a falha de operação, sendo eles o acendimento de um LED vermelho, um sinal sonoro e uma solicitação, no visor LCD, que o usuário tente novamente o processo de leitura.
 
