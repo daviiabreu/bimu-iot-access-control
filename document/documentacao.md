@@ -789,6 +789,13 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
+<div align="center">
+<sub>Figura x - Arquitetura da solução</sub>
+<img src="../assets/secao_3/arquitetura/ArquiteturaDaSolucao.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
 \_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
 
 Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
