@@ -785,9 +785,11 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp;&nbsp;&nbsp;Com a análise dos requisitos funcionais e não funcionais finalizada, o desenvolvimento da solução é repartido em diversas _tasks_, que serão realizadas individualmente na elaboração da aplicação. Sendo assim, é possível organizar o processo de criação do item final, fazendo tarefas, testando-as e aprovando-as uma a uma, evitando quaisquer tipos de dependências entre elas. Com isso, a solução é facilitada, melhorando a qualidade do produto final.
 
-### 3.3.4. Arquitetura da Solução (sprint 3)
+### 3.3.4. Arquitetura da Solução
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
+
+&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[3.3.4.1]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue a baixo o diagrama da arquitetura:
 
 <div align="center">
 <sub>Figura x - Arquitetura da solução</sub>
@@ -796,18 +798,41 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 </div>
 <br>
 
-\_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura x) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro a baixo:
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
+<div align="center">
+<sub>Quadro x - Descrição dos componentes</sub>
 
-O diagrama de arquitetura deve:\_
+| **Componente** | **Descrição** | **Tipo** |
+|----------------|--------------|----------|
+| **LED RGB** | Fornece feedback visual ao usuário através de dois LEDs (verde e vermelho), onde o verde indica sucesso no reconhecimento e o vermelho indica que houve algum tipo de erro. | Atuador |
+| **Relé** | Liga ou desliga o fluxo de energia elétrica, controlando a abertura e fechamento da catraca. | Atuador |
+| **Sensor biométrico** | Detecta a digital do usuário e libera a abertura da catraca em caso de sucesso. Se a digital não for reconhecida, a catraca permanece fechada. | Sensor |
+| **RFID** | Detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. Se o cartão não for reconhecido, a catraca permanece fechada. | Sensor |
+| **LCD** | Fornece feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. | Atuador |
+| **Buzzer** | Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). | Atuador |
+| **Microcontrolador** | Centraliza e processa os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema. | Microcontrolador |
+| **Broker MQTT** | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT. | Servidor |
+| **HiveMQ** | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT. | Servidor |
+| **Banco de dados** | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores. | Software |
+| **MariaDB** | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar. | Software |
+| **Backend (C#)** | Desenvolvido em C#, o backend processa os dados recebidos dos dispositivos e organiza as informações para envio ao banco de dados e ao frontend. | Software |
+| **Frontend** | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização. | Interface |
+| **React** | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB. | Framework |
+| **Google Sheets** | Formata os dados em planilhas, conforme a necessidade do cliente, permitindo a exportação e visualização organizada. | Software |
 
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Com isso, o projeto conta com um microcontrolador que conecta todos os dispositivos físicos ao broker MQTT, o broker, por sua vez, envia os dados recebidos para a aplicação backend, que fará todo o processamento e tratamento das informações, enviando-as para o banco de dados e para a aplicação frontend. O banco de dados consegue trocar informações com o backend e, além disso, enviar os dados para o Google Sheets, que armazena as informações em um formato exigido pelo cliente.
+
+&nbsp;&nbsp;&nbsp;O backend será desenvolvido utilizando a linguagem C# e conta com algumas tabelas que se relacionam entre si. Essas tabelas formatam os dados recebidos para que fiquem mais fáceis de serem manipulados e relacionados ao banco de dados.
+
+&nbsp;&nbsp;&nbsp;O frontend será desenvolvido em React e é utilizado para facilitação da visualização dos dados, onde o analisador terá diversas funcionalidades como filtrar os dados por mês/dia, por cargo (alunos, funcionários), ou mesmo pela quantidade de presenças/faltas.
+
+&nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução está finalizada e, a partir disso, é possível iniciar o desenvolvimento da aplicação final, levando em conta as conexões estabelecidas e linguagens planejadas.
+atuadores, conexão com WiFi, entre outros_
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)
 
@@ -1402,5 +1427,7 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 ‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: [https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/](https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/). Acesso em: 07 nov. 2024.
 
 [3.4.2.3.1.] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: [https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa](https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa).
+
+‌[3.3.4.1]Arquitetura de soluções: conheça seus benefícios e como implementar - Gaea. Disponível em: <https://gaea.com.br/arquitetura-de-solucoes/>. Acesso em: 17 nov. 2024.
 
 ‌
