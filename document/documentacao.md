@@ -22,7 +22,7 @@
 
 <br>
 
-# `<a name="c1"></a>`1. Introdução
+# <a name="c1"></a>1. Introdução
 
 &nbsp;&nbsp;&nbsp;&nbsp;O presente trabalho tem como objetivo descrever o processo de elaboração do projeto construído pelo Grupo 5 (ESP-42) da Turma 14 do primeiro ano de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/) em parceria com o [Instituto Apontar](https://institutoapontar.org.br/). A parceria de projeto configura-se como parte do sistema de ensino do Inteli, no qual estudantes devem desenvolver projetos que solucionem problemas reais das empresas parceiras enquanto constroem habilidades de gestão de projetos, desenvolvimento de software e liderança através da combinação de teoria e prática ao longo de um período de 10 semanas.
 
@@ -52,7 +52,7 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida)
 
-# `<a name="c2"></a>`2. Metodologia (sprint 3)
+# <a name="c2"></a>2. Metodologia (sprint 3)
 
 O desenvolvimento do sistema de controle de acesso e frequência para o Instituto Apontar segue o modelo RM-ODP (Reference Model for Open Distributed Processing), que oferece uma abordagem estruturada para sistemas distribuídos e complexos, assegurando a consideração de todos os aspectos necessários. A seguir, cada uma das cinco visões do RM-ODP é descrita com exemplos de como será aplicada ao projeto:
 
@@ -73,7 +73,7 @@ O desenvolvimento do sistema de controle de acesso e frequência para o Institut
 
 Essas cinco visões do RM-ODP guiam a implementação de um sistema de controle de acesso que atende às necessidades do Instituto Apontar, oferecendo uma estrutura clara para o desenvolvimento de uma solução segura, escalável e eficiente.
 
-# `<a name="c3"></a>`3. Desenvolvimento e Resultados
+# <a name="c3"></a>3. Desenvolvimento e Resultados
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
@@ -238,17 +238,17 @@ Essas cinco visões do RM-ODP guiam a implementação de um sistema de controle 
 
 | Componente da solução            | Critério de sucesso                                                                                                                                                                                           | Métrica de avaliação                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura                                                             | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário`<br>` - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação                                                                                                                                                                                                                                                                                                    |
-| Sistema de feedback ao usuário   | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura`<br>` - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital `<br>` - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita                                                                                                 |
-| Registro de horários             | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo                                                                     | - O sistema deve determinar o horário da leitura da impressão digital`<br>` - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura                                                                                                                                                                                                                             |
+| Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura                                                             | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário<br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação                                                                                                                                                                                                                                                                                                    |
+| Sistema de feedback ao usuário   | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura<br> - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital <br> - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita                                                                                                 |
+| Registro de horários             | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo                                                                     | - O sistema deve determinar o horário da leitura da impressão digital<br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura                                                                                                                                                                                                                             |
 | Sistema de aviso de erro         | O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação                                       | - Sistema é capaz de enviar aviso para a equipe técnica relatando a tentativa de entrada                                                                                                                                                                                                                                                                                                                                                                                          |
-| Liberação de acesso              | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores)                                                                              | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto`<br>` - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar `<br>` - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado                                                                                                                                                |
-| Dashboard do sistema             | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar                                                                                                           | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto`<br>` - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações `<br>` - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas |
+| Liberação de acesso              | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores)                                                                              | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto<br> - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar <br> - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado                                                                                                                                                |
+| Dashboard do sistema             | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar                                                                                                           | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto<br> - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações <br> - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas |
 
 <br>
 <br>
 
-`<sup>`Fonte: Material produzido pelos grupo ESP-42 (2024)`</sup>`
+<sup>Fonte: Material produzido pelos grupo ESP-42 (2024)</sup>
 
 </div>
 
@@ -265,13 +265,13 @@ Essas cinco visões do RM-ODP guiam a implementação de um sistema de controle 
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 3 - Canvas de Valor.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/negocios/canvasValor.jpg">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP 42 (2024).`</sup>`
+<sub>Figura 3 - Canvas de Valor.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/negocios/canvasValor.jpg">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP 42 (2024).</sup>
 
 </div>
 <br>
@@ -382,7 +382,7 @@ Essas cinco visões do RM-ODP guiam a implementação de um sistema de controle 
 &nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro acima, a matriz está dividida em "Ameaças", onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Foi realizado também, no Quadro X, uma legenda para a matriz indicando a oportunidades do projeto:
-`<br>`
+<br>
 
 <div align="center">
 <sub>Quadro 3 - Matriz de oportunidades detalhada em forma de quadro</sub>
@@ -498,13 +498,13 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 6 - Persona principal.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/negocios/persona1.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
+<sub>Figura 6 - Persona principal.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/negocios/persona1.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 <br>
@@ -522,13 +522,13 @@ A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que v
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 7 - Persona secundária.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/negocios/persona2.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
+<sub>Figura 7 - Persona secundária.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/negocios/persona2.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 
@@ -545,13 +545,13 @@ A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que v
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 8 - Persona terceária.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/negocios/persona3.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
+<sub>Figura 8 - Persona terceária.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/negocios/persona3.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 
@@ -573,13 +573,13 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 9 - Impacto da solução.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/negocios/personasESP.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024).`</sup>`
+<sub>Figura 9 - Impacto da solução.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/negocios/personasESP.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024).</sup>
 
 </div>
 <br>
@@ -619,7 +619,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 
 &nbsp;&nbsp;&nbsp;O final da jornada acima é representado pelo envio do relatório gerado para os pais e/ou responsáveis pelos alunos. Com isso, o principal insight que podemos tirar é que os dados devem ser precisos e completos. Assim, caso haja alguma falha no sistema, deve ser possível com que algum funcionário registre a entrada ou saída do aluno de maneira manual, para que no fim os relatórios estejam cem porcento coerentes com a realidade.
-`<br>`
+<br>
 
 - Entrada e saída do funcionário: A jornada a seguir descreve as interações da persona Laura, professora, ao entrar e sair do Instituto:
 
@@ -635,7 +635,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 
 &nbsp;&nbsp;&nbsp;O final da jornada acima é representado pela saída da professora do Instituto. Com isso, o principal insight tirado é que, caso a funcionária seja a primeira a chegar e o sistema falhe, deve ter uma opção de registro manual para que seja registrada o início da jornada de trabalho. Assim, há uma segurança maior da professora ao interagir com o sistema.
-`<br>`
+<br>
 
 - Cadastro: A jornada a seguir descreve as interações necessárias para cadastrar novos alunos ou funcionários
 
@@ -659,13 +659,13 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 12 - Storyboard Mariana.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/UX/Storyboard_1.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).`</sup>`
+<sub>Figura 12 - Storyboard Mariana.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_1.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
 
 </div>
 <br>
@@ -677,13 +677,13 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 12 - Storyboard Professora Laura.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/UX/Storyboard_2.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).`</sup>`
+<sub>Figura 12 - Storyboard Professora Laura.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_2.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
 
 </div>
 <br>
@@ -695,13 +695,13 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 <br>
 <div align="center" width="100%">
 
-`<sub>`Figura 12 - Storyboard Antônio.`</sub>`
-`<br>`
-`<br>`
-`<img src="../assets/secao_3/UX/Storyboard_3.png">`
-`<br>`
-`<br>`
-`<sup>`Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).`</sup>`
+<sub>Figura 12 - Storyboard Antônio.</sub>
+<br>
+<br>
+<img src="../assets/secao_3/UX/Storyboard_3.png">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024) com [template do NN Group](https://media.nngroup.com/media/editor/2018/06/20/storyboard-template.pdf).</sup>
 
 </div>
 <br>
@@ -825,9 +825,9 @@ Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, 
 
 ### 3.3.6. Arquitetura Refinada da Solução (sprint 5)
 
-\_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). `<br>`
+\_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. `<br>`
+Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
 
 A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada.\_
 
@@ -1083,11 +1083,11 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cabe ressaltar que alguns dos pinos do ESP32 são compartilhados por diversos componentes, como os pinos 14, 32 e 38, que são entradas `gnd` (equivalente ao polo negativo de uma pilha), o pino 19, que é uma saída de alimentação de 5V, e o pino 1, uma saída de alimentação de 3,3V.
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe ressaltar que alguns dos pinos do ESP32 são compartilhados por diversos componentes, como os pinos 14, 32 e 38, que são entradas gnd (equivalente ao polo negativo de uma pilha), o pino 19, que é uma saída de alimentação de 5V, e o pino 1, uma saída de alimentação de 3,3V.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ademais, apesar do funcionamento desta versão da solução ser completamente offline, seu circuito e configuração física permanecerá muito semelhante no decorrer do desenvolvimento do projeto. Isso se deve ao fato de que, em termos de montagem, o circuito contém tudo necessários para seu funcionamento, havendo, primordialmente, a necessidade de implementação de atualizações no seu _firmware_ (i.e. código) para suporte a conexão Wi-Fi e transmissão de dados.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ainda no contexto do _firmaware_ da solução, almejando seguir padrões largamente utilizados no cenário do desenvolvimento de dispositivos IoT, ao mesmo tempo que facilita-se o processo de manutenção e atualização do código do dispositivo, dividiu-se as diferentes funcionalidades da solução em bibliotecas. Bibliotecas são conjuntos de arquivos que encapsulam conjuntos de objetos e funções específicos para posterior uso dentro do código principal. Cada biblioteca é composta, em linhas gerais, por dois arquivos, sendo um _header_ (que possui a extensão `.h`), que cria um objeto que deve ser instanciado (neste caso, equivalente a criar uma "cópia") dentro do código principal, e o código de implementação (que possui a extensão `.cpp`), o qual define o quê a biblioteca é capaz de fazer.
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda no contexto do _firmaware_ da solução, almejando seguir padrões largamente utilizados no cenário do desenvolvimento de dispositivos IoT, ao mesmo tempo que facilita-se o processo de manutenção e atualização do código do dispositivo, dividiu-se as diferentes funcionalidades da solução em bibliotecas. Bibliotecas são conjuntos de arquivos que encapsulam conjuntos de objetos e funções específicos para posterior uso dentro do código principal. Cada biblioteca é composta, em linhas gerais, por dois arquivos, sendo um _header_ (que possui a extensão .h), que cria um objeto que deve ser instanciado (neste caso, equivalente a criar uma "cópia") dentro do código principal, e o código de implementação (que possui a extensão .cpp), o qual define o quê a biblioteca é capaz de fazer.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, buscando compreender cada um dos processos da solução separadamente, trazendo maior profundidade parao seu funcionamento e implementação, propõe-se a partição do protótipo quanto à suas funcionalidades, abordando cada uma delas no que tange componentes utilizados, integração com código, sistemas de entrada e saída e conformidade com as [Personas](#321-personas), [Jornadas do Usuário](#322-jornada-do-usuário-e-storyboard-sprint-2) e [StoryBoards](#322-jornada-do-usuário-e-storyboard-sprint-2) desenvolvidos.
 
@@ -1137,7 +1137,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;A implementação de cada uma das funções mencionadas acima está disponível no _snippet_ de código a seguir, no qual o funcionamento específico de cada bloco e função pode ser compreendido através dos comentários no próprio código:
 
-```c++
+c++
 // Executa ações com base no modo
 switch (modo) {
     case 'V': // Modo de Verificação
@@ -1167,9 +1167,9 @@ switch (modo) {
         }
         break;
 }
-```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [`biblioteca_biometrico`](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [`ControleBiometrico.cpp`](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [biblioteca_biometrico](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [ControleBiometrico.cpp](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Visando garantir o efetividade da funcionalidade descrita anteriormente, juntamente com a metrificação sobre essa efetividade, estabeleceu-se casos de teste, situações pelas quais o sistema passará que testarão sua integridade e capacidade em lidar com falhas. Os casso de teste elaborados seguem um padrão composto pela descrição do teste, as pré-condições necessárias para o funcionamento do teste, os procedimentos para testagem e os resultados esperados/alcançados. Por meio disso, a equipe poderá desenvolver uma solução mais robusta a falhas, sendo esta capaz de lidar com situações adversas enquanto permanece com seu funcionamento esperado.
 
@@ -1239,7 +1239,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 
 &nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura, listagem de cartões cadastrados, remoção ou cadastramento de novos cartões), estando essa organização exposta a seguir:
 
-```c++
+c++
 switch (comando) {
   case '1': // Modo de cadastro de novos cartões
     Serial.println("\nAproxime o cartão para cadastro...");
@@ -1261,9 +1261,9 @@ switch (comando) {
     mostrarMenu();
     break;
 }
-```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [`biblioteca_rfid`](./../src/firmware/sensor_rfid/biblioteca_rfid/), especificamente, no arquivo de implementação [`Controle.RFID.cpp`](./../src/firmware/sensor_rfid/biblioteca_rfid/Controle.RFID.cpp).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [biblioteca_rfid](./../src/firmware/sensor_rfid/biblioteca_rfid/), especificamente, no arquivo de implementação [Controle.RFID.cpp](./../src/firmware/sensor_rfid/biblioteca_rfid/Controle.RFID.cpp).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, objetivando averiguar o funcionamento da solução em variadas situações, elaborou-se casos de teste para o dispositivo IoT. Tais situações, suas descrições, requisitos, resultados esperados e observações são apresentados a seguir, no Quadro 9:
 
@@ -1322,7 +1322,7 @@ switch (comando) {
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
 | **#** | **Configuração do ambiente**                                                                                                                   | **Ação do usuário**                                                                     | **Resposta esperada do sistema**                                                                                                                 |
@@ -1331,20 +1331,20 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. `<br>`
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** `<br>`
+_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
+**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. `<br>`
+_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## `<a name="c5"></a>`5. Conclusões e Recomendações
+## <a name="c5"></a>5. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## `<a name="c6"></a>`6. Referências
+## <a name="c6"></a>6. Referências
 
 [1] Instituto Apontar. Disponível em: [https://institutoapontar.org.br/](https://institutoapontar.org.br/). Acesso em: 16 out. 2024.
 
