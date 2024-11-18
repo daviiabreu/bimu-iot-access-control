@@ -489,16 +489,20 @@ Para os fins desta Política de Privacidade:
 
 ### 3.2.1. Personas
 
-&nbsp;&nbsp;&nbsp;Segundo a RD Station [[18]](#6-referências) uma persona é a representação fictícia de usuários e/ou clientes ideais baseada em características reais. Ela é uma ferramenta para as equipes de todas as áreas, como desenvolvimento e marketing, possam entender melhor as necessidades, dores e motivações de seus públicos, assim, orientando a criação de soluções e estratégias para atender a esse perfil específico.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto Apontar é uma organização não governamental que oferece apoio educacional e desenvolvimento a jovens de baixa renda com altas habilidades/superdotação. Atualmente, o instituto enfrenta desafios no controle de acesso, que é feito manualmente, além de ter poucas informações sobre a frequência e a permanência de alunos e funcionários em sua sede. Isso gera problemas, como a segurança dos alunos, que tem que esperar algum professor ir até a porta para permitir sua entrada, e uma gestão menos eficiente, já que existem menos dados para auxiliar na tomada de decisões.
 
-&nbsp;&nbsp;&nbsp;Pensando no projeto, a criação de personas facilita o entendimento da rotina dos alunos e colaboradores do Instituto Apontar. Através delas, são mapeados os principais perfis, como o analista (Figura 6), o aluno (Figura 7) e o professor (Figura 8). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
+&nbsp;&nbsp;&nbsp;&nbsp;Para resolver esse problema, a solução desenvolvida propõe a criação de um sistema automatizado de controle de acesso baseado em IoT e biometria. A solução utilizará sensores de impressão digital para identificação de usuários, permitindo um registro preciso de entradas e saídas..
 
-&nbsp;&nbsp;&nbsp;Tendo isso em vista, o projeto aqui citado foi desenvolvido com base nas personas criadas abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a criação de personas, que, segundo a RD Station [[18]](#6-referências), são uma representação fictícia de usuários e/ou clientes ideais baseada em características reais, se torna importante para entender quem são os principais usuários da solução e quais são suas necessidades específicas, orientando a criação de soluções e estratégias para atender a esses perfis específicos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Assim, foram mapeados os principais perfis utilizadores da solução, como o coordenador (Figura 6), o aluno (Figura 7) e o professor (Figura 8). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
+
+&nbsp;&nbsp;&nbsp;Para atingir tal resultado verossimilhante à realidade, foram realizadas pesquisas qualitativas com professores, estudantes e coordenadores por meio de entrevistas. Buscou-se entender melhor sobre cada um deles, que utilizarão a solução, de forma a fazer um produto compatível com suas necessidades, dores e interesses. A partir das informações coletadas foram produzidas as personas abaixo: 
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 6 - Persona principal.</sub>
+<sub>Figura 6 - Persona Antônio - coordenador.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona1.png">
@@ -509,20 +513,11 @@ Para os fins desta Política de Privacidade:
 </div>
 <br>
 
-A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que vão além da funcionalidade do sistema de controle de acesso e frequência para o Instituto Apontar. Esses requisitos são essenciais para garantir que o sistema funcione de forma eficiente, segura e intuitiva, atendendo às necessidades de desempenho e de escalabilidade exigidas pelo Instituto. Além disso, eles abordam a integridade dos dados, a proteção das informações pessoais dos usuários, e a compatibilidade com a infraestrutura tecnológica existente, como o Google Workspace. A implementação adequada desses requisitos contribuirá para uma experiência de usuário fluida, confiável e adaptada ao ambiente educacional da instituição.
-
-&nbsp;&nbsp;&nbsp;O Antonio é o analista de dados do Instituto Apontar, dessa forma, ele é o responsável pela análise de dados tanto dos alunos quanto dos funcionários da instituição. Por esse motivo, o Antonio é a persona principal, uma vez que o projeto busca auxiliar o monitoramento dos dados, que é o trabalho realizado por ele. O Antonio tem 42 anos de idade, nasceu na Tijuca-RJ e se interessou pelo Instituto Apontar justamente por ter um filho com TEA (Transtorno do Espectro Autista), e ao pesquisar sobre instituições que auxiliam crianças neurodivergentes, encontrou o instituto.
-
-- Dores, necessidades e desejos: Um grande problema enfrentado pelo Antonio é a marcação de presença de alunos do Instituto Apontar. Ele recebe uma lista no papel dos professores e é o responsável por transferir todos os dados para uma planilha. Seu principal desejo é não precisar fazer isso manualmente, utilizando alguma tecnologia que reunisse essas informações de forma automática.
-- Interesses e hábitos relacionados ao sistema ou produto: A partir da solução a contagem será feita diretamente no leitor biométrico. Com isso, o Antonio conseguirá eliminar essa tarefa e gastar mais tempo em outras atividades, como a análise e envio dos dados. A tecnologia implementada será utilizada todos os dias pelo Antonio, que acompanhará o nível de frequência dos alunos e funcionários.
-- Nível de letramento digital: O Antonio é um analista de dados bastante capaz de exercer seu trabalho, ele domina áreas da tecnologia como o Google Excel e sabe algumas linguagens de programação. Por esse motivo, ela terá uma maior facilidade ao se adaptar à solução.
-
-&nbsp;&nbsp;&nbsp;Com isso, as dores do Antonio serão remediadas, ou seja, o trabalho manual de verificação de presença será eliminado, o que trará um tempo maior para o foco em novas atividades. Em suma, a solução não trará complicações ou dificuldades para o Antonio, por mais que ele tenha conhecimento técnico, ele não precisará dele para usar a solução, uma vez que vai receber os dados no mesmo formato antigo.
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 7 - Persona secundária.</sub>
+<sub>Figura 7 - Persona Mariana - estudante.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona2.png">
@@ -534,18 +529,10 @@ A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que v
 
 <br>
 
-&nbsp;&nbsp;&nbsp;A Mariana Souza é uma estudante do Instituto Apontar. Ela vive na periferia do Rio de Janeiro com sua mãe e três irmãos, além disso, é uma aluna muito esforçada, mas, por conta do seu desempenho, sofria _bullying_ na escola e recentemente foi diagnosticada com altas habilidades.
-
-- Dores, necessidades e desejos: Sua principal dor é o tempo de espera para acessar o prédio do instituto, uma vez que a liberação é feita através de algum funcionário da instituição. Por isso, sua principal necessidade é um método mais rápido de liberação na entrada.
-- Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a identificação será feita automaticamente pela leitura biométrica, agilizando o processo de liberação das portas. A Mariana utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
-- Nível de letramento digital: A Mariana tem um computador e consegue utilizá-lo muito bem, tendo diversos sistemas instalados que a auxilia no seu desempenho escolar. Entretanto, esses conhecimentos não serão necessários para a aluna, visto que a única utilização que ela fará vai ser a verificação da identidade na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
-
-&nbsp;&nbsp;&nbsp;Sabendo que a solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, a Mariana está diretamente ligada à solução, mesmo que não tenha um benefício direto. Por isso, ela é a persona secundária do projeto.
-
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 8 - Persona terceária.</sub>
+<sub>Figura 8 - Persona Laura - professora.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona3.png">
@@ -556,15 +543,8 @@ A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que v
 </div>
 
 <br>
-   Laura é professora no Instituto Apontar e é apaixonada por física, o que também despertou sua vocação para o ensino. Para seguir esse caminho, ela se formou em pedagogia e candidatou-se a uma vaga de professora no Instituto Apontar, onde foi contratada.
 
-&nbsp;&nbsp;&nbsp;Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês. A partir da solução, a Laura conseguirá marcar a sua presença por meio da sua impressão digital, diminuindo a carga de trabalho e aumentando a produtividade. Além do registro de horas, a Laura terá um novo meio de fazer a chamada na sala de aula, que a princípio não substituirá seu trabalho, mas em planos futuros, será uma tarefa a menos para ela se preocupar.
-
-- Dores, necessidades e desejos: Sua principal dor é o formato atual utilizado para bater o ponto, que é marcado em um papel e conferido no final do mês, que é trabalhoso e chato, além de ser contra o meio ambiente.
-- Interesses e hábitos relacionados ao sistema ou produto: Com a solução, a marcação do ponto será feita automaticamente por meio da leitura biométrica, agilizando o processo e diminuindo desperdícios. A Laura utilizará a tecnologia duas vezes por dia, passando pela digital na entrada e na saída.
-- Nível de letramento digital: A Laura é formada e consegue lidar com o básico das tecnologias em geral, ela tem conhecimento intermediário em Word, Excel, PowerPoint e Canvas. Entretanto, esses conhecimentos não serão necessários, visto que a única funcionalidade que ela precisa é colocar sua digital na entrada e na saída, não sendo necessário nenhum conhecimento técnico.
-
-Para melhor visualização das personas, clique [aqui](https://www.canva.com/design/DAGUOgtY9Q0/UD8wSyc_wDAgJPwgyF6eXg/edit?utm_content=DAGUOgtY9Q0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+&nbsp;&nbsp;&nbsp;Para melhor visualização das personas, clique [aqui](https://www.canva.com/design/DAGUOgtY9Q0/UD8wSyc_wDAgJPwgyF6eXg/edit?utm_content=DAGUOgtY9Q0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 &nbsp;&nbsp;&nbsp;A solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, e como uma meta secundária, a marcação do ponto do funcionário. Dessa forma, a Laura faz parte da solução, mas ela não é englobada no objetivo principal, por esse motivo, ela é uma persona terceária.
 
@@ -586,7 +566,7 @@ Para melhor visualização das personas, clique [aqui](https://www.canva.com/des
 
 &nbsp;&nbsp;&nbsp;Dessa forma, visando diminuir a carga de trabalho manual dentro do instituto, uma solução que monitora a presença de alunos e permite a marcação do ponto dos funcionários precisa ser desenvolvida. Com isso, os funcionários terão mais automação no seu serviço e, por consequência, os alunos terão uma maior facilidade ao entrar no prédio.
 
-&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura X), analista de dados, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna (Figura X) é escolhida como secundária e a Laura (Figura X) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
+&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura 6), coordenador, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna (Figura 7) é escolhida como secundária e a Laura (Figura 8) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
 ### 3.2.2. Jornada do Usuário e Storyboard
 
