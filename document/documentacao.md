@@ -839,6 +839,12 @@ atuadores, conexão com WiFi, entre outros_
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
 \_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+<div align="center">
+<sub>Figura x - Arquitetura da solução</sub>
+<img src="../assets/secao_3/arquitetura/ArquiteturaDoProtótipo.png.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
 
 Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:\_
 
