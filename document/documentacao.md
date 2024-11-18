@@ -794,7 +794,7 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 <div align="center">
 <sub>Figura x - Arquitetura da solução</sub>
 <img src="../assets/secao_3/arquitetura/ArquiteturaDaSolucao.png" width="100%">
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
@@ -821,18 +821,53 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 | **React** | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB. | Framework |
 | **Google Sheets** | Formata os dados em planilhas, conforme a necessidade do cliente, permitindo a exportação e visualização organizada. | Software |
 
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;Com isso, o projeto conta com um microcontrolador que conecta todos os dispositivos físicos ao broker MQTT, o broker, por sua vez, envia os dados recebidos para a aplicação backend, que fará todo o processamento e tratamento das informações, enviando-as para o banco de dados e para a aplicação frontend. O banco de dados consegue trocar informações com o backend e, além disso, enviar os dados para o Google Sheets, que armazena as informações em um formato exigido pelo cliente.
+&nbsp;&nbsp;&nbsp;Com isso, o projeto conta com um microcontrolador que conecta todos os dispositivos físicos ao broker MQTT, o broker, por sua vez, envia os dados recebidos para a aplicação backend, que fará todo o processamento e tratamento das informações, enviando-as para o banco de dados e para a aplicação frontend. O banco de dados consegue trocar informações com o backend e, além disso, envia os dados para o Google Sheets, que armazena as informações em um formato exigido pelo cliente.
 
 &nbsp;&nbsp;&nbsp;O backend será desenvolvido utilizando a linguagem C# e conta com algumas tabelas que se relacionam entre si. Essas tabelas formatam os dados recebidos para que fiquem mais fáceis de serem manipulados e relacionados ao banco de dados.
 
 &nbsp;&nbsp;&nbsp;O frontend será desenvolvido em React e é utilizado para facilitação da visualização dos dados, onde o analisador terá diversas funcionalidades como filtrar os dados por mês/dia, por cargo (alunos, funcionários), ou mesmo pela quantidade de presenças/faltas.
 
-&nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução está finalizada e, a partir disso, é possível iniciar o desenvolvimento da aplicação final, levando em conta as conexões estabelecidas e linguagens planejadas.
-atuadores, conexão com WiFi, entre outros_
+&nbsp;&nbsp;&nbsp;Essa estrutura de diagrama foi desenvolvida suportando os requisitos funcionais e não funcionais, supracitado em seções desta mesma documentação. Segue abaixo a explicação de como cada requisito está presente na arquitetura da solução:
+
+<div align="center">
+<sub>Quadro x - Suporte para requisitos funcionais</sub>
+
+| **ID**   | **Requisito Funcional**                                     | **Descrição**                                                                                                                                                       |
+|----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RF01     | Cadastro de dados biométricos | O dispositivo físico consegue realizar o cadastro de novos alunos e funcionários. |
+| RF02     | Coleta de dados biométricos | O dispositivo físico consegue realizar a coleta dos dados de alunos e funcionários. |
+| RF03     | Feedback visual                                             | LEDs RGB fornecem feedback visual imediato: verde para sucesso e vermelho para falhas.                                                                            |
+| RF04     | Feedback sonoro                                             | O buzzer emite sons diferentes para validar ou negar uma leitura                          |
+| RF05     | Marcação de ponto | O sensor biométrico e o RFID verificam a identidade dos usuários e registram o ponto, em caso de reconhecimento.   |
+| RF06     | Acesso aos dados dos alunos  | O backend organiza os dados dos alunos, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.                                                   |
+| RF07     | Acesso aos dados dos funcionários  | O backend organiza os dados dos funcionários, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.          |
+| RF08     | Abertura da catraca                                         | O relé controla o fluxo de energia e atua na liberação da catraca ao identificar com sucesso o usuário.                                                           |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+
+<div align="center">
+<sub>Quadro x - Suporte para requisitos não funcionais</sub>
+
+| **ID**   | **Requisito Não Funcional**                                 | **Descrição**                                                                                                                                                       |
+|----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RNF01    | Tempo máximo para identificação biométrica: 5 segundos      | O microcontrolador garante processamento eficiente, respeitando o tempo máximo estabelecido.                                                                      |
+| RNF02    | Armazenamento seguro dos dados coletados                    | Os dados coletados pelo microcontrolador são enviados ao backend e armazenados no banco de dados MariaDB com segurança, em conformidade com a LGPD.               |
+| RNF03    | Conectividade com e sem internet                            | O broker MQTT (HiveMQ) mantém a transmissão de dados entre os dispositivos e o backend, mesmo em caso de falha na internet.                                       |
+| RNF04    | Capacidade de armazenamento para 10.000 alunos              | O banco de dados MariaDB é projetado para suportar grandes volumes de dados, garantindo escalabilidade e eficiência.                                              |
+| RNF05    | Cadastro realizado exclusivamente no escritório da persona Antônio | O sistema organiza os dispositivos de cadastro apenas no ambiente autorizado.                                                                                     |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução é totalmente finalizada, englobando todos os requisitos não funcionais e funcionais desenvolvidos anteriormente, além de contar com o planejamento geral do software, detalhando pontos especifícos como a utilização do HiveMQ para o MQTT, a utilização da MariaDB para o banco de dados ou o React para o desenvolvimento do frontend.
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)
 
