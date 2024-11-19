@@ -497,14 +497,14 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a criação de personas, que, segundo a RD Station [[18]](#6-referências), são uma representação fictícia de usuários e/ou clientes ideais baseada em características reais, se torna importante para entender quem são os principais usuários da solução e quais são suas necessidades específicas, orientando a criação de soluções e estratégias para atender a esses perfis específicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Assim, foram mapeados os principais perfis utilizadores da solução, como o coordenador (Figura 6), o aluno (Figura 7) e o professor (Figura 8). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
+&nbsp;&nbsp;&nbsp;&nbsp;Assim, foram mapeados os principais perfis utilizadores da solução, como o administrador (Figura 6), a aluna (Figura 7) e a professora (Figura 8). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
 
-&nbsp;&nbsp;&nbsp;Para atingir tal resultado verossimilhante à realidade, foram realizadas pesquisas qualitativas com professores, estudantes e coordenadores por meio de entrevistas. Buscou-se entender melhor sobre cada um deles, que utilizarão a solução, de forma a fazer um produto compatível com suas necessidades, dores e interesses. A partir das informações coletadas foram produzidas as personas abaixo: 
+&nbsp;&nbsp;&nbsp;Para atingir tal resultado verossimilhante à realidade, foram realizadas pesquisas qualitativas com professores, estudantes e administradores por meio de entrevistas. Buscou-se entender melhor sobre cada um deles, que utilizarão a solução, de forma a fazer um produto compatível com suas necessidades, dores e interesses. A partir das informações coletadas foram produzidas as personas abaixo: 
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 6 - Persona Antônio - coordenador.</sub>
+<sub>Figura 6 - Persona Antônio - administrador.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona1.png">
@@ -568,7 +568,7 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;Dessa forma, visando diminuir a carga de trabalho manual dentro do instituto, uma solução que monitora a presença de alunos e permite a marcação do ponto dos funcionários precisa ser desenvolvida. Com isso, os funcionários terão mais automação no seu serviço e, por consequência, os alunos terão uma maior facilidade ao entrar no prédio.
 
-&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura 6), coordenador, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a aluna (Figura 7) é escolhida como secundária e a Laura (Figura 8) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
+&nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura 6), administrador, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a Mariana (Figura 7) é escolhida como secundária e a Laura (Figura 8) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
 ### 3.2.2. Jornada do Usuário e Storyboard
 
