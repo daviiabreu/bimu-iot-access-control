@@ -16,9 +16,13 @@ ul li.item-menu{
 	transition: 0.2s ease-out;
 }
 
+ul li.ativo{
+	background: #d63b4b;
+}
+
+
 ul li.item-menu:hover{
 	background: #d63b4b;
-
 }
 
 nav.menu-lateral{
@@ -32,11 +36,11 @@ nav.menu-lateral{
 	top: 0;
 	left: 0;
 	overflow: hidden;
+	transition: all ease 0.5s;
 }
 
-nav.menu-lateral:hover{
+nav.menu-lateral.expandir{
 	width: 300px;
-	transition: all ease 0.5s;
 }
 
 .btn-expandir{
@@ -73,8 +77,15 @@ ul li.item-menu a:hover{
 
 
 ul li.item-menu a .txt-link{
-	margin-left: 25px;
+	margin-left: 50px;
 	white-space: nowrap;
+	transition: 0.5s;
+	opacity: 0;
+}
+
+nav.menu-lateral.expandir .txt-link{
+	margin-left: 25px;
+	opacity: 1;
 }
 
 ul li.item-menu a .icone > i{
