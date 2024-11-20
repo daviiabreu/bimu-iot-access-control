@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entradas e Saídas</title>
+    <link rel="icon" href="/assets/Frontend/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/main.css" type="text/css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- Menu Lateral -->
+    <nav class="menu-lateral">
+        <div class="btn-expandir">
+            <i class="bi bi-list" id="btn-exp"></i>
+        </div>
+        <ul>
+            <li class="item-menu">
+                <a href="index.html">
+                    <span class="icone"><i class="bi bi-house-fill"></i></span>
+                    <span class="txt-link">Home</span>
+                </a>
+            </li>
+            <li class="item-menu ativo">
+                <a href="entradas_e_saidas.html">
+                    <span class="icone"><i class="bi bi-door-open-fill"></i></span>
+                    <span class="txt-link">Entradas e Saídas</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <div class="container">
+        <h1>Entradas e Saídas</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Pesquisar" />
+            <button>Filtrar</button>
+        </div>
+        <table class="tabela-acessos">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Cargo</th>
+                    <th>Data e Hora</th>
+                    <th>Dia da Semana</th>
+                    <th>Porta</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Antônio</td>
+                    <td>Admin</td>
+                    <td>05/11/24 13:59</td>
+                    <td>Terça-Feira</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Maria Silva</td>
+                    <td>Professor</td>
+                    <td>05/11/24 12:45</td>
+                    <td>Terça-Feira</td>
+                    <td>1</td>
+                </tr>
+                <tr class="negado">
+                    <td colspan="5" style="color: red;">Tentativa negada de entrada</td>
+                </tr>
+                <tr>
+                    <td>Pedro Silva</td>
+                    <td>Professor</td>
+                    <td>05/11/24 14:45</td>
+                    <td>Terça-Feira</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>Neymar Jr</td>
+                    <td>O homem</td>
+                    <td>05/11/24 14:45</td>
+                    <td>Terça-Feira</td>
+                    <td>1</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer></footer>
+    
+    <script src="js/menuSelector.js"></script>
+    <script src="js/menuExpander.js"></script>
+</body>
+</html>
