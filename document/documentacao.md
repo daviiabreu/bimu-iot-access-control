@@ -789,7 +789,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[3.3.4.1]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue a baixo o diagrama da arquitetura:
+&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[3.3.4.1]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue abaixo o diagrama da arquitetura:
 
 <div align="center">
 <sub>Figura x - Arquitetura da solução</sub>
@@ -798,20 +798,20 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura x) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro a baixo:
+&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura x) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro abaixo:
 
 <div align="center">
 <sub>Quadro x - Descrição dos componentes</sub>
 
 | **Componente** | **Descrição** | **Tipo** |
 |----------------|--------------|----------|
-| **LED RGB** | Fornece feedback visual ao usuário através de dois LEDs (verde e vermelho), onde o verde indica sucesso no reconhecimento e o vermelho indica que houve algum tipo de erro. | Atuador |
-| **Relé** | Liga ou desliga o fluxo de energia elétrica, controlando a abertura e fechamento da catraca. | Atuador |
-| **Sensor biométrico** | Detecta a digital do usuário e libera a abertura da catraca em caso de sucesso. Se a digital não for reconhecida, a catraca permanece fechada. | Sensor |
-| **RFID** | Detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. Se o cartão não for reconhecido, a catraca permanece fechada. | Sensor |
-| **LCD** | Fornece feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. | Atuador |
-| **Buzzer** | Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). | Atuador |
-| **Microcontrolador** | Centraliza e processa os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema. | Microcontrolador |
+| **LED RGB** | LED RGB de 5mm, fornece feedback visual ao usuário indicando status do reconhecimento (verde para sucesso, vermelho para erro). Possui brilho ajustável e alimentação de 2,0-3,3V. | Atuador |
+| **Relé** | Relé de 5V para controle de corrente alternada, utilizado para ligar/desligar a alimentação da catraca, suportando corrente máxima de 10A | Atuador |
+| **Sensor biométrico** | Sensor biométrico DY50 com capacidade de armazenamento de até 162 digitais é utilizado para captar as informações de alunos e funcionários e liberar a catraca em caso de aceite. Sua corrente de alimentação é de até 120mA | Sensor |
+| **RFID** | RFID RC522 de 3.3V detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. O RFID trabalha em uma frequência de 13-26mA | Sensor |
+| **LCD** | LCD 1602 que trabalha em uma voltagem entre 4.5V e 5.5V e serve para fornecer feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. A sua corrente de trabalho varia entre 1mA a 1.5mA| Atuador |
+| **Buzzer** | Buzzer 5v ativo de 12mm, tem uma tensão que varia de 3.5V a 5.5V. Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). Sua corrente é de 25mA e tem uma frequência de Ressonância de 2300 a aproximadamente 500 Hz| Atuador |
+| **Microcontrolador** |ESP-WROOM-32 com desempenho de até 600 DMIPS, memória flash de 32Mb. Serve para centralizar e processar os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema. | Microcontrolador |
 | **Broker MQTT** | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT. | Servidor |
 | **HiveMQ** | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT. | Servidor |
 | **Banco de dados** | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores. | Software |
@@ -825,24 +825,24 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;Com isso, o projeto conta com um microcontrolador que conecta todos os dispositivos físicos ao broker MQTT, o broker, por sua vez, envia os dados recebidos para a aplicação backend, que fará todo o processamento e tratamento das informações, enviando-as para o banco de dados e para a aplicação frontend. O banco de dados consegue trocar informações com o backend e, além disso, envia os dados para o Google Sheets, que armazena as informações em um formato exigido pelo cliente.
+&nbsp;&nbsp;&nbsp;O projeto utiliza um microcontrolador ESP32, que conecta todos os dispositivos físicos, como sensores e atuadores, via pinos GPIO, e o display LCD através da interface I2C. O ESP32 utiliza o Wi-Fi para enviar dados em tempo real ao broker MQTT, que atua como intermediário para a comunicação. O broker transmite essas informações para a WebAPI, responsável por processar e tratar os dados recebidos. A WebAPI armazena as informações em um banco de dados relacional, permitindo sua organização e consulta eficiente. Além disso, ela realiza a exportação para o Google Sheets, garantindo que os dados sejam apresentados no formato solicitado pelo cliente. A plataforma, desenvolvida em React, acessa esses dados processados para exibi-los de forma intuitiva ao usuário final, possibilitando interação e monitoramento em tempo real.
 
 &nbsp;&nbsp;&nbsp;O backend será desenvolvido utilizando a linguagem C# e conta com algumas tabelas que se relacionam entre si. Essas tabelas formatam os dados recebidos para que fiquem mais fáceis de serem manipulados e relacionados ao banco de dados.
 
 &nbsp;&nbsp;&nbsp;O frontend será desenvolvido em React e é utilizado para facilitação da visualização dos dados, onde o analisador terá diversas funcionalidades como filtrar os dados por mês/dia, por cargo (alunos, funcionários), ou mesmo pela quantidade de presenças/faltas.
 
-&nbsp;&nbsp;&nbsp;Essa estrutura de diagrama foi desenvolvida suportando os requisitos funcionais e não funcionais, supracitado em seções desta mesma documentação. Segue abaixo a explicação de como cada requisito está presente na arquitetura da solução:
+&nbsp;&nbsp;&nbsp;Essa estrutura de diagrama foi desenvolvida suportando os requisitos funcionais e não funcionais, mencionado anteriormente em seções desta mesma documentação. Segue abaixo a explicação de como cada requisito está presente na arquitetura da solução:
 
 <div align="center">
 <sub>Quadro x - Suporte para requisitos funcionais</sub>
 
 | **ID**   | **Requisito Funcional**                                     | **Descrição**                                                                                                                                                       |
 |----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RF01     | Cadastro de dados biométricos | O dispositivo físico consegue realizar o cadastro de novos alunos e funcionários. |
-| RF02     | Coleta de dados biométricos | O dispositivo físico consegue realizar a coleta dos dados de alunos e funcionários. |
+| RF01     | Cadastro de dados biométricos |O sensor biométrico FPM10A e o leitor RFID RC522 permite o cadastro de dados de alunos e funcionários. |
+| RF02     | Coleta de dados biométricos | O sensor biométrico FPM10A e o leitor RFID RC522 permite a coleta de dados de alunos e funcionários. |
 | RF03     | Feedback visual                                             | LEDs RGB fornecem feedback visual imediato: verde para sucesso e vermelho para falhas.                                                                            |
 | RF04     | Feedback sonoro                                             | O buzzer emite sons diferentes para validar ou negar uma leitura                          |
-| RF05     | Marcação de ponto | O sensor biométrico e o RFID verificam a identidade dos usuários e registram o ponto, em caso de reconhecimento.   |
+| RF05     | Marcação de ponto | O sensor biométrico FPM10A e o leitor RFID RC522 verificam a identidade dos usuários e registram o ponto, em caso de reconhecimento.   |
 | RF06     | Acesso aos dados dos alunos  | O backend organiza os dados dos alunos, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.                                                   |
 | RF07     | Acesso aos dados dos funcionários  | O backend organiza os dados dos funcionários, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.          |
 | RF08     | Abertura da catraca                                         | O relé controla o fluxo de energia e atua na liberação da catraca ao identificar com sucesso o usuário.                                                           |
@@ -857,7 +857,7 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 
 | **ID**   | **Requisito Não Funcional**                                 | **Descrição**                                                                                                                                                       |
 |----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RNF01    | Tempo máximo para identificação biométrica: 5 segundos      | O microcontrolador garante processamento eficiente, respeitando o tempo máximo estabelecido.                                                                      |
+| RNF01    | Tempo máximo para identificação biométrica: 5 segundos      | "O microcontrolador ESP32 processa dados dos sensores em menos de 5 segundos, garantindo resposta rápida                                                                      |
 | RNF02    | Armazenamento seguro dos dados coletados                    | Os dados coletados pelo microcontrolador são enviados ao backend e armazenados no banco de dados MariaDB com segurança, em conformidade com a LGPD.               |
 | RNF03    | Conectividade com e sem internet                            | O broker MQTT (HiveMQ) mantém a transmissão de dados entre os dispositivos e o backend, mesmo em caso de falha na internet.                                       |
 | RNF04    | Capacidade de armazenamento para 10.000 alunos              | O banco de dados MariaDB é projetado para suportar grandes volumes de dados, garantindo escalabilidade e eficiência.                                              |
@@ -867,7 +867,7 @@ _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link d
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução é totalmente finalizada, englobando todos os requisitos não funcionais e funcionais desenvolvidos anteriormente, além de contar com o planejamento geral do software, detalhando pontos especifícos como a utilização do HiveMQ para o MQTT, a utilização da MariaDB para o banco de dados ou o React para o desenvolvimento do frontend.
+&nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução é totalmente finalizada, englobando todos os requisitos não funcionais e funcionais desenvolvidos anteriormente, além de contar com o planejamento geral do software, detalhando pontos especificos como a utilização do HiveMQ para o MQTT, a utilização da MariaDB para o banco de dados ou o React para o desenvolvimento do frontend.
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)
 
