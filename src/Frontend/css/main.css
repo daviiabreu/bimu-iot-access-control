@@ -71,6 +71,10 @@ ul li.item-menu a{
 	transition: 0.2s;
 }
 
+ul li.item-menu a.ativo{
+	color: #FCFCFC;
+}
+
 ul li.item-menu a:hover{
 	color: #FCFCFC;
 }
