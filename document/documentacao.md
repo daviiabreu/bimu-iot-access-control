@@ -52,26 +52,28 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida)
 
-# `<a name="c2"></a>`2. Metodologia (sprint 3)
+# `<a name="c2"></a>`2. Metodologia
 
-O desenvolvimento do sistema de controle de acesso e frequência para o Instituto Apontar segue o modelo RM-ODP (Reference Model for Open Distributed Processing), que oferece uma abordagem estruturada para sistemas distribuídos e complexos, assegurando a consideração de todos os aspectos necessários. A seguir, cada uma das cinco visões do RM-ODP é descrita com exemplos de como será aplicada ao projeto:
+&nbsp;&nbsp;&nbsp;&nbsp;O desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar requer uma metodologia que permita organizar e compreender os diversos aspectos de um sistema distribuído. Para isso, adotou-se a metodologia RM-ODP (Reference Model for Open Distributed Processing), um modelo de referência amplamente utilizado para projetar sistemas complexos e distribuídos. Este modelo organiza o processo de desenvolvimento em cinco perspectivas inter-relacionadas, cada uma abordando diferentes dimensões do sistema. Assim, a aplicação do RM-ODP facilita a definição de requisitos e o alinhamento entre as necessidades funcionais e as especificações técnicas do sistema, promovendo uma visão holística e estruturada.
 
-- 1. **Visão de Negócios (Enterprise Viewpoint)**  
-     A Visão de Negócios estabelece as necessidades e objetivos do Instituto Apontar para o controle de acesso. Neste projeto, ela visa criar um sistema que facilite a gestão de entrada e saída dos alunos e colaboradores. Um exemplo de aplicação será o uso de reconhecimento facial para registrar automaticamente a presença dos atendidos e colaboradores nos horários estabelecidos. Além disso, o sistema irá gerar relatórios de frequência para cada setor (Psicologia, Assistência Social, Pedagogia, Parcerias e Administrativo), apoiando as metas organizacionais de melhorar a segurança e a eficiência operacional.
+Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
-- 2. **Visão de Informação (Information Viewpoint)**  
-     A Visão de Informação trata da estruturação e manipulação dos dados gerados pelo sistema. No projeto do Instituto Apontar, será necessário modelar o fluxo de dados de entrada e saída, registrando informações como o horário de entrada, saída, identificação do usuário e a porta acessada. O sistema será configurado para atualizar automaticamente uma planilha no Google Sheets, onde os dados ficam organizados e disponíveis para consulta de cada colaborador e aluno, permitindo uma visão consolidada do histórico de frequência.
+1. **Visão de Negócios (Enterprise Viewpoint)**  
+   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Negócios foca nos objetivos e políticas organizacionais, estabelecendo as diretrizes de negócio e as necessidades do Instituto Apontar para o sistema de controle de acesso. Essa visão define o propósito geral do sistema e identifica as metas de segurança e gestão de acesso que ele precisa atender.[[2.1]]
 
-- 3. **Visão de Computação (Computational Viewpoint)**  
-     Na Visão de Computação, são definidas as funcionalidades do sistema e os componentes que realizarão operações específicas. Para o projeto, serão configurados dispositivos de reconhecimento facial nas entradas dos andares e salas principais do instituto. O sistema de reconhecimento facial se comunica com uma API central, que valida o usuário e registra o horário de entrada. Outras funcionalidades computacionais incluem a integração automática com o Google Sheets para geração dos relatórios de presença e o envio de alertas para o administrador em casos de tentativas de acesso fora dos horários permitidos.
+2. **Visão de Informação (Information Viewpoint)**  
+   &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Informação, detalha-se a estrutura e o fluxo de dados que o sistema irá processar. Ela abrange a modelagem das informações relacionadas aos usuários do Instituto, como dados de acesso, horários e identificações, e define como esses dados serão armazenados e acessados pelo sistema.[[2.1]]
 
-- 4. **Visão de Engenharia (Engineering Viewpoint)**  
-     A Visão de Engenharia aborda a infraestrutura de hardware e software que suporta o sistema de controle de acesso. Neste projeto, essa visão se aplica à escolha dos componentes de hardware, como câmeras de reconhecimento facial e sensores biométricos, além da configuração de uma rede segura para comunicação entre os dispositivos e o servidor central. A rede será configurada para permitir o armazenamento de logs de acesso em tempo real e o backup dos dados de frequência, mantendo a consistência e disponibilidade do sistema mesmo em caso de falhas de conectividade.
+3. **Visão de Computação (Computational Viewpoint)**  
+   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Computação descreve os serviços e funções essenciais do sistema, incluindo a interação entre componentes de hardware e software. Aqui, são especificados os módulos e as interfaces que irão gerenciar os processos de autenticação, controle de acesso e atualização em tempo real dos dados de frequência.[[2.1]]
 
-- 5. **Visão de Tecnologia (Technology Viewpoint)**  
-     A Visão de Tecnologia é responsável pela seleção dos componentes tecnológicos específicos que viabilizam o funcionamento do sistema. Neste caso, o sistema utilizará câmeras de reconhecimento facial integradas ao Google Workspace via API para registrar os horários de entrada e saída no Google Sheets. Além disso, o sistema será projetado para garantir conformidade com a LGPD (Lei Geral de Proteção de Dados), assegurando que os dados pessoais de atendidos e colaboradores sejam protegidos e utilizados apenas para fins de controle de acesso e frequência.
+4. **Visão de Engenharia (Engineering Viewpoint)**  
+   &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Engenharia, são definidos os aspectos físicos e estruturais do sistema, abrangendo os microcontroladores, sensores e a infraestrutura de rede. Essa visão lida com a disposição e integração dos elementos de hardware (por exemplo, câmeras e sensores de acesso) e a comunicação entre eles para garantir a operação eficaz do sistema.[[2.1]]
 
-Essas cinco visões do RM-ODP guiam a implementação de um sistema de controle de acesso que atende às necessidades do Instituto Apontar, oferecendo uma estrutura clara para o desenvolvimento de uma solução segura, escalável e eficiente.
+5. **Visão de Tecnologia (Technology Viewpoint)**  
+   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Tecnologia aborda a escolha das ferramentas e tecnologias específicas, incluindo os dispositivos e o software necessário. Este ponto considera os requisitos técnicos, como o uso de um broker MQTT para comunicação dos dados, integrando-se ao Google Sheets para exibir os dados de acesso e frequência em tempo real.[[2.1]]
+
+&nbsp;&nbsp;&nbsp;&nbsp;A aplicação das cinco perspectivas do RM-ODP proporciona uma abordagem detalhada e abrangente para o desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar. Cada visão desempenha um papel específico e essencial na construção de uma solução robusta, desde a definição dos objetivos organizacionais até a seleção das tecnologias apropriadas. Ao adotar esta metodologia, garantimos que o sistema atende tanto às necessidades de segurança e gestão de acesso quanto aos requisitos técnicos de implementação, contribuindo para um controle eficiente e seguro dos fluxos de entrada e saída no instituto. [[2.2]]
 
 # `<a name="c3"></a>`3. Desenvolvimento e Resultados
 
@@ -740,6 +742,8 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 | RF05   | Marcação de ponto                 | O sistema deve ser capaz de realizar o ponto do funcionário quando ele colocar o dedo no leitor biométrico                                                          | O ponto deve ser registrado automaticamente no sistema quando o usuário for identificado                 |
 | RF06   | Acesso aos dados dos alunos       | O sistema deve ser capaz de gerar uma listagem dos dados de identificação, entrada e saída dos usuarios.                                                            | Os dados deverão ser mostrados em uma planilha google                                                    |
 | RF07   | Acesso aos dados dos funcionários | O sistema deve ser capaz de gerar uma listagem dos horários de pontos dos funcionários.                                                                             | Os dados deverão ser mostrados em uma planilha google                                                    |
+| RF08    | Controle de catraca             | O sistema deve ser capaz de abrir a catraca automaticamente quando um aluno for identificado pelo leitor biométrico. | A catraca deve abrir apenas após a identificação correta do aluno e fechar após sua passagem. |
+
 
 <div align="center">
 <br>
@@ -1470,5 +1474,8 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [3.4.2.3.1.] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: [https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa](https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa).
 
 ‌[3.3.4.1]Arquitetura de soluções: conheça seus benefícios e como implementar - Gaea. Disponível em: <https://gaea.com.br/arquitetura-de-solucoes/>. Acesso em: 17 nov. 2024.
-
 ‌
+[2.1] MARCELO, T. RM-ODP - Reference Model for Open Distributed Processing. Disponível em: [https://www.youtube.com/watch?v=zZwth0YGlIg](https://www.youtube.com/watch?v=zZwth0YGlIg).
+
+[2.2] PRIETO-DIAZ, R. et al. The ODP Book - Chapter 1. Disponível em: [https://theodpbook.lcc.uma.es/docs/Chapter1.pdf](https://theodpbook.lcc.uma.es/docs/Chapter1.pdf).
+
