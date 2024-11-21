@@ -36,3 +36,6 @@
 *.exe
 *.out
 *.app
+
+# Sensitive configuration files
+config_secrets.h
