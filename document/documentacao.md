@@ -1089,29 +1089,13 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 17 - Primeiro protótipo físico: visão superior do circuito</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<img src="/assets/secao_3/protipo_offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
 <br>
-
-<!--     A forma de organização exposta anteriormente visa facilidade na manutenção e manipulação das partes do circuito. A base sobre a qual os componente são presos é uma placa de fenolite, material isolante, perfurada e com os arredores dos furos recobertos em cobre, chamada de "placa ilhada". Essa placa é amplamente utilizada no contexto de produção de protótipos devido a sua facilidade de construção e uso. Nesta versão do projeto, enquanto os componentes estão acoplados de um lado da placa, do outro encontram-se as ligações elétricas, realizadas por meio da soldagem de pequenas hastes metálicas às ilhas de cobre. A seguir, na Figura 18, pode-se conferir essas ligações, com as indicações de onde estão cada dos componentes anteriores:
-
-<br>
-
-<div align="center">
-<sub>Figura 18 - Primeiro protótipo físico: visão inferior do circuito</sub>
-<br>
-<br>
-<img src="" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
-</div>
-
-<br> -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir da imagem anterior, é possível observar como os componentes se conectam entre entre si e como estão ligados à placa ESP32. Visando facilitar a compreensão de onde cada componente está ligado ao microcontrolador do projeto, no Quadro 7, pode-se conferir a relação de componente por pino da placa:
 
@@ -1158,7 +1142,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 18 - Utilização de identificação por dado biométrico</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
+<img src="/assets/secao_3/protipo_offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1180,7 +1164,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 19 - Fluxo de saídas: Sensor biométrico</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/protipo offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
+<img src="./../assets/secao_3/protipo_offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1194,7 +1178,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;A implementação de cada uma das funções mencionadas acima está disponível no _snippet_ de código a seguir, no qual o funcionamento específico de cada bloco e função pode ser compreendido através dos comentários no próprio código:
 
-c++
+```cpp
 // Executa ações com base no modo
 switch (modo) {
     case 'V': // Modo de Verificação
@@ -1224,6 +1208,7 @@ switch (modo) {
         }
         break;
 }
+```
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [biblioteca_biometrico](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [ControleBiometrico.cpp](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
@@ -1266,7 +1251,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 <sub>Figura 20 - Utilização de identificação por cartão RFID</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
+<img src="/assets/secao_3/protipo_offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1284,7 +1269,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 <sub>Figura 20 - Fluxo de saídas: Leitor RFID</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/protipo offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
+<img src="./../assets/secao_3/protipo_offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1296,7 +1281,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 
 &nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura, listagem de cartões cadastrados, remoção ou cadastramento de novos cartões), estando essa organização exposta a seguir:
 
-c++
+```cpp
 switch (comando) {
   case '1': // Modo de cadastro de novos cartões
     Serial.println("\nAproxime o cartão para cadastro...");
@@ -1318,7 +1303,7 @@ switch (comando) {
     mostrarMenu();
     break;
 }
-
+```
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [biblioteca_rfid](./../src/firmware/sensor_rfid/biblioteca_rfid/), especificamente, no arquivo de implementação [Controle.RFID.cpp](./../src/firmware/sensor_rfid/biblioteca_rfid/Controle.RFID.cpp).
 
@@ -1377,14 +1362,33 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
+### 3.4.3. Protótipo do Projeto com MQTT e I2C 
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, é apresentado os cenários de uso do sistema de controle de acesso e frequência, baseando-se no protótipo implementado com ESP32, sensor biométrico, RFID e comunicação via MQTT e I2C, exposto na seção [3.4.2](#342-protótipo-físico-do-projeto-offline). A proposta inclui casos de sucesso e falha, ilustrando o comportamento do sistema em diferentes condições operacionais. A descrição detalha como configurar o ambiente para testar os cenários propostos, alinhando-se às necessidades do Instituto Apontar.
 
-| **#** | **Configuração do ambiente**                                                                                                                   | **Ação do usuário**                                                                     | **Resposta esperada do sistema**                                                                                                                 |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01    | ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização |
+
+&nbsp;&nbsp;&nbsp;&nbsp;O [MQTT (Message Queuing Telemetry Transport)](https://aws.amazon.com/pt/what-is/mqtt/) é um protocolo de comunicação leve e eficiente, ideal para IoT, que utiliza o modelo **publicador/assinante**. Ele permite a transmissão de dados em tempo real, mesmo em redes de baixa largura de banda. O uso deste protocolo foi aderido para o desenvolvimento do projeto devido ao seu baixo consumo de memória, simplicidade e rapidez, além de ser ideal para comunicação entre computadores.
+
+  
+&nbsp;&nbsp;&nbsp;&nbsp;A comunicação no MQTT segue o modelo de **publicação/assinatura** (*publish/subscribe*). Os dispositivos podem publicar mensagens em "tópicos" e, simultaneamente, se inscrever para receber mensagens de tópicos específicos. Isso oferece uma abordagem flexível e escalável para a comunicação entre dispositivos. 
+
+O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
+- **QoS 0:** A entrega da mensagem não é confirmada.  
+- **QoS 1:** Pelo menos uma vez - a mensagem é entregue pelo menos uma vez ao destinatário.  
+- **QoS 2:** Exatamente uma vez - a mensagem é entregue exatamente uma vez ao destinatário.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, o MQTT possui recursos como **retenção de mensagens**, permitindo que tópicos mantenham a última mensagem publicada para que novos assinantes recebam a mensagem mais recente ao se conectarem. O protocolo também gerencia bem desconexões intermitentes, possibilitando que dispositivos se reconectem automaticamente ao broker MQTT.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html).
+
+&nbsp;&nbsp;&nbsp;&nbsp;O [I2C (Inter-Integrated Circuit)](https://embarcados.com.br/comunicacao-i2c/#:~:text=A%20comunica%C3%A7%C3%A3o%20I2C%20%C3%A9%20um,atrav%C3%A9s%20de%20um%20barramento%20compartilhado.) é um protocolo de comunicação serial que permite a conexão de vários dispositivos ao microcontrolador usando apenas dois fios: **SDA** (dados) e **SCL** (clock). A comunicação é realizada por meio desses fios principais:
+
+- **SDA (Serial Data Line):** Uma linha bidirecional utilizada para a transferência de dados entre os dispositivos.
+- **SCL (Serial Clock Line):** Uma linha de clock que sincroniza a transmissão de dados entre os dispositivos.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;Este protocolo foi escolhido pela facilidade de integração com sensores biométricos, RFID e outros dispositivos como displays LCD, reduzindo o número de pinos utilizados no ESP32 e otimizando a conectividade do sistema.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
