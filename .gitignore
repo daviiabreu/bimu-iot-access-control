@@ -38,5 +38,5 @@
 *.app
 
 # Sensitive configuration files
-credencial/config_secrets.h
-credencial/credencial.zip
+src/firmware/credencial/config_secrets.h
+src/firmware/credencial/credencial.zip
