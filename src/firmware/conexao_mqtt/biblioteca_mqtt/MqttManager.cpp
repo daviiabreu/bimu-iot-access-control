@@ -38,7 +38,7 @@ void MQTTManager::setupWiFi() {
     
     int tentativas = 0;
     // Loop de tentativas de conexão
-    while (WiFi.status() != WL_CONNECTED) {
+    if (WiFi.status() != WL_CONNECTED) {
         delay(500);
         Serial.print(".");
         tentativas++;
