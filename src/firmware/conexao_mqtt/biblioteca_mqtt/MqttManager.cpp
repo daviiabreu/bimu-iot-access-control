@@ -36,29 +36,13 @@ void MQTTManager::setupWiFi() {
     WiFi.mode(WIFI_STA);
     WiFi.begin(ssid, password);
     
-    int tentativas = 0;
-    // Loop de tentativas de conexão
-    if (WiFi.status() != WL_CONNECTED) {
-        delay(500);
-        Serial.print(".");
-        tentativas++;
-        
-        // Limite de 20 tentativas (10 segundos)
-        if (tentativas > 20) {
-            Serial.println("\n[WIFI] Falha na conexão");
-            return;
-        }
-    }
     
-    Serial.println("\n[WIFI] Conectado com sucesso");
-    Serial.print("[WIFI] Endereço IP: ");
-    Serial.println(WiFi.localIP());
 }
 
 // Verifica conexão WiFi
 bool MQTTManager::checkWiFiConnection() {
     if (WiFi.status() != WL_CONNECTED) {
-        Serial.println("[WIFI] Conexão perdida. Reconectando...");
+        Serial.println("[WIFI] Conexão perdida. Tentando reconectar...");
         setupWiFi();
     }
     return WiFi.status() == WL_CONNECTED;
@@ -113,115 +97,116 @@ bool MQTTManager::reconnect() {
 
 // Loop principal de gerenciamento
 void MQTTManager::loop() {
-    // Verifica conexão WiFi
-    if (!checkWiFiConnection()) {
-        Serial.println("[LOOP] Sem conexão WiFi");
-        return;
-    }
-    
-    // Verifica conexão MQTT
-    if (!client.connected()) {
-        Serial.println("[LOOP] Conexão MQTT perdida. Reconectando...");
-        reconnect();
+    static unsigned long lastWiFiAttempt = 0;
+    static unsigned long lastMQTTAttempt = 0;
+    static unsigned long wifiStartTime = 0;
+    static bool wifiConnecting = false;
+    unsigned long currentTime = millis();
+
+    // Gerenciamento da conexão WiFi
+    if (WiFi.status() != WL_CONNECTED) {
+        if (!wifiConnecting) {
+            // Inicia nova tentativa de conexão
+            if (currentTime - lastWiFiAttempt > 10000) { // 10 segundos entre tentativas
+                Serial.println("[WIFI] Iniciando nova tentativa de conexão");
+                setupWiFi();
+                wifiConnecting = true;
+                wifiStartTime = currentTime;
+                lastWiFiAttempt = currentTime;
+            }
+        } else {
+            // Verifica timeout da tentativa atual
+            if (currentTime - wifiStartTime > 20000) { // 20 segundos de timeout
+                Serial.println("[WIFI] Timeout na conexão");
+                WiFi.disconnect();
+                wifiConnecting = false;
+            }
+        }
+        return; // Não tenta MQTT se não houver WiFi
     } else {
-        // Mantém loop do cliente MQTT
+        // WiFi conectado com sucesso
+        if (wifiConnecting) {
+            Serial.println("[WIFI] Conectado com sucesso!");
+            Serial.print("[WIFI] IP: ");
+            Serial.println(WiFi.localIP());
+            wifiConnecting = false;
+        }
+    }
+
+    // Gerenciamento MQTT
+    if (!client.connected()) {
+        if (currentTime - lastMQTTAttempt > 5000) { // Tenta MQTT a cada 5 segundos
+            reconnect();
+            lastMQTTAttempt = currentTime;
+        }
+    } else {
         client.loop();
     }
 }
 
-// Publica evento de acesso
+// Métodos de publicação permanecem inalterados
 void MQTTManager::publicarAcesso(const char* tipo, int id, const char* status) {
-    // Verifica conexões
-    if (!client.connected() || !WiFi.isConnected()) {
-        Serial.println("[ACESSO] Falha: Sem conexão");
-        return;
-    }
-    
-    // Cria documento JSON
-    StaticJsonDocument<200> doc;
-    doc["tipo"] = tipo;
-    doc["id"] = id;
-    doc["status"] = status;
-    
-    // Serializa JSON
-    char jsonBuffer[200];
-    serializeJson(doc, jsonBuffer);
-    
-    // Monta tópico
-    String topic = String("instituto/acesso/") + tipo + "/" + String(id);
-    
-    // Publica mensagem
-    if (client.publish(topic.c_str(), jsonBuffer)) {
-        Serial.print("[ACESSO] Publicado em: ");
-        Serial.println(topic);
-        Serial.print("[ACESSO] Mensagem: ");
-        Serial.println(jsonBuffer);
-    } else {
-        Serial.println("[ACESSO] Falha ao publicar");
+    // Tentativa de publicação, mas não bloqueia se falhar
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["status"] = status;
+        
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+        
+        String topic = String("instituto/acesso/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[ACESSO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[ACESSO] Falha ao publicar");
+        }
     }
 }
 
-// Publica evento de cadastro
+// Métodos de publicarCadastro e publicarRemocao seguem o mesmo padrão
 void MQTTManager::publicarCadastro(const char* tipo, int id, const char* status) {
-    // Verifica conexões
-    if (!client.connected() || !WiFi.isConnected()) {
-        Serial.println("[CADASTRO] Falha: Sem conexão");
-        return;
-    }
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["status"] = status;
+        doc["evento"] = "cadastro";
 
-    // Cria documento JSON
-    StaticJsonDocument<200> doc;
-    doc["tipo"] = tipo;
-    doc["id"] = id;
-    doc["status"] = status;
-    doc["evento"] = "cadastro";
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
 
-    // Serializa JSON
-    char jsonBuffer[200];
-    serializeJson(doc, jsonBuffer);
-
-    // Monta tópico
-    String topic = String("instituto/cadastro/") + tipo + "/" + String(id);
-    
-    // Publica mensagem
-    if (client.publish(topic.c_str(), jsonBuffer)) {
-        Serial.print("[CADASTRO] Publicado em: ");
-        Serial.println(topic);
-        Serial.print("[CADASTRO] Mensagem: ");
-        Serial.println(jsonBuffer);
-    } else {
-        Serial.println("[CADASTRO] Falha ao publicar");
+        String topic = String("instituto/cadastro/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[CADASTRO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[CADASTRO] Falha ao publicar");
+        }
     }
 }
 
-// Publica evento de remoção
 void MQTTManager::publicarRemocao(const char* tipo, int id) {
-    // Verifica conexões
-    if (!client.connected() || !WiFi.isConnected()) {
-        Serial.println("[REMOCAO] Falha: Sem conexão");
-        return;
-    }
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["evento"] = "remocao";
 
-    // Cria documento JSON
-    StaticJsonDocument<200> doc;
-    doc["tipo"] = tipo;
-    doc["id"] = id;
-    doc["evento"] = "remocao";
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
 
-    // Serializa JSON
-    char jsonBuffer[200];
-    serializeJson(doc, jsonBuffer);
-
-    // Monta tópico
-    String topic = String("instituto/remocao/") + tipo + "/" + String(id);
-    
-    // Publica mensagem
-    if (client.publish(topic.c_str(), jsonBuffer)) {
-        Serial.print("[REMOCAO] Publicado em: ");
-        Serial.println(topic);
-        Serial.print("[REMOCAO] Mensagem: ");
-        Serial.println(jsonBuffer);
-    } else {
-        Serial.println("[REMOCAO] Falha ao publicar");
+        String topic = String("instituto/remocao/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[REMOCAO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[REMOCAO] Falha ao publicar");
+        }
     }
 }

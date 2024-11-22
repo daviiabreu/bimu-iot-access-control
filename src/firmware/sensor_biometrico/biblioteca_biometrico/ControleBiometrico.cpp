@@ -134,17 +134,21 @@ void ControleBiometrico::loop()
     }
 
     case 'A':
-    { // Modo de Apagar Digital
-        if (Serial.available() > 0)
+    { // Modo Apagar Digital
+        Serial.println("Digite o ID da digital para apagar (1-127):");
+        uint8_t id = readnumber();
+        if (id > 0 && id < 128)
         {
-            uint8_t id = readnumber();
             apagarDigitalPorID(id);
-            modo = 'V';
-            mostrarMenu();
         }
+        else
+        {
+            Serial.println("ID inválido! Use um número entre 1 e 127.");
+        }
+        modo = 'V';
+        mostrarMenu();
         break;
     }
-
     case 'L':
     { // Modo Listar
         finger.getTemplateCount();
@@ -494,9 +498,10 @@ uint8_t ControleBiometrico::apagarTodasDigitais()
         Serial.println("Banco de dados apagado com sucesso!");
         exibirMensagemNoLCD("Digitais apagadas", "Banco de dados vazio");
 
-        if (mqttManager) {
-        mqttManager->publicarRemocao("biometrico", 0); // 0 indicates all IDs were removed
-    }
+        if (mqttManager)
+        {
+            mqttManager->publicarRemocao("biometrico", 0); // 0 indicates all IDs were removed
+        }
     }
     else
     {
@@ -527,9 +532,10 @@ uint8_t ControleBiometrico::apagarDigitalPorID(uint8_t id)
         Serial.println("Digital apagada com sucesso!");
         exibirMensagemNoLCD("Digital apagada", "ID: " + String(id));
 
-        if (mqttManager) {
-        mqttManager->publicarRemocao("biometrico", id);
-    }
+        if (mqttManager)
+        {
+            mqttManager->publicarRemocao("biometrico", id);
+        }
     }
     else
     {
