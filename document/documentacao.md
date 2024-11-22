@@ -1372,14 +1372,28 @@ switch (comando) {
   
 &nbsp;&nbsp;&nbsp;&nbsp;A comunicação no MQTT segue o modelo de **publicação/assinatura** (*publish/subscribe*). Os dispositivos podem publicar mensagens em "tópicos" e, simultaneamente, se inscrever para receber mensagens de tópicos específicos. Isso oferece uma abordagem flexível e escalável para a comunicação entre dispositivos. 
 
-O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
+&nbsp;&nbsp;&nbsp;&nbsp;O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
 - **QoS 0:** A entrega da mensagem não é confirmada.  
 - **QoS 1:** Pelo menos uma vez - a mensagem é entregue pelo menos uma vez ao destinatário.  
 - **QoS 2:** Exatamente uma vez - a mensagem é entregue exatamente uma vez ao destinatário.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além disso, o MQTT possui recursos como **retenção de mensagens**, permitindo que tópicos mantenham a última mensagem publicada para que novos assinantes recebam a mensagem mais recente ao se conectarem. O protocolo também gerencia bem desconexões intermitentes, possibilitando que dispositivos se reconectem automaticamente ao broker MQTT.
   
-&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html).
+&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html). A configuração pode ser vista na figura X abaixo:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - HiveMQ</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/hivemq.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;O [I2C (Inter-Integrated Circuit)](https://embarcados.com.br/comunicacao-i2c/#:~:text=A%20comunica%C3%A7%C3%A3o%20I2C%20%C3%A9%20um,atrav%C3%A9s%20de%20um%20barramento%20compartilhado.) é um protocolo de comunicação serial que permite a conexão de vários dispositivos ao microcontrolador usando apenas dois fios: **SDA** (dados) e **SCL** (clock). A comunicação é realizada por meio desses fios principais:
 
@@ -1389,6 +1403,394 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 &nbsp;&nbsp;&nbsp;&nbsp;Este protocolo foi escolhido pela facilidade de integração com sensores biométricos, RFID e outros dispositivos como displays LCD, reduzindo o número de pinos utilizados no ESP32 e otimizando a conectividade do sistema.
   
 &nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Este projeto busca implementar um sistema de controle de acesso e frequência para o Instituto Apontar, utilizando **ESP32**, sensores **RFID**, **biométricos**, displays **LCD** e comunicação via **MQTT**. Os dados de autenticação são transmitidos em tempo real para um broker MQTT, registrando logs de acesso e integrando-se ao Google Workspace para análise e acompanhamento de frequência e presença.
+
+- **Hardware:** ESP32, sensores biométricos, RFID, protoboard, e display LCD com comunicação I2C.  
+- **Software:** Firmware programado em C/C++ (Arduino IDE) com publicação e assinatura de tópicos MQTT.  
+- **Broker:** HiveMQ configurado com autenticação.  
+- **Google Workspace:** Integração para geração de logs e planilhas no Google Sheets.  
+- **Requisitos:** Conexão Wi-Fi estável, alimentação elétrica adequada e dispositivos previamente registrados no banco de dados.
+
+#### 3.4.3.1. Tópicos MQTT
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os tópicos MQTT foram definidos para organizar a comunicação entre os dispositivos e o sistema central. Cada tópico representa uma ação ou evento específico no sistema, facilitando a categorização e a assinatura de mensagens por diferentes dispositivos. Os tópicos utilizados neste projeto são descritos a seguir:
+
+| Tópico                           | Finalidade                                           | Exemplo de Uso                              |
+|----------------------------------|-----------------------------------------------------|---------------------------------------------|
+| `instituto/cadastro/biometrico/#`| Cadastro de usuários por biometria.                 | Registro de novos usuários.                 |
+| `instituto/acesso/biométrico/#`  | Autenticação biométrica para acesso.                | Entrada autorizada ou negada.               |
+| `instituto/acesso/rfid/#`        | Autenticação por cartões RFID.                      | Entrada autorizada ou negada.               |
+| `instituto/cadastro/rfid/#`      | Registro de novos cartões RFID.                     | Cadastro de novos cartões.                  |
+| `instituto/remocao/biometrico`   | Remoção de dados biométricos do banco de dados.     | Exclusão de usuários.                       |
+
+
+
+#### 1. `instituto/cadastro/biometrico/#`
+&nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para o registro de novos usuários no sistema utilizando sensores biométricos. Ele permite que os dispositivos responsáveis pelo cadastro enviem os dados biométricos ao broker, que os armazena e atualiza o banco de dados central.
+
+##### Situações de Uso:
+A. **Cadastro de Aluno ou Colaborador**  
+   - **Configuração do Ambiente:** Dispositivo ESP32 com sensor biométrico configurado.  
+   - **Ação do Usuário:** Posicionar o dedo no sensor biométrico.  
+   - **Resposta Esperada:** O sistema registra os dados biométricos, publica no broker MQTT e exibe confirmação no display LCD.
+
+   <br>
+
+<div align="center">
+<sub>Figura XX - Acesso Permitido</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/cadastro_sucesso.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+B. **Falha no Cadastro Biométrico**  
+   - **Causa:** Impressão digital mal posicionada ou sensor desconectado.  
+   - **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Negado</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/cadastro_erro.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+--- 
+
+#### 2. `instituto/acesso/biométrico/#`
+&nbsp;&nbsp;&nbsp;&nbsp;Este tópico trata da autenticação de usuários por biometria para liberar o acesso a espaços do Instituto. Ele também registra logs de autenticação com detalhes como data, hora e status (permitido ou negado).
+
+##### Situações de Uso:
+A. **Acesso Permitido**  
+   - **Configuração do Ambiente:** Sensor biométrico conectado ao ESP32 na entrada do espaço.  
+   - **Ação do Usuário:** Autenticar impressão digital.  
+   - **Resposta Esperada:** Acesso liberado, mensagem publicada no tópico e status exibido no LCD.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Permitido</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/acesso_permitido.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+B. **Acesso Negado**  
+   - **Causa:** Impressão digital não cadastrada ou fora do horário permitido.  
+   - **Resposta do Sistema:** Registro de tentativa falha no tópico e alerta no LCD.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Negado</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/digital_nao.png" alt='x' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+---
+
+#### 3. `instituto/acesso/rfid/#`
+&nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para autenticação e acesso por meio de cartões RFID. Cada cartão contém um código único que é validado pelo sistema para permitir ou negar o acesso.
+
+##### Situações de Uso:
+A. **Acesso por RFID**  
+   - **Configuração do Ambiente:** Leitor RFID conectado ao ESP32.  
+   - **Ação do Usuário:** Apresentar o cartão RFID ao leitor.  
+   - **Resposta Esperada:** Acesso liberado e log enviado ao broker.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Permitido</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/rfid/acesso_permitido.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+B. **Cartão Inválido**  
+   - **Causa:** Código RFID não registrado.  
+   - **Resposta do Sistema:** Acesso negado e alerta no LCD.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Negado</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/rfid/acesso_negado.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+---
+
+#### 4. `instituto/cadastro/rfid/#`
+&nbsp;&nbsp;&nbsp;&nbsp;Este tópico permite o registro de novos cartões RFID no sistema. O processo envolve a leitura do código do cartão e sua associação com o banco de dados central.
+
+##### Situações de Uso:
+A. **Cadastro de Novo Cartão RFID**  
+   - **Configuração do Ambiente:** Leitor RFID configurado com ESP32.  
+   - **Ação do Usuário:** Aproximar o novo cartão RFID ao leitor.  
+   - **Resposta Esperada:** Código registrado com sucesso no sistema, mensagem publicada no tópico e confirmação no LCD.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Permitido</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/rfid/cadastro_sucesso.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+B. **Falha no Registro do Cartão**  
+   - **Causa:** Conexão falha ou cartão já registrado.  
+   - **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Negado</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/rfid/cadastro_erro.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+---
+
+#### 5. `instituto/remocao/biometrico`
+&nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para remover registros biométricos de usuários do banco de dados. Ele permite a exclusão de dados quando um usuário não necessita mais de acesso.
+
+##### Situações de Uso:
+A. **Remoção de Usuário**  
+   - **Configuração do Ambiente:** Interface de administração conectada ao broker MQTT.  
+   - **Ação do Usuário:** Enviar comando de remoção com identificação do usuário.  
+   - **Resposta Esperada:** Dados biométricos removidos com sucesso e confirmação publicada no tópico.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Permitido</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/remocao_sucesso.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+B. **Erro na Remoção**  
+   - **Causa:** Usuário não encontrado no banco de dados.  
+   - **Resposta do Sistema:** Alerta publicado no tópico e registrado no log de erros.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso Negado</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/remocao_sucesso.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+
+<br>
+
+#### 3.4.3.2. Código para os métodos MQTT
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os códigos apresentados implementam métodos para publicação de mensagens em um sistema de controle de acesso e frequência utilizando o protocolo MQTT. Os métodos estão inseridos em uma classe chamada `MQTTManager` e cada um deles desempenha uma função específica relacionada à publicação de mensagens para diferentes tópicos. Abaixo segue a descrição detalhada de cada função:
+
+#### 1. `publicarAcesso`
+&nbsp;&nbsp;&nbsp;&nbsp;Este método é responsável por publicar informações sobre tentativas de acesso no sistema. Ele envia mensagens para o tópico relacionado a acessos, indicando se o acesso foi permitido ou negado.
+
+**Funcionamento:**
+- Verifica se o dispositivo está conectado ao Wi-Fi e ao cliente MQTT.
+- Cria uma mensagem JSON contendo:
+  - Tipo de acesso (ex.: "biométrico" ou "RFID").
+  - ID do usuário.
+  - Status do acesso (permitido ou negado).
+- Publica a mensagem no tópico correspondente (`instituto/acesso/{tipo}/{id}`).
+- Exibe mensagens no console indicando sucesso ou falha na publicação.
+
+```cpp
+// Métodos de publicação permanecem inalterados
+void MQTTManager::publicarAcesso(const char* tipo, int id, const char* status) {
+    // Tentativa de publicação, mas não bloqueia se falhar
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["status"] = status;
+        
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+        
+        String topic = String("instituto/acesso/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[ACESSO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[ACESSO] Falha ao publicar");
+        }
+    }
+}
+```
+
+#### 2. `publicarCadastro`
+&nbsp;&nbsp;&nbsp;&nbsp;Este método gerencia a publicação de mensagens relacionadas ao cadastro de novos usuários ou dispositivos no sistema.
+
+**Funcionamento:**
+- Verifica a conexão com o Wi-Fi e o cliente MQTT.
+- Cria uma mensagem JSON com as seguintes informações:
+  - Tipo de cadastro (ex.: "biométrico" ou "RFID").
+  - ID do usuário ou dispositivo.
+  - Status do cadastro.
+  - Evento indicando que se trata de um "cadastro".
+- Publica a mensagem no tópico apropriado (`instituto/cadastro/{tipo}/{id}`).
+- Registra no console se a publicação foi bem-sucedida ou falhou.
+
+``` cpp
+// Métodos de publicarCadastro e publicarRemocao seguem o mesmo padrão
+void MQTTManager::publicarCadastro(const char* tipo, int id, const char* status) {
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["status"] = status;
+        doc["evento"] = "cadastro";
+
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+
+        String topic = String("instituto/cadastro/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[CADASTRO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[CADASTRO] Falha ao publicar");
+        }
+    }
+}
+```
+
+#### 3. `publicarRemocao`
+&nbsp;&nbsp;&nbsp;&nbsp;Esta função publica mensagens relacionadas à remoção de usuários ou dispositivos do sistema.
+
+**Funcionamento:**
+- Verifica a conexão do dispositivo com o Wi-Fi e o cliente MQTT.
+- Cria um objeto JSON contendo:
+  - Tipo de remoção (ex.: "biométrico" ou "RFID").
+  - ID do usuário ou dispositivo.
+  - Evento indicando que se trata de uma "remoção".
+- Publica a mensagem no tópico específico (`instituto/remocao/{tipo}/{id}`).
+- Indica no console se a operação foi realizada com sucesso ou não.
+
+```cpp
+
+void MQTTManager::publicarRemocao(const char* tipo, int id) {
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["evento"] = "remocao";
+
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+
+        String topic = String("instituto/remocao/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[REMOCAO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[REMOCAO] Falha ao publicar");
+        }
+    }
+} 
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os tópicos definidos acima organizam as operações do sistema, permitindo um fluxo eficiente e rastreável de informações entre os dispositivos e o broker MQTT. A implementação segue as melhores práticas para garantir confiabilidade, segurança e escalabilidade no sistema de controle de acesso do Instituto Apontar.
+
+#### 3.4.3.2. Casos de Uso
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os **casos de uso** descritos abrangem cenários práticos de interação do usuário com o sistema, incluindo autenticação biométrica, acesso via RFID e comandos administrativos. Cada caso foi validado com testes que simulam tanto condições ideais (cenários de sucesso) quanto situações adversas (cenários de falha). Esses testes fornecem uma base sólida para garantir que o sistema funcione conforme esperado, mesmo em situações de erro ou interrupções.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes dos casos de uso abrangeram cenários de sucesso e falha descritos acima. Cada teste foi validado com logs publicados no broker MQTT e exibição de mensagens em tempo real no LCD.  
+
+
+| **#** | **Título**                   | **Cenário de Sucesso**                                                                                           | **Cenário de Falha**                                                                                                      |
+|-------|------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| 01    | Cadastro Biométrico          | 1. Usuário posiciona o dedo no sensor biométrico.<br>2. Sistema registra dados e confirma no LCD: "Cadastro Concluído". | Impressão digital não reconhecida ou sensor desconectado.<br>Mensagem no LCD: "Erro no Cadastro".                        |
+| 02    | Autenticação por Biometria   | 1. Usuário autentica a impressão digital.<br>2. Sistema valida e exibe no LCD: "Acesso Permitido".                | Impressão digital não cadastrada ou fora do horário permitido.<br>Mensagem no LCD: "Acesso Negado".                     |
+| 03    | Autenticação por RFID        | 1. Usuário apresenta o cartão RFID ao leitor.<br>2. Sistema valida o código e confirma no LCD: "Acesso Liberado". | Cartão inválido ou não registrado.<br>Mensagem no LCD: "Cartão Inválido".                                                |
+| 04    | Remoção de Dados Biométricos | 1. Administrador envia comando de remoção via MQTT.<br>2. Dados são removidos e confirmação é enviada ao broker.  | Registro inexistente no banco de dados.<br>Mensagem de erro registrada no broker.                                        |
+| 05    | Falhas de Comunicação        | Sistema tenta reconexão automática ao detectar queda de Wi-Fi.<br>Reconexão bem-sucedida sem impacto funcional.  | Reconexão falha.<br>Mensagem no LCD: "Erro de Conexão". Tentativas armazenadas localmente para envio posterior ao broker. |
+
+
+#### 3.4.3.2. Situações de uso
+
+&nbsp;&nbsp;&nbsp;&nbsp;As **situações de uso** detalham a configuração do ambiente, a interação do usuário e as respostas esperadas do sistema em contextos operacionais. Elas expandem os casos de uso, abordando um espectro mais amplo de funcionalidades e cenários, incluindo problemas de conexão e integração com ferramentas externas, como Google Sheets. Essa conexão entre os dois tópicos reflete a robustez do sistema, que foi projetado para ser resiliente e fornecer feedback claro aos usuários.
+
+| **#** | **Configuração do ambiente**                                                                                                   | **Ação do usuário**                                                       | **Resposta esperada do sistema**                                                                                                                                  |
+|-------|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 01    | ESP32 conectado ao sensor biométrico, broker MQTT configurado e LCD via I2C.                                                  | Usuário posiciona o dedo no sensor biométrico para cadastro.              | Dados biométricos registrados, mensagem "Cadastro Concluído" exibida no LCD e confirmação enviada ao broker MQTT.                                                |
+| 02    | Sensor biométrico configurado e banco de dados atualizado com registros válidos.                                              | Usuário autentica impressão digital para acessar uma sala.                | Acesso liberado, log publicado no broker MQTT com data/hora e mensagem "Acesso Permitido" exibida no LCD.                                                        |
+| 03    | Leitor RFID conectado ao ESP32 e banco de dados com códigos RFID válidos.                                                     | Usuário apresenta o cartão RFID ao leitor para acesso.                    | Código validado, mensagem "Acesso Liberado" no LCD e log enviado ao broker MQTT.                                                                                 |
+| 04    | Leitor RFID conectado ao ESP32 com cartão não registrado.                                                                     | Usuário tenta acessar com um cartão inválido.                             | Acesso negado, mensagem "Cartão Inválido" exibida no LCD e tentativa de acesso registrada no broker MQTT.                                                         |
+| 05    | Broker MQTT configurado com interface administrativa para comandos de remoção.                                               | Administrador envia comando para remover registro biométrico de um usuário. | Dados removidos com sucesso do banco de dados, log registrado no broker e mensagem "Remoção Concluída" exibida no LCD.                                           |
+| 06    | Sensor biométrico configurado, mas com problema de conexão (simulado para teste).                                             | Usuário tenta cadastrar impressão digital.                                | Mensagem "Erro no Cadastro" exibida no LCD e log de erro enviado ao broker MQTT.                                                                                 |
+| 07    | Conexão Wi-Fi instável simulada durante operação do ESP32.                                                                    | Usuário tenta autenticar acesso.                                          | Sistema tenta reconexão automática. Se persistir, mensagem "Erro de Conexão" exibida no LCD e alerta enviado ao broker MQTT.                                       |
+| 08    | Ambiente configurado para integração com Google Sheets, com planilha de logs criada e acessível.                              | Usuário realiza autenticação biométrica.                                  | Log de entrada registrado na planilha Google Sheets, incluindo nome, data, hora e status (permitido/negado).                                                     |
+| 09    | Leitor RFID configurado com ESP32 para associar novos cartões.                                                                | Administrador aproxima um novo cartão para cadastro.                      | Código registrado no banco de dados, mensagem "Cartão Cadastrado" exibida no LCD e log de cadastro enviado ao broker MQTT.                                        |
+| 10    | ESP32 configurado com LCD e conexão MQTT ativa, mas com broker offline (simulado para teste).                                 | Usuário tenta acessar por biometria.                                      | Mensagem "Erro de Conexão com Servidor" exibida no LCD. A tentativa de acesso é armazenada localmente para envio ao broker quando a conexão for restabelecida.     |
+
+&nbsp;&nbsp;&nbsp;&nbsp;A validação dos casos de uso e das situações de uso demonstra a eficácia do sistema em diferentes condições, garantindo sua confiabilidade e robustez. Através de testes detalhados e da configuração de ambientes realistas, foi possível identificar e resolver potenciais problemas antes da implementação final. Com a publicação de logs em tempo real no broker MQTT e feedback visual no LCD, o sistema oferece uma experiência integrada e transparente para os usuários.
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
