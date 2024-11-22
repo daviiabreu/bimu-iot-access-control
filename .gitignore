@@ -36,3 +36,7 @@
 *.exe
 *.out
 *.app
+
+# Sensitive configuration files
+src/firmware/credencial/config_secrets.h
+src/firmware/credencial/credencial.zip

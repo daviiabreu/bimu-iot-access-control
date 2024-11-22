@@ -2,8 +2,8 @@
 #define CONFIG_SECRETS_H
 
 // Configurações WiFi
-const char* WIFI_SSID = "SHARE-RESIDENTE";
-const char* WIFI_PASSWORD = "Share@residente23";
+const char* WIFI_SSID = "Marco_Ruas";
+const char* WIFI_PASSWORD = "12345678";
 
 // Configurações MQTT
 const char* MQTT_SERVER = "706f3a6885be461ea18a14eeca8916ee.s1.eu.hivemq.cloud";
