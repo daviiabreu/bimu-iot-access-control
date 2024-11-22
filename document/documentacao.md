@@ -1379,7 +1379,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além disso, o MQTT possui recursos como **retenção de mensagens**, permitindo que tópicos mantenham a última mensagem publicada para que novos assinantes recebam a mensagem mais recente ao se conectarem. O protocolo também gerencia bem desconexões intermitentes, possibilitando que dispositivos se reconectem automaticamente ao broker MQTT.
   
-&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html).
+&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html). A configuração pode ser vista na figura X abaixo:
 
 <br>
 
@@ -1387,7 +1387,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - HiveMQ</sub>
 <br>
 <br>
-<img src="" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
+<img src="./../assets/secao_3/mqtt/hivemq.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1404,19 +1404,6 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
   
 &nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
 
-<br>
-
-<div align="center">
-<sub>Figura XX - Protocolo I2C</sub>
-<br>
-<br>
-<img src="" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
-</div>
-
-<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Este projeto busca implementar um sistema de controle de acesso e frequência para o Instituto Apontar, utilizando **ESP32**, sensores **RFID**, **biométricos**, displays **LCD** e comunicação via **MQTT**. Os dados de autenticação são transmitidos em tempo real para um broker MQTT, registrando logs de acesso e integrando-se ao Google Workspace para análise e acompanhamento de frequência e presença.
 
@@ -1455,7 +1442,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Permitido</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/biometria/cadastro_sucesso.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1473,7 +1460,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Negado</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/biometria/cadastro_erro.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1497,7 +1484,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Permitido</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/biometria/acesso_permitido.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1515,7 +1502,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Negado</sub>
 <br>
 <br>
-<img src="" alt='x' width="100%">
+<img src="./../assets/secao_3/mqtt/biometria/digital_nao.png" alt='x' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1539,7 +1526,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Permitido</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/rfid/acesso_permitido.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1557,7 +1544,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Negado</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/rfid/acesso_negado.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1581,7 +1568,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Permitido</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/rfid/cadastro_sucesso.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1599,7 +1586,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Negado</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/rfid/cadastro_erro.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1623,7 +1610,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Permitido</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/biometria/remocao_sucesso.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1641,7 +1628,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 <sub>Figura XX - Acesso Negado</sub>
 <br>
 <br>
-<img src="" alt='X' width="100%">
+<img src="./../assets/secao_3/mqtt/biometria/remocao_sucesso.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1649,9 +1636,129 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 <br>
 
+#### 3.4.3.2. Código para os métodos MQTT
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os códigos apresentados implementam métodos para publicação de mensagens em um sistema de controle de acesso e frequência utilizando o protocolo MQTT. Os métodos estão inseridos em uma classe chamada `MQTTManager` e cada um deles desempenha uma função específica relacionada à publicação de mensagens para diferentes tópicos. Abaixo segue a descrição detalhada de cada função:
+
+#### 1. `publicarAcesso`
+&nbsp;&nbsp;&nbsp;&nbsp;Este método é responsável por publicar informações sobre tentativas de acesso no sistema. Ele envia mensagens para o tópico relacionado a acessos, indicando se o acesso foi permitido ou negado.
+
+**Funcionamento:**
+- Verifica se o dispositivo está conectado ao Wi-Fi e ao cliente MQTT.
+- Cria uma mensagem JSON contendo:
+  - Tipo de acesso (ex.: "biométrico" ou "RFID").
+  - ID do usuário.
+  - Status do acesso (permitido ou negado).
+- Publica a mensagem no tópico correspondente (`instituto/acesso/{tipo}/{id}`).
+- Exibe mensagens no console indicando sucesso ou falha na publicação.
+
+```cpp
+// Métodos de publicação permanecem inalterados
+void MQTTManager::publicarAcesso(const char* tipo, int id, const char* status) {
+    // Tentativa de publicação, mas não bloqueia se falhar
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["status"] = status;
+        
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+        
+        String topic = String("instituto/acesso/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[ACESSO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[ACESSO] Falha ao publicar");
+        }
+    }
+}
+```
+
+#### 2. `publicarCadastro`
+&nbsp;&nbsp;&nbsp;&nbsp;Este método gerencia a publicação de mensagens relacionadas ao cadastro de novos usuários ou dispositivos no sistema.
+
+**Funcionamento:**
+- Verifica a conexão com o Wi-Fi e o cliente MQTT.
+- Cria uma mensagem JSON com as seguintes informações:
+  - Tipo de cadastro (ex.: "biométrico" ou "RFID").
+  - ID do usuário ou dispositivo.
+  - Status do cadastro.
+  - Evento indicando que se trata de um "cadastro".
+- Publica a mensagem no tópico apropriado (`instituto/cadastro/{tipo}/{id}`).
+- Registra no console se a publicação foi bem-sucedida ou falhou.
+
+``` cpp
+// Métodos de publicarCadastro e publicarRemocao seguem o mesmo padrão
+void MQTTManager::publicarCadastro(const char* tipo, int id, const char* status) {
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["status"] = status;
+        doc["evento"] = "cadastro";
+
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+
+        String topic = String("instituto/cadastro/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[CADASTRO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[CADASTRO] Falha ao publicar");
+        }
+    }
+}
+```
+
+#### 3. `publicarRemocao`
+&nbsp;&nbsp;&nbsp;&nbsp;Esta função publica mensagens relacionadas à remoção de usuários ou dispositivos do sistema.
+
+**Funcionamento:**
+- Verifica a conexão do dispositivo com o Wi-Fi e o cliente MQTT.
+- Cria um objeto JSON contendo:
+  - Tipo de remoção (ex.: "biométrico" ou "RFID").
+  - ID do usuário ou dispositivo.
+  - Evento indicando que se trata de uma "remoção".
+- Publica a mensagem no tópico específico (`instituto/remocao/{tipo}/{id}`).
+- Indica no console se a operação foi realizada com sucesso ou não.
+
+```cpp
+
+void MQTTManager::publicarRemocao(const char* tipo, int id) {
+    if (client.connected() && WiFi.isConnected()) {
+        StaticJsonDocument<200> doc;
+        doc["tipo"] = tipo;
+        doc["id"] = id;
+        doc["evento"] = "remocao";
+
+        char jsonBuffer[200];
+        serializeJson(doc, jsonBuffer);
+
+        String topic = String("instituto/remocao/") + tipo + "/" + String(id);
+        
+        if (client.publish(topic.c_str(), jsonBuffer)) {
+            Serial.print("[REMOCAO] Publicado em: ");
+            Serial.println(topic);
+        } else {
+            Serial.println("[REMOCAO] Falha ao publicar");
+        }
+    }
+} 
+```
+
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos definidos acima organizam as operações do sistema, permitindo um fluxo eficiente e rastreável de informações entre os dispositivos e o broker MQTT. A implementação segue as melhores práticas para garantir confiabilidade, segurança e escalabilidade no sistema de controle de acesso do Instituto Apontar.
 
 #### 3.4.3.2. Casos de Uso
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os **casos de uso** descritos abrangem cenários práticos de interação do usuário com o sistema, incluindo autenticação biométrica, acesso via RFID e comandos administrativos. Cada caso foi validado com testes que simulam tanto condições ideais (cenários de sucesso) quanto situações adversas (cenários de falha). Esses testes fornecem uma base sólida para garantir que o sistema funcione conforme esperado, mesmo em situações de erro ou interrupções.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes dos casos de uso abrangeram cenários de sucesso e falha descritos acima. Cada teste foi validado com logs publicados no broker MQTT e exibição de mensagens em tempo real no LCD.  
+
 
 | **#** | **Título**                   | **Cenário de Sucesso**                                                                                           | **Cenário de Falha**                                                                                                      |
 |-------|------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
@@ -1662,11 +1769,9 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 | 05    | Falhas de Comunicação        | Sistema tenta reconexão automática ao detectar queda de Wi-Fi.<br>Reconexão bem-sucedida sem impacto funcional.  | Reconexão falha.<br>Mensagem no LCD: "Erro de Conexão". Tentativas armazenadas localmente para envio posterior ao broker. |
 
 
-#### Testes Realizados  
+#### 3.4.3.2. Situações de uso
 
-Os testes abrangeram cenários de sucesso e falha descritos acima. Cada teste foi validado com logs publicados no broker MQTT e exibição de mensagens em tempo real no LCD.  
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;As **situações de uso** detalham a configuração do ambiente, a interação do usuário e as respostas esperadas do sistema em contextos operacionais. Elas expandem os casos de uso, abordando um espectro mais amplo de funcionalidades e cenários, incluindo problemas de conexão e integração com ferramentas externas, como Google Sheets. Essa conexão entre os dois tópicos reflete a robustez do sistema, que foi projetado para ser resiliente e fornecer feedback claro aos usuários.
 
 | **#** | **Configuração do ambiente**                                                                                                   | **Ação do usuário**                                                       | **Resposta esperada do sistema**                                                                                                                                  |
 |-------|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1680,6 +1785,8 @@ Os testes abrangeram cenários de sucesso e falha descritos acima. Cada teste fo
 | 08    | Ambiente configurado para integração com Google Sheets, com planilha de logs criada e acessível.                              | Usuário realiza autenticação biométrica.                                  | Log de entrada registrado na planilha Google Sheets, incluindo nome, data, hora e status (permitido/negado).                                                     |
 | 09    | Leitor RFID configurado com ESP32 para associar novos cartões.                                                                | Administrador aproxima um novo cartão para cadastro.                      | Código registrado no banco de dados, mensagem "Cartão Cadastrado" exibida no LCD e log de cadastro enviado ao broker MQTT.                                        |
 | 10    | ESP32 configurado com LCD e conexão MQTT ativa, mas com broker offline (simulado para teste).                                 | Usuário tenta acessar por biometria.                                      | Mensagem "Erro de Conexão com Servidor" exibida no LCD. A tentativa de acesso é armazenada localmente para envio ao broker quando a conexão for restabelecida.     |
+
+&nbsp;&nbsp;&nbsp;&nbsp;A validação dos casos de uso e das situações de uso demonstra a eficácia do sistema em diferentes condições, garantindo sua confiabilidade e robustez. Através de testes detalhados e da configuração de ambientes realistas, foi possível identificar e resolver potenciais problemas antes da implementação final. Com a publicação de logs em tempo real no broker MQTT e feedback visual no LCD, o sistema oferece uma experiência integrada e transparente para os usuários.
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
