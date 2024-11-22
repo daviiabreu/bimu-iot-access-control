@@ -1372,7 +1372,7 @@ switch (comando) {
   
 &nbsp;&nbsp;&nbsp;&nbsp;A comunicação no MQTT segue o modelo de **publicação/assinatura** (*publish/subscribe*). Os dispositivos podem publicar mensagens em "tópicos" e, simultaneamente, se inscrever para receber mensagens de tópicos específicos. Isso oferece uma abordagem flexível e escalável para a comunicação entre dispositivos. 
 
-O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
+&nbsp;&nbsp;&nbsp;&nbsp;O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
 - **QoS 0:** A entrega da mensagem não é confirmada.  
 - **QoS 1:** Pelo menos uma vez - a mensagem é entregue pelo menos uma vez ao destinatário.  
 - **QoS 2:** Exatamente uma vez - a mensagem é entregue exatamente uma vez ao destinatário.  
@@ -1431,7 +1431,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para o registro de novos usuários no sistema utilizando sensores biométricos. Ele permite que os dispositivos responsáveis pelo cadastro enviem os dados biométricos ao broker, que os armazena e atualiza o banco de dados central.
 
 ##### Situações de Uso:
-1. **Cadastro de Aluno ou Colaborador**  
+A. **Cadastro de Aluno ou Colaborador**  
    - **Configuração do Ambiente:** Dispositivo ESP32 com sensor biométrico configurado.  
    - **Ação do Usuário:** Posicionar o dedo no sensor biométrico.  
    - **Resposta Esperada:** O sistema registra os dados biométricos, publica no broker MQTT e exibe confirmação no display LCD.
@@ -1450,7 +1450,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 <br>
 
-2. **Falha no Cadastro Biométrico**  
+B. **Falha no Cadastro Biométrico**  
    - **Causa:** Impressão digital mal posicionada ou sensor desconectado.  
    - **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
 
@@ -1467,13 +1467,14 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 </div>
 
 <br>
----
+
+--- 
 
 #### 2. `instituto/acesso/biométrico/#`
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico trata da autenticação de usuários por biometria para liberar o acesso a espaços do Instituto. Ele também registra logs de autenticação com detalhes como data, hora e status (permitido ou negado).
 
 ##### Situações de Uso:
-1. **Acesso Permitido**  
+A. **Acesso Permitido**  
    - **Configuração do Ambiente:** Sensor biométrico conectado ao ESP32 na entrada do espaço.  
    - **Ação do Usuário:** Autenticar impressão digital.  
    - **Resposta Esperada:** Acesso liberado, mensagem publicada no tópico e status exibido no LCD.
@@ -1492,7 +1493,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 <br>
 
-2. **Acesso Negado**  
+B. **Acesso Negado**  
    - **Causa:** Impressão digital não cadastrada ou fora do horário permitido.  
    - **Resposta do Sistema:** Registro de tentativa falha no tópico e alerta no LCD.
 
@@ -1509,13 +1510,14 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 </div>
 
 <br>
+
 ---
 
 #### 3. `instituto/acesso/rfid/#`
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para autenticação e acesso por meio de cartões RFID. Cada cartão contém um código único que é validado pelo sistema para permitir ou negar o acesso.
 
 ##### Situações de Uso:
-1. **Acesso por RFID**  
+A. **Acesso por RFID**  
    - **Configuração do Ambiente:** Leitor RFID conectado ao ESP32.  
    - **Ação do Usuário:** Apresentar o cartão RFID ao leitor.  
    - **Resposta Esperada:** Acesso liberado e log enviado ao broker.
@@ -1534,7 +1536,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 <br>
 
-2. **Cartão Inválido**  
+B. **Cartão Inválido**  
    - **Causa:** Código RFID não registrado.  
    - **Resposta do Sistema:** Acesso negado e alerta no LCD.
 
@@ -1551,13 +1553,14 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 </div>
 
 <br>
+
 ---
 
 #### 4. `instituto/cadastro/rfid/#`
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico permite o registro de novos cartões RFID no sistema. O processo envolve a leitura do código do cartão e sua associação com o banco de dados central.
 
 ##### Situações de Uso:
-1. **Cadastro de Novo Cartão RFID**  
+A. **Cadastro de Novo Cartão RFID**  
    - **Configuração do Ambiente:** Leitor RFID configurado com ESP32.  
    - **Ação do Usuário:** Aproximar o novo cartão RFID ao leitor.  
    - **Resposta Esperada:** Código registrado com sucesso no sistema, mensagem publicada no tópico e confirmação no LCD.
@@ -1576,7 +1579,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 <br>
 
-2. **Falha no Registro do Cartão**  
+B. **Falha no Registro do Cartão**  
    - **Causa:** Conexão falha ou cartão já registrado.  
    - **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
 
@@ -1593,13 +1596,14 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 </div>
 
 <br>
+
 ---
 
 #### 5. `instituto/remocao/biometrico`
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para remover registros biométricos de usuários do banco de dados. Ele permite a exclusão de dados quando um usuário não necessita mais de acesso.
 
 ##### Situações de Uso:
-1. **Remoção de Usuário**  
+A. **Remoção de Usuário**  
    - **Configuração do Ambiente:** Interface de administração conectada ao broker MQTT.  
    - **Ação do Usuário:** Enviar comando de remoção com identificação do usuário.  
    - **Resposta Esperada:** Dados biométricos removidos com sucesso e confirmação publicada no tópico.
@@ -1618,7 +1622,7 @@ O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para
 
 <br>
 
-2. **Erro na Remoção**  
+B. **Erro na Remoção**  
    - **Causa:** Usuário não encontrado no banco de dados.  
    - **Resposta do Sistema:** Alerta publicado no tópico e registrado no log de erros.
 
