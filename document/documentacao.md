@@ -769,28 +769,101 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp;&nbsp;&nbsp;Com a análise dos requisitos funcionais e não funcionais finalizada, o desenvolvimento da solução é repartido em diversas _tasks_, que serão realizadas individualmente na elaboração da aplicação. Sendo assim, é possível organizar o processo de criação do item final, fazendo tarefas, testando-as e aprovando-as uma a uma, evitando quaisquer tipos de dependências entre elas. Com isso, a solução é facilitada, melhorando a qualidade do produto final.
 
-### 3.3.4. Arquitetura da Solução (sprint 3)
+### 3.3.4. Arquitetura da Solução
 
-_Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
+[Video da arquitetura detalhada](https://drive.google.com/file/d/1jZT9YmWAXIJg7Yxcw60IxuEw6bRpUa9K/view?usp=sharing)
 
-\_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[3.3.4.1]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue abaixo o diagrama da arquitetura:
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
+<div align="center">
+<sub>Figura x - Arquitetura da solução</sub>
+<img src="../assets/secao_3/arquitetura/ArquiteturaDaSolucao.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
 
-O diagrama de arquitetura deve:\_
+&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura x) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro abaixo:
 
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+<div align="center">
+<sub>Quadro x - Descrição dos componentes</sub>
+
+| **Componente** | **Descrição** | **Tipo** |
+|----------------|--------------|----------|
+| **LED RGB** | LED RGB de 5mm, fornece feedback visual ao usuário indicando status do reconhecimento (verde para sucesso, vermelho para erro). Possui brilho ajustável e alimentação de 2,0-3,3V. | Atuador |
+| **Relé** | Relé de 5V para controle de corrente alternada, utilizado para ligar/desligar a alimentação da catraca, suportando corrente máxima de 10A | Atuador |
+| **Sensor biométrico** | Sensor biométrico DY50 com capacidade de armazenamento de até 162 digitais é utilizado para captar as informações de alunos e funcionários e liberar a catraca em caso de aceite. Sua corrente de alimentação é de até 120mA | Sensor |
+| **RFID** | RFID RC522 de 3.3V detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. O RFID trabalha em uma frequência de 13-26mA | Sensor |
+| **LCD** | LCD 1602 que trabalha em uma voltagem entre 4.5V e 5.5V e serve para fornecer feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. A sua corrente de trabalho varia entre 1mA a 1.5mA| Atuador |
+| **Buzzer** | Buzzer 5v ativo de 12mm, tem uma tensão que varia de 3.5V a 5.5V. Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). Sua corrente é de 25mA e tem uma frequência de Ressonância de 2300 a aproximadamente 500 Hz| Atuador |
+| **Microcontrolador** |ESP-WROOM-32 com desempenho de até 600 DMIPS, memória flash de 32Mb. Serve para centralizar e processar os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema. | Microcontrolador |
+| **Broker MQTT** | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT. | Servidor |
+| **HiveMQ** | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT. | Servidor |
+| **Banco de dados** | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores. | Software |
+| **MariaDB** | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar. | Software |
+| **Backend (C#)** | Desenvolvido em C#, o backend processa os dados recebidos dos dispositivos e organiza as informações para envio ao banco de dados e ao frontend. | Software |
+| **Frontend** | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização. | Interface |
+| **React** | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB. | Framework |
+| **Google Sheets** | Formata os dados em planilhas, conforme a necessidade do cliente, permitindo a exportação e visualização organizada. | Software |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;O projeto utiliza um microcontrolador ESP32, que conecta todos os dispositivos físicos, como sensores e atuadores, via pinos GPIO, e o display LCD através da interface I2C. O ESP32 utiliza o Wi-Fi para enviar dados em tempo real ao broker MQTT, que atua como intermediário para a comunicação. O broker transmite essas informações para a WebAPI, responsável por processar e tratar os dados recebidos. A WebAPI armazena as informações em um banco de dados relacional, permitindo sua organização e consulta eficiente. Além disso, ela realiza a exportação para o Google Sheets, garantindo que os dados sejam apresentados no formato solicitado pelo cliente. A plataforma, desenvolvida em React, acessa esses dados processados para exibi-los de forma intuitiva ao usuário final, possibilitando interação e monitoramento em tempo real.
+
+&nbsp;&nbsp;&nbsp;O backend será desenvolvido utilizando a linguagem C# e conta com algumas tabelas que se relacionam entre si. Essas tabelas formatam os dados recebidos para que fiquem mais fáceis de serem manipulados e relacionados ao banco de dados.
+
+&nbsp;&nbsp;&nbsp;O frontend será desenvolvido em React e é utilizado para facilitação da visualização dos dados, onde o analisador terá diversas funcionalidades como filtrar os dados por mês/dia, por cargo (alunos, funcionários), ou mesmo pela quantidade de presenças/faltas.
+
+&nbsp;&nbsp;&nbsp;Essa estrutura de diagrama foi desenvolvida suportando os requisitos funcionais e não funcionais, mencionado anteriormente em seções desta mesma documentação. Segue abaixo a explicação de como cada requisito está presente na arquitetura da solução:
+
+<div align="center">
+<sub>Quadro x - Suporte para requisitos funcionais</sub>
+
+| **ID**   | **Requisito Funcional**                                     | **Descrição**                                                                                                                                                       |
+|----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RF01     | Cadastro de dados biométricos |O sensor biométrico FPM10A e o leitor RFID RC522 permite o cadastro de dados de alunos e funcionários. |
+| RF02     | Coleta de dados biométricos | O sensor biométrico FPM10A e o leitor RFID RC522 permite a coleta de dados de alunos e funcionários. |
+| RF03     | Feedback visual                                             | LEDs RGB fornecem feedback visual imediato: verde para sucesso e vermelho para falhas.                                                                            |
+| RF04     | Feedback sonoro                                             | O buzzer emite sons diferentes para validar ou negar uma leitura                          |
+| RF05     | Marcação de ponto | O sensor biométrico FPM10A e o leitor RFID RC522 verificam a identidade dos usuários e registram o ponto, em caso de reconhecimento.   |
+| RF06     | Acesso aos dados dos alunos  | O backend organiza os dados dos alunos, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.                                                   |
+| RF07     | Acesso aos dados dos funcionários  | O backend organiza os dados dos funcionários, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.          |
+| RF08     | Abertura da catraca                                         | O relé controla o fluxo de energia e atua na liberação da catraca ao identificar com sucesso o usuário.                                                           |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+
+<div align="center">
+<sub>Quadro x - Suporte para requisitos não funcionais</sub>
+
+| **ID**   | **Requisito Não Funcional**                                 | **Descrição**                                                                                                                                                       |
+|----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RNF01    | Tempo máximo para identificação biométrica: 5 segundos      | "O microcontrolador ESP32 processa dados dos sensores em menos de 5 segundos, garantindo resposta rápida                                                                      |
+| RNF02    | Armazenamento seguro dos dados coletados                    | Os dados coletados pelo microcontrolador são enviados ao backend e armazenados no banco de dados MariaDB com segurança, em conformidade com a LGPD.               |
+| RNF03    | Conectividade com e sem internet                            | O broker MQTT (HiveMQ) mantém a transmissão de dados entre os dispositivos e o backend, mesmo em caso de falha na internet.                                       |
+| RNF04    | Capacidade de armazenamento para 10.000 alunos              | O banco de dados MariaDB é projetado para suportar grandes volumes de dados, garantindo escalabilidade e eficiência.                                              |
+| RNF05    | Cadastro realizado exclusivamente no escritório da persona Antônio | O sistema organiza os dispositivos de cadastro apenas no ambiente autorizado.                                                                                     |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução é totalmente finalizada, englobando todos os requisitos não funcionais e funcionais desenvolvidos anteriormente, além de contar com o planejamento geral do software, detalhando pontos especificos como a utilização do HiveMQ para o MQTT, a utilização da MariaDB para o banco de dados ou o React para o desenvolvimento do frontend.
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)
 
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
 \_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+<div align="center">
+<sub>Figura x - Arquitetura da solução</sub>
+<img src="../assets/secao_3/arquitetura/ArquiteturaDoProtótipo.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
+</div>
+<br>
 
 Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:\_
 
@@ -1016,29 +1089,13 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 17 - Primeiro protótipo físico: visão superior do circuito</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+<img src="/assets/secao_3/protipo_offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
 </div>
 
 <br>
-
-<!--     A forma de organização exposta anteriormente visa facilidade na manutenção e manipulação das partes do circuito. A base sobre a qual os componente são presos é uma placa de fenolite, material isolante, perfurada e com os arredores dos furos recobertos em cobre, chamada de "placa ilhada". Essa placa é amplamente utilizada no contexto de produção de protótipos devido a sua facilidade de construção e uso. Nesta versão do projeto, enquanto os componentes estão acoplados de um lado da placa, do outro encontram-se as ligações elétricas, realizadas por meio da soldagem de pequenas hastes metálicas às ilhas de cobre. A seguir, na Figura 18, pode-se conferir essas ligações, com as indicações de onde estão cada dos componentes anteriores:
-
-<br>
-
-<div align="center">
-<sub>Figura 18 - Primeiro protótipo físico: visão inferior do circuito</sub>
-<br>
-<br>
-<img src="" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
-</div>
-
-<br> -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir da imagem anterior, é possível observar como os componentes se conectam entre entre si e como estão ligados à placa ESP32. Visando facilitar a compreensão de onde cada componente está ligado ao microcontrolador do projeto, no Quadro 7, pode-se conferir a relação de componente por pino da placa:
 
@@ -1085,7 +1142,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 18 - Utilização de identificação por dado biométrico</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
+<img src="/assets/secao_3/protipo_offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1107,7 +1164,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 19 - Fluxo de saídas: Sensor biométrico</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/protipo offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
+<img src="./../assets/secao_3/protipo_offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1121,7 +1178,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;A implementação de cada uma das funções mencionadas acima está disponível no _snippet_ de código a seguir, no qual o funcionamento específico de cada bloco e função pode ser compreendido através dos comentários no próprio código:
 
-c++
+```cpp
 // Executa ações com base no modo
 switch (modo) {
     case 'V': // Modo de Verificação
@@ -1151,6 +1208,7 @@ switch (modo) {
         }
         break;
 }
+```
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [biblioteca_biometrico](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [ControleBiometrico.cpp](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
@@ -1193,7 +1251,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 <sub>Figura 20 - Utilização de identificação por cartão RFID</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
+<img src="/assets/secao_3/protipo_offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1211,7 +1269,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 <sub>Figura 20 - Fluxo de saídas: Leitor RFID</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/protipo offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
+<img src="./../assets/secao_3/protipo_offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo ESP-42 (2024)</sup>
@@ -1223,7 +1281,7 @@ A seguir, no Quadro 8, estão descritos os casos de teste relativos à identific
 
 &nbsp;&nbsp;&nbsp;&nbsp;De maneira semelhante ao que ocorre com o processo de identificação usando o leitor biométrico, a implementação desta funcionalidade também se dá por meio de funções que foram encapsuladas em uma biblioteca específica produzida pelo grupo. Também de forma parecida ao que ocorreu anteriormente, as ações que o sistema pode realizar estão agrupadas com base no seu modo de funcionamento (leitura, listagem de cartões cadastrados, remoção ou cadastramento de novos cartões), estando essa organização exposta a seguir:
 
-c++
+```cpp
 switch (comando) {
   case '1': // Modo de cadastro de novos cartões
     Serial.println("\nAproxime o cartão para cadastro...");
@@ -1245,7 +1303,7 @@ switch (comando) {
     mostrarMenu();
     break;
 }
-
+```
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o funcionamento de cada uma das funções apresentadas no _snippet_ anterior podem ser encontradas na biblioteca [biblioteca_rfid](./../src/firmware/sensor_rfid/biblioteca_rfid/), especificamente, no arquivo de implementação [Controle.RFID.cpp](./../src/firmware/sensor_rfid/biblioteca_rfid/Controle.RFID.cpp).
 
@@ -1304,14 +1362,33 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)
+### 3.4.3. Protótipo do Projeto com MQTT e I2C 
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, é apresentado os cenários de uso do sistema de controle de acesso e frequência, baseando-se no protótipo implementado com ESP32, sensor biométrico, RFID e comunicação via MQTT e I2C, exposto na seção [3.4.2](#342-protótipo-físico-do-projeto-offline). A proposta inclui casos de sucesso e falha, ilustrando o comportamento do sistema em diferentes condições operacionais. A descrição detalha como configurar o ambiente para testar os cenários propostos, alinhando-se às necessidades do Instituto Apontar.
 
-| **#** | **Configuração do ambiente**                                                                                                                   | **Ação do usuário**                                                                     | **Resposta esperada do sistema**                                                                                                                 |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01    | ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização |
+
+&nbsp;&nbsp;&nbsp;&nbsp;O [MQTT (Message Queuing Telemetry Transport)](https://aws.amazon.com/pt/what-is/mqtt/) é um protocolo de comunicação leve e eficiente, ideal para IoT, que utiliza o modelo **publicador/assinante**. Ele permite a transmissão de dados em tempo real, mesmo em redes de baixa largura de banda. O uso deste protocolo foi aderido para o desenvolvimento do projeto devido ao seu baixo consumo de memória, simplicidade e rapidez, além de ser ideal para comunicação entre computadores.
+
+  
+&nbsp;&nbsp;&nbsp;&nbsp;A comunicação no MQTT segue o modelo de **publicação/assinatura** (*publish/subscribe*). Os dispositivos podem publicar mensagens em "tópicos" e, simultaneamente, se inscrever para receber mensagens de tópicos específicos. Isso oferece uma abordagem flexível e escalável para a comunicação entre dispositivos. 
+
+O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
+- **QoS 0:** A entrega da mensagem não é confirmada.  
+- **QoS 1:** Pelo menos uma vez - a mensagem é entregue pelo menos uma vez ao destinatário.  
+- **QoS 2:** Exatamente uma vez - a mensagem é entregue exatamente uma vez ao destinatário.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, o MQTT possui recursos como **retenção de mensagens**, permitindo que tópicos mantenham a última mensagem publicada para que novos assinantes recebam a mensagem mais recente ao se conectarem. O protocolo também gerencia bem desconexões intermitentes, possibilitando que dispositivos se reconectem automaticamente ao broker MQTT.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html).
+
+&nbsp;&nbsp;&nbsp;&nbsp;O [I2C (Inter-Integrated Circuit)](https://embarcados.com.br/comunicacao-i2c/#:~:text=A%20comunica%C3%A7%C3%A3o%20I2C%20%C3%A9%20um,atrav%C3%A9s%20de%20um%20barramento%20compartilhado.) é um protocolo de comunicação serial que permite a conexão de vários dispositivos ao microcontrolador usando apenas dois fios: **SDA** (dados) e **SCL** (clock). A comunicação é realizada por meio desses fios principais:
+
+- **SDA (Serial Data Line):** Uma linha bidirecional utilizada para a transferência de dados entre os dispositivos.
+- **SCL (Serial Clock Line):** Uma linha de clock que sincroniza a transmissão de dados entre os dispositivos.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;Este protocolo foi escolhido pela facilidade de integração com sensores biométricos, RFID e outros dispositivos como displays LCD, reduzindo o número de pinos utilizados no ESP32 e otimizando a conectividade do sistema.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
 
@@ -1380,6 +1457,9 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 [3.4.2.3.1.] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: [https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa](https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa).
 
+‌[3.3.4.1]Arquitetura de soluções: conheça seus benefícios e como implementar - Gaea. Disponível em: <https://gaea.com.br/arquitetura-de-solucoes/>. Acesso em: 17 nov. 2024.
+‌
 [2.1] MARCELO, T. RM-ODP - Reference Model for Open Distributed Processing. Disponível em: [https://www.youtube.com/watch?v=zZwth0YGlIg](https://www.youtube.com/watch?v=zZwth0YGlIg).
 
 [2.2] PRIETO-DIAZ, R. et al. The ODP Book - Chapter 1. Disponível em: [https://theodpbook.lcc.uma.es/docs/Chapter1.pdf](https://theodpbook.lcc.uma.es/docs/Chapter1.pdf).
+
