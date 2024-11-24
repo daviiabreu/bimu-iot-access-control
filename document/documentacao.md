@@ -59,21 +59,26 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 1. **Visão de Negócios (Enterprise Viewpoint)**  
-   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Negócios foca nos objetivos e políticas organizacionais, estabelecendo as diretrizes de negócio e as necessidades do Instituto Apontar para o sistema de controle de acesso. Essa visão define o propósito geral do sistema e identifica as metas de segurança e gestão de acesso que ele precisa atender.[[2.1]]
+   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Negócios foca nos objetivos e políticas organizacionais, estabelecendo as diretrizes de negócio e as necessidades do Instituto Apontar para o sistema de controle de acesso. Essa visão define o propósito geral do sistema e identifica as metas de segurança e gestão de acesso que ele precisa atender.[[27]](#6-referências)
+
 
 2. **Visão de Informação (Information Viewpoint)**  
-   &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Informação, detalha-se a estrutura e o fluxo de dados que o sistema irá processar. Ela abrange a modelagem das informações relacionadas aos usuários do Instituto, como dados de acesso, horários e identificações, e define como esses dados serão armazenados e acessados pelo sistema.[[2.1]]
+   &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Informação, detalha-se a estrutura e o fluxo de dados que o sistema irá processar. Ela abrange a modelagem das informações relacionadas aos usuários do Instituto, como dados de acesso, horários e identificações, e define como esses dados serão armazenados e acessados pelo sistema.[[27]](#6-referências)
+
 
 3. **Visão de Computação (Computational Viewpoint)**  
-   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Computação descreve os serviços e funções essenciais do sistema, incluindo a interação entre componentes de hardware e software. Aqui, são especificados os módulos e as interfaces que irão gerenciar os processos de autenticação, controle de acesso e atualização em tempo real dos dados de frequência.[[2.1]]
+   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Computação descreve os serviços e funções essenciais do sistema, incluindo a interação entre componentes de hardware e software. Aqui, são especificados os módulos e as interfaces que irão gerenciar os processos de autenticação, controle de acesso e atualização em tempo real dos dados de frequência.[[27]](#6-referências)
+
 
 4. **Visão de Engenharia (Engineering Viewpoint)**  
-   &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Engenharia, são definidos os aspectos físicos e estruturais do sistema, abrangendo os microcontroladores, sensores e a infraestrutura de rede. Essa visão lida com a disposição e integração dos elementos de hardware (por exemplo, câmeras e sensores de acesso) e a comunicação entre eles para garantir a operação eficaz do sistema.[[2.1]]
+   &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Engenharia, são definidos os aspectos físicos e estruturais do sistema, abrangendo os microcontroladores, sensores e a infraestrutura de rede. Essa visão lida com a disposição e integração dos elementos de hardware (por exemplo, câmeras e sensores de acesso) e a comunicação entre eles para garantir a operação eficaz do sistema.[[27]](#6-referências)
+
 
 5. **Visão de Tecnologia (Technology Viewpoint)**  
-   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Tecnologia aborda a escolha das ferramentas e tecnologias específicas, incluindo os dispositivos e o software necessário. Este ponto considera os requisitos técnicos, como o uso de um broker MQTT para comunicação dos dados, integrando-se ao Google Sheets para exibir os dados de acesso e frequência em tempo real.[[2.1]]
+   &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Tecnologia aborda a escolha das ferramentas e tecnologias específicas, incluindo os dispositivos e o software necessário. Este ponto considera os requisitos técnicos, como o uso de um broker MQTT para comunicação dos dados, integrando-se ao Google Sheets para exibir os dados de acesso e frequência em tempo real.[[27]](#6-referências)
 
-&nbsp;&nbsp;&nbsp;&nbsp;A aplicação das cinco perspectivas do RM-ODP proporciona uma abordagem detalhada e abrangente para o desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar. Cada visão desempenha um papel específico e essencial na construção de uma solução robusta, desde a definição dos objetivos organizacionais até a seleção das tecnologias apropriadas. Ao adotar esta metodologia, garantimos que o sistema atende tanto às necessidades de segurança e gestão de acesso quanto aos requisitos técnicos de implementação, contribuindo para um controle eficiente e seguro dos fluxos de entrada e saída no instituto. [[2.2]]
+&nbsp;&nbsp;&nbsp;&nbsp;A aplicação das cinco perspectivas do RM-ODP proporciona uma abordagem detalhada e abrangente para o desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar. Cada visão desempenha um papel específico e essencial na construção de uma solução robusta, desde a definição dos objetivos organizacionais até a seleção das tecnologias apropriadas. Ao adotar esta metodologia, garantimos que o sistema atende tanto às necessidades de segurança e gestão de acesso quanto aos requisitos técnicos de implementação, contribuindo para um controle eficiente e seguro dos fluxos de entrada e saída no instituto. [[28]](#6-referências)
+
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados
 
@@ -574,7 +579,7 @@ Para os fins desta Política de Privacidade:
 
 #### 3.2.2.1. Jornada do Usuário
 
-&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[3.2.2.1.1]](#6-referências). Através dessa análise, é possível entender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas.
+&nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[24]](#6-referências). Através dessa análise, é possível entender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas.
 
 &nbsp;&nbsp;&nbsp;Essa ferramenta é utilizada quando um novo produto está sendo desenvolvido. É a partir dela que a empresa detalha, através de histórias, cada uma das interações, tornando a jornada mais otimizada, eficiente e intuitiva. A seguir estão as jornadas do usuário desenvolvidas para o projeto aqui descrito.
 
@@ -630,9 +635,9 @@ Para os fins desta Política de Privacidade:
 
 #### 3.3.2.2. Storyboard
 
-&nbsp;&nbsp;&nbsp;Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[3.2.2]](#6-referências).
+&nbsp;&nbsp;&nbsp;Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[21]](#6-referências).
 
-&nbsp;&nbsp;&nbsp;A criação de um storyboard pode ser de extrema importância no desenvolvimento de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[3.2.2]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução:
+&nbsp;&nbsp;&nbsp;A criação de um storyboard pode ser de extrema importância no desenvolvimento de um produto, pois com essa ferramenta se torna possível visualizar planos de desenvolvimento, identificar melhorias de produtos e maximizar o valor para o cliente[[22]](#6-referências). Com base nisso a equipe utilizou da ferramenta para desenvolver a seguinte solução:
 
 <br>
 <div align="center" width="100%">
@@ -769,7 +774,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 [Video da arquitetura detalhada](https://drive.google.com/file/d/1jZT9YmWAXIJg7Yxcw60IxuEw6bRpUa9K/view?usp=sharing)
 
-&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[3.3.4.1]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue abaixo o diagrama da arquitetura:
+&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[26]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue abaixo o diagrama da arquitetura:
 
 <div align="center">
 <sub>Figura 15 - Arquitetura da solução</sub>
@@ -1056,7 +1061,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 #### 3.4.2.1 Introdução e componentes utilizados
 
-&nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[3.4.2.1]](#6-referências)
+&nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[23]](#6-referências)
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo descrito nesta seção é o primeiro modelo físico do projeto final. Ele não fará conexão com a internet, apresentando somente as funcionalidades locais, como leitura de sensores e abertura de portas. O objetivo é avaliar a experiência do usuário e o desempenho dos componentes em um ambiente controlado. Os equipamentos utilizados nessa primeira versão da solução estão descritas a seguir, no Quadro 11:
 
@@ -1334,7 +1339,7 @@ switch (comando) {
 
 #### 3.4.2.3. Casos de teste
 
-&nbsp;&nbsp;&nbCasos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[3.4.2.3.1.]](#a-namec6a6-referências)
+&nbsp;&nbsp;&nbCasos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a seguir, no Quadro 15, estão reunidos os casos de teste elaborados para as funcionalidades anteriormente descritas juntamente com testes relacionados a integração dessas partes:
 
@@ -1868,21 +1873,19 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 [20]. Bem vindo ao Wokwi! | Wokwi Docs. Disponível em: [https://docs.wokwi.com/pt-BR/](https://docs.wokwi.com/pt-BR/). Acesso em: 25 out. 2024.
 
-[3.3.2]. SILVA, R. ISO/IEC 25010 e a qualidade de software - Blog One Day Testing. Disponível em: [https://blog.onedaytesting.com.br/iso-iec-25010/](https://blog.onedaytesting.com.br/iso-iec-25010/).
+[21]. SILVA, R. ISO/IEC 25010 e a qualidade de software - Blog One Day Testing. Disponível em: [https://blog.onedaytesting.com.br/iso-iec-25010/](https://blog.onedaytesting.com.br/iso-iec-25010/).
 
-[3.2.2]: “O Que é Storyboard? Como Fazer? Veja Modelos E Exemplos.” Disponível em: [https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?](https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?) Acesso em: 3 Nov. 2024.
+[22]: “O Que é Storyboard? Como Fazer? Veja Modelos E Exemplos.” Disponível em: [https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?](https://miro.com/pt/storyboard/o-que-e-storyboard/#como-storyboards-s%C3%A3o-usados-na-%C3%A1rea-de-product?) Acesso em: 3 Nov. 2024.
 
-[^X] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: https://www.youtube.com/watch?v=ReM1uqmVfP0 Acesso em: 16 out. 2024.
+[23] Conceito: Protótipos. Disponível em: [https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html](https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html).
 
-[3.4.2.1] Conceito: Protótipos. Disponível em: [https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html](https://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/concepts/prototypes_9D1E67A.html).
+‌[24] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: [https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/](https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/). Acesso em: 07 nov. 2024.
 
-‌[3.2.2.1.1] TEAM, M. J. V. Jornada do usuário: o que é, para que serve e como criar - MJV. Disponível em: [https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/](https://www.mjvinnovation.com/pt-br/blog/jornada-do-usuario-o-que-e/). Acesso em: 07 nov. 2024.
+[25] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: [https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa](https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa).
 
-[3.4.2.3.1.] COMPANY, T. Testing Company - Casos de Teste: Entenda a importância e porque são fundamentais para a área de QA. Disponível em: [https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa](https://testingcompany.com.br/blog/casos-de-teste-entenda-a-importancia-e-porque-sao-fundamentais-para-a-area-de-qa).
-
-‌[3.3.4.1]Arquitetura de soluções: conheça seus benefícios e como implementar - Gaea. Disponível em: <https://gaea.com.br/arquitetura-de-solucoes/>. Acesso em: 17 nov. 2024.
+‌[26]Arquitetura de soluções: conheça seus benefícios e como implementar - Gaea. Disponível em: <https://gaea.com.br/arquitetura-de-solucoes/>. Acesso em: 17 nov. 2024.
 ‌
-[2.1] MARCELO, T. RM-ODP - Reference Model for Open Distributed Processing. Disponível em: [https://www.youtube.com/watch?v=zZwth0YGlIg](https://www.youtube.com/watch?v=zZwth0YGlIg).
+[27] MARCELO, T. RM-ODP - Reference Model for Open Distributed Processing. Disponível em: [https://www.youtube.com/watch?v=zZwth0YGlIg](https://www.youtube.com/watch?v=zZwth0YGlIg).
 
-[2.2] PRIETO-DIAZ, R. et al. The ODP Book - Chapter 1. Disponível em: [https://theodpbook.lcc.uma.es/docs/Chapter1.pdf](https://theodpbook.lcc.uma.es/docs/Chapter1.pdf).
+[28] PRIETO-DIAZ, R. et al. The ODP Book - Chapter 1. Disponível em: [https://theodpbook.lcc.uma.es/docs/Chapter1.pdf](https://theodpbook.lcc.uma.es/docs/Chapter1.pdf).
 
