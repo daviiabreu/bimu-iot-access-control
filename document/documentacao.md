@@ -1092,7 +1092,9 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 24 - Primeiro protótipo físico: visão superior do circuito</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo_offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+
+<img src="./../assets/secao_3/protipo_offline/circuitoOfflineCompleto.jpeg" alt='Imagem do circuito completo da primeira versão do protótipo físico' width="100%">
+
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -1144,7 +1146,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sub>Figura 25 - Utilização de identificação por dado biométrico</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo_offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
+<img src="./../assets/secao_3/protipo_offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -1253,7 +1255,7 @@ A seguir, no Quadro 13, estão descritos os casos de teste relativos à identifi
 <sub>Figura 27 - Utilização de identificação por cartão RFID</sub>
 <br>
 <br>
-<img src="/assets/secao_3/protipo_offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
+<img src="./../assets/secao_3/protipo_offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
