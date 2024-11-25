@@ -1642,7 +1642,7 @@ B. **Erro na Remoção**
 
 #### 3.4.3.2. Código para os métodos MQTT
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os códigos apresentados implementam métodos para publicação de mensagens em um sistema de controle de acesso e frequência utilizando o protocolo MQTT. Os métodos estão inseridos em uma classe chamada `MQTTManager` e cada um deles desempenha uma função específica relacionada à publicação de mensagens para diferentes tópicos. Abaixo segue a descrição detalhada de cada função:
+&nbsp;&nbsp;&nbsp;&nbsp;Os códigos apresentados implementam métodos para publicação de mensagens em um sistema de controle de acesso e frequência utilizando o protocolo MQTT. Os métodos estão inseridos em uma classe chamada `MQTTManager` e cada um deles desempenha uma função específica relacionada à publicação de mensagens para diferentes tópicos. Para acessar todo o código fonte referente aos métodos MQTT, [clique aqui](../src/firmware/conexao_mqtt/biblioteca_mqtt/MqttManager.cpp). Abaixo segue a descrição detalhada de cada função:
 
 #### 1. `publicarAcesso`
 &nbsp;&nbsp;&nbsp;&nbsp;Este método é responsável por publicar informações sobre tentativas de acesso no sistema. Ele envia mensagens para o tópico relacionado a acessos, indicando se o acesso foi permitido ou negado.
