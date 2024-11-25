@@ -156,3 +156,60 @@ footer {
 	font-weight: 700;
 	font-style: bold;
 }
+
+.container {
+    margin-left: 100px;
+    padding: 20px;
+    width: calc(100% - 100px);
+}
+
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-bar input {
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #d63b4b;
+    border: none;
+    border-radius: 5px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.tabela-acessos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabela-acessos th, .tabela-acessos td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.tabela-acessos tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabela-acessos .negado {
+    background-color: #ffdada;
+    text-align: center;
+}
