@@ -61,24 +61,19 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 1. **Visão de Negócios (Enterprise Viewpoint)**  
    &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Negócios foca nos objetivos e políticas organizacionais, estabelecendo as diretrizes de negócio e as necessidades do Instituto Apontar para o sistema de controle de acesso. Essa visão define o propósito geral do sistema e identifica as metas de segurança e gestão de acesso que ele precisa atender.[[27]](#6-referências)
 
-
 2. **Visão de Informação (Information Viewpoint)**  
    &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Informação, detalha-se a estrutura e o fluxo de dados que o sistema irá processar. Ela abrange a modelagem das informações relacionadas aos usuários do Instituto, como dados de acesso, horários e identificações, e define como esses dados serão armazenados e acessados pelo sistema.[[27]](#6-referências)
-
 
 3. **Visão de Computação (Computational Viewpoint)**  
    &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Computação descreve os serviços e funções essenciais do sistema, incluindo a interação entre componentes de hardware e software. Aqui, são especificados os módulos e as interfaces que irão gerenciar os processos de autenticação, controle de acesso e atualização em tempo real dos dados de frequência.[[27]](#6-referências)
 
-
 4. **Visão de Engenharia (Engineering Viewpoint)**  
    &nbsp;&nbsp;&nbsp;&nbsp;Na Visão de Engenharia, são definidos os aspectos físicos e estruturais do sistema, abrangendo os microcontroladores, sensores e a infraestrutura de rede. Essa visão lida com a disposição e integração dos elementos de hardware (por exemplo, câmeras e sensores de acesso) e a comunicação entre eles para garantir a operação eficaz do sistema.[[27]](#6-referências)
-
 
 5. **Visão de Tecnologia (Technology Viewpoint)**  
    &nbsp;&nbsp;&nbsp;&nbsp;A Visão de Tecnologia aborda a escolha das ferramentas e tecnologias específicas, incluindo os dispositivos e o software necessário. Este ponto considera os requisitos técnicos, como o uso de um broker MQTT para comunicação dos dados, integrando-se ao Google Sheets para exibir os dados de acesso e frequência em tempo real.[[27]](#6-referências)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A aplicação das cinco perspectivas do RM-ODP proporciona uma abordagem detalhada e abrangente para o desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar. Cada visão desempenha um papel específico e essencial na construção de uma solução robusta, desde a definição dos objetivos organizacionais até a seleção das tecnologias apropriadas. Ao adotar esta metodologia, garantimos que o sistema atende tanto às necessidades de segurança e gestão de acesso quanto aos requisitos técnicos de implementação, contribuindo para um controle eficiente e seguro dos fluxos de entrada e saída no instituto. [[28]](#6-referências)
-
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados
 
@@ -243,12 +238,12 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 <br>
 <br>
 
-| Componente da solução            | Critério de sucesso                                                                                                                                                                                           | Métrica de avaliação                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura                                                             | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário<br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação                                                                                                                                                                                                                                                                                                    |
+| Componente da solução            | Critério de sucesso                                                                                                                                                                                           | Métrica de avaliação                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Leitor biométrico do sistema IoT | O leitor deve ser capaz de coletar informações sobre as impressões digitais dos indivíduos no momento do cadastro, guardando-as de maneira segura                                                             | - O leitor deve ser capaz de ler e codificar a impressão digital do usuário<br> - O leitor deve ser capaz de armazenar essa informação internamente para acesso e comparação                                                                                                                                                                                                                                                                                                  |
 | Sistema de feedback ao usuário   | O conjunto de componentes que compõe o sistema de feedback (visor LCD, leds e sinal sonoro) devem ser capazes de trazer um retorno visual quanto ao sucesso ou fracasso da tentativa de utilização do sistema | - Os leds devem acender indicando o resultado da leitura para acesso, com um led vermelho indicando falha e um verde indicando sucesso na leitura<br> - Um _buzzer_ (componente sonoro) deve emitir um sinal sonoro para indicar finalização da leitura da digital <br> - A tela LCD embutida no componente deve indicar o status e o resultado da leitura de maneira escrita                                                                                                 |
-| Registro de horários             | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo                                                                     | - O sistema deve determinar o horário da leitura da impressão digital<br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura                                                                                                                                                                                                                             |
-| Sistema de aviso de erro         | O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação                                       | - Sistema é capaz de enviar aviso para a equipe técnica relatando a tentativa de entrada                                                                                                                                                                                                                                                                                                                                                                                          |
+| Registro de horários             | O sistema deve ser capaz de armazenar os horários que as digitais dos seus usuários foram lidas e validadas, diferenciando cada indivíduo                                                                     | - O sistema deve determinar o horário da leitura da impressão digital<br> - O sistema deve armazenar o horário da leitura em banco de dados, relacionando-o com qual dispositivo IoT enviou a informação e com o indivíduo responsável pela leitura                                                                                                                                                                                                                           |
+| Sistema de aviso de erro         | O sistema deve ser capaz de informar equipe do Instituto Apontar caso haja uma tentativa de entrada não autorizada para que possa ser feita uma averiguação da situação                                       | - Sistema é capaz de enviar aviso para a equipe técnica relatando a tentativa de entrada                                                                                                                                                                                                                                                                                                                                                                                      |
 | Liberação de acesso              | O sistema deve ser capaz de liberar o acesso ao interior do Instituto Apontar ao pessoal autorizado (estudantes e colaboradores)                                                                              | - O sistema é capaz de comparar as impressões digitais para determinar se uma pessoa está autorizada ou não a entrar no Instituto<br> - O sistema é capaz de enviar um sinal para abertura da porta caso o indivíduo esteja autorizado a entrar <br> - O sistema deve impedir a entrada caso o indivíduo não esteja cadastrado                                                                                                                                                |
 | Dashboard do sistema             | O sistema deve ser capaz de trazer resumos das informações de fluxo de pessoas no Instituto Apontar                                                                                                           | - O sistema deve ser capaz de mapear os momentos de saída e entrada baseado nos horários registrados em cada um dos dispositivos IoT do Instituto<br> - O sistema deve ser capaz de gerar gráficos sobre a frequência de pessoas no Instituto com base nos dados de entrada e saída das suas instalações <br> - O sistema deve ser capaz de comparar os dados de frequência das diversas pessoas que frequentam a organização a fim de gerar resumos sobre o fluxo de pessoas |
 
@@ -504,7 +499,7 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Assim, foram mapeados os principais perfis utilizadores da solução, como o administrador (Figura 5), a aluna (Figura 6) e a professora (Figura 7). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
 
-&nbsp;&nbsp;&nbsp;Para atingir tal resultado verossimilhante à realidade, foram realizadas pesquisas qualitativas com professores, estudantes e administradores por meio de entrevistas. Buscou-se entender melhor sobre cada um deles, que utilizarão a solução, de forma a fazer um produto compatível com suas necessidades, dores e interesses. A partir das informações coletadas foram produzidas as personas abaixo: 
+&nbsp;&nbsp;&nbsp;Para atingir tal resultado verossimilhante à realidade, foram realizadas pesquisas qualitativas com professores, estudantes e administradores por meio de entrevistas. Buscou-se entender melhor sobre cada um deles, que utilizarão a solução, de forma a fazer um produto compatível com suas necessidades, dores e interesses. A partir das informações coletadas foram produzidas as personas abaixo:
 
 <br>
 <div align="center" width="100%">
@@ -519,7 +514,6 @@ Para os fins desta Política de Privacidade:
 
 </div>
 <br>
-
 
 <br>
 <div align="center" width="100%">
@@ -723,8 +717,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 | RF05   | Marcação de ponto                 | O sistema deve ser capaz de realizar o ponto do funcionário quando ele colocar o dedo no leitor biométrico                                                          | O ponto deve ser registrado automaticamente no sistema quando o usuário for identificado                 |
 | RF06   | Acesso aos dados dos alunos       | O sistema deve ser capaz de gerar uma listagem dos dados de identificação, entrada e saída dos usuarios.                                                            | Os dados deverão ser mostrados em uma planilha google                                                    |
 | RF07   | Acesso aos dados dos funcionários | O sistema deve ser capaz de gerar uma listagem dos horários de pontos dos funcionários.                                                                             | Os dados deverão ser mostrados em uma planilha google                                                    |
-| RF08    | Controle de catraca             | O sistema deve ser capaz de abrir a catraca automaticamente quando um aluno for identificado pelo leitor biométrico. | A catraca deve abrir apenas após a identificação correta do aluno e fechar após sua passagem. |
-
+| RF08   | Controle de catraca               | O sistema deve ser capaz de abrir a catraca automaticamente quando um aluno for identificado pelo leitor biométrico.                                                | A catraca deve abrir apenas após a identificação correta do aluno e fechar após sua passagem.            |
 
 <div align="center">
 <br>
@@ -788,25 +781,26 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 <div align="center">
 <sub>Quadro 6 - Descrição dos componentes</sub>
 
-| **Componente** | **Descrição** | **Tipo** |
-|----------------|--------------|----------|
-| **LED RGB** | LED RGB de 5mm, fornece feedback visual ao usuário indicando status do reconhecimento (verde para sucesso, vermelho para erro). Possui brilho ajustável e alimentação de 2,0-3,3V. | Atuador |
-| **Relé** | Relé de 5V para controle de corrente alternada, utilizado para ligar/desligar a alimentação da catraca, suportando corrente máxima de 10A | Atuador |
-| **Sensor biométrico** | Sensor biométrico DY50 com capacidade de armazenamento de até 162 digitais é utilizado para captar as informações de alunos e funcionários e liberar a catraca em caso de aceite. Sua corrente de alimentação é de até 120mA | Sensor |
-| **RFID** | RFID RC522 de 3.3V detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. O RFID trabalha em uma frequência de 13-26mA | Sensor |
-| **LCD** | LCD 1602 que trabalha em uma voltagem entre 4.5V e 5.5V e serve para fornecer feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. A sua corrente de trabalho varia entre 1mA a 1.5mA| Atuador |
-| **Buzzer** | Buzzer 5v ativo de 12mm, tem uma tensão que varia de 3.5V a 5.5V. Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). Sua corrente é de 25mA e tem uma frequência de Ressonância de 2300 a aproximadamente 500 Hz| Atuador |
-| **Microcontrolador** |ESP-WROOM-32 com desempenho de até 600 DMIPS, memória flash de 32Mb. Serve para centralizar e processar os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema. | Microcontrolador |
-| **Broker MQTT** | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT. | Servidor |
-| **HiveMQ** | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT. | Servidor |
-| **Banco de dados** | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores. | Software |
-| **MariaDB** | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar. | Software |
-| **Backend (C#)** | Desenvolvido em C#, o backend processa os dados recebidos dos dispositivos e organiza as informações para envio ao banco de dados e ao frontend. | Software |
-| **Frontend** | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização. | Interface |
-| **React** | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB. | Framework |
-| **Google Sheets** | Formata os dados em planilhas, conforme a necessidade do cliente, permitindo a exportação e visualização organizada. | Software |
+| **Componente**        | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| **LED RGB**           | LED RGB de 5mm, fornece feedback visual ao usuário indicando status do reconhecimento (verde para sucesso, vermelho para erro). Possui brilho ajustável e alimentação de 2,0-3,3V.                                                                             | Atuador          |
+| **Relé**              | Relé de 5V para controle de corrente alternada, utilizado para ligar/desligar a alimentação da catraca, suportando corrente máxima de 10A                                                                                                                      | Atuador          |
+| **Sensor biométrico** | Sensor biométrico DY50 com capacidade de armazenamento de até 162 digitais é utilizado para captar as informações de alunos e funcionários e liberar a catraca em caso de aceite. Sua corrente de alimentação é de até 120mA                                   | Sensor           |
+| **RFID**              | RFID RC522 de 3.3V detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. O RFID trabalha em uma frequência de 13-26mA                                                                                                                 | Sensor           |
+| **LCD**               | LCD 1602 que trabalha em uma voltagem entre 4.5V e 5.5V e serve para fornecer feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. A sua corrente de trabalho varia entre 1mA a 1.5mA | Atuador          |
+| **Buzzer**            | Buzzer 5v ativo de 12mm, tem uma tensão que varia de 3.5V a 5.5V. Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). Sua corrente é de 25mA e tem uma frequência de Ressonância de 2300 a aproximadamente 500 Hz   | Atuador          |
+| **Microcontrolador**  | ESP-WROOM-32 com desempenho de até 600 DMIPS, memória flash de 32Mb. Serve para centralizar e processar os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema.                                                                     | Microcontrolador |
+| **Broker MQTT**       | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT.                                                            | Servidor         |
+| **HiveMQ**            | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT.                                                                                                                                                       | Servidor         |
+| **Banco de dados**    | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores.                                                                                                                                         | Software         |
+| **MariaDB**           | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar.                                                                                                                      | Software         |
+| **Backend (C#)**      | Desenvolvido em C#, o backend processa os dados recebidos dos dispositivos e organiza as informações para envio ao banco de dados e ao frontend.                                                                                                               | Software         |
+| **Frontend**          | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização.                                                                                                                                                       | Interface        |
+| **React**             | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB.                                                                                                                                                              | Framework        |
+| **Google Sheets**     | Formata os dados em planilhas, conforme a necessidade do cliente, permitindo a exportação e visualização organizada.                                                                                                                                           | Software         |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
 
@@ -821,34 +815,35 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 <div align="center">
 <sub>Quadro 7 - Suporte para requisitos funcionais</sub>
 
-| **ID**   | **Requisito Funcional**                                     | **Descrição**                                                                                                                                                       |
-|----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RF01     | Cadastro de dados biométricos |O sensor biométrico FPM10A e o leitor RFID RC522 permite o cadastro de dados de alunos e funcionários. |
-| RF02     | Coleta de dados biométricos | O sensor biométrico FPM10A e o leitor RFID RC522 permite a coleta de dados de alunos e funcionários. |
-| RF03     | Feedback visual                                             | LEDs RGB fornecem feedback visual imediato: verde para sucesso e vermelho para falhas.                                                                            |
-| RF04     | Feedback sonoro                                             | O buzzer emite sons diferentes para validar ou negar uma leitura                          |
-| RF05     | Marcação de ponto | O sensor biométrico FPM10A e o leitor RFID RC522 verificam a identidade dos usuários e registram o ponto, em caso de reconhecimento.   |
-| RF06     | Acesso aos dados dos alunos  | O backend organiza os dados dos alunos, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.                                                   |
-| RF07     | Acesso aos dados dos funcionários  | O backend organiza os dados dos funcionários, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.          |
-| RF08     | Abertura da catraca                                         | O relé controla o fluxo de energia e atua na liberação da catraca ao identificar com sucesso o usuário.                                                           |
+| **ID** | **Requisito Funcional**           | **Descrição**                                                                                                                        |
+| ------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| RF01   | Cadastro de dados biométricos     | O sensor biométrico FPM10A e o leitor RFID RC522 permite o cadastro de dados de alunos e funcionários.                               |
+| RF02   | Coleta de dados biométricos       | O sensor biométrico FPM10A e o leitor RFID RC522 permite a coleta de dados de alunos e funcionários.                                 |
+| RF03   | Feedback visual                   | LEDs RGB fornecem feedback visual imediato: verde para sucesso e vermelho para falhas.                                               |
+| RF04   | Feedback sonoro                   | O buzzer emite sons diferentes para validar ou negar uma leitura                                                                     |
+| RF05   | Marcação de ponto                 | O sensor biométrico FPM10A e o leitor RFID RC522 verificam a identidade dos usuários e registram o ponto, em caso de reconhecimento. |
+| RF06   | Acesso aos dados dos alunos       | O backend organiza os dados dos alunos, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.           |
+| RF07   | Acesso aos dados dos funcionários | O backend organiza os dados dos funcionários, permitindo a geração de relatórios detalhados no Google Sheets e na aplicação web.     |
+| RF08   | Abertura da catraca               | O relé controla o fluxo de energia e atua na liberação da catraca ao identificar com sucesso o usuário.                              |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
-
 
 <div align="center">
 <sub>Quadro 8 - Suporte para requisitos não funcionais</sub>
 
-| **ID**   | **Requisito Não Funcional**                                 | **Descrição**                                                                                                                                                       |
-|----------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RNF01    | Tempo máximo para identificação biométrica: 5 segundos      | "O microcontrolador ESP32 processa dados dos sensores em menos de 5 segundos, garantindo resposta rápida                                                                      |
-| RNF02    | Armazenamento seguro dos dados coletados                    | Os dados coletados pelo microcontrolador são enviados ao backend e armazenados no banco de dados MariaDB com segurança, em conformidade com a LGPD.               |
-| RNF03    | Conectividade com e sem internet                            | O broker MQTT (HiveMQ) mantém a transmissão de dados entre os dispositivos e o backend, mesmo em caso de falha na internet.                                       |
-| RNF04    | Capacidade de armazenamento para 10.000 alunos              | O banco de dados MariaDB é projetado para suportar grandes volumes de dados, garantindo escalabilidade e eficiência.                                              |
-| RNF05    | Cadastro realizado exclusivamente no escritório da persona Antônio | O sistema organiza os dispositivos de cadastro apenas no ambiente autorizado.                                                                                     |
+| **ID** | **Requisito Não Funcional**                                        | **Descrição**                                                                                                                                       |
+| ------ | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| RNF01  | Tempo máximo para identificação biométrica: 5 segundos             | "O microcontrolador ESP32 processa dados dos sensores em menos de 5 segundos, garantindo resposta rápida                                            |
+| RNF02  | Armazenamento seguro dos dados coletados                           | Os dados coletados pelo microcontrolador são enviados ao backend e armazenados no banco de dados MariaDB com segurança, em conformidade com a LGPD. |
+| RNF03  | Conectividade com e sem internet                                   | O broker MQTT (HiveMQ) mantém a transmissão de dados entre os dispositivos e o backend, mesmo em caso de falha na internet.                         |
+| RNF04  | Capacidade de armazenamento para 10.000 alunos                     | O banco de dados MariaDB é projetado para suportar grandes volumes de dados, garantindo escalabilidade e eficiência.                                |
+| RNF05  | Cadastro realizado exclusivamente no escritório da persona Antônio | O sistema organiza os dispositivos de cadastro apenas no ambiente autorizado.                                                                       |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
 
@@ -856,37 +851,156 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### 3.3.4. Arquitetura do Protótipo(sprint 4)
 
-_Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
+[Video da arquitetura detalhada](https://drive.google.com/file/d/1jZT9YmWAXIJg7Yxcw60IxuEw6bRpUa9K/view?usp=sharing)
 
-\_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+&nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[26]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue abaixo o diagrama da arquitetura:
+
 <div align="center">
-<sub>Figura 16 - Arquitetura da solução</sub>
+<sub>Figura 15 - Arquitetura do protótipo</sub>
 <img src="../assets/secao_3/arquitetura/ArquiteturaDoProtótipo.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
-Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:\_
-
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-  _Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura 15) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro abaixo:
 
 <div align="center">
-<sub>Quadro 9 - Suporte para requisitos não funcionais</sub>
+<sub>Quadro 6 - Descrição dos componentes</sub>
 
-| **Componente**              | **Descrição**                                                                                                                                                               | **Tipo**              |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| E.g._ESP32_ WROOM 32 Devkit | E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos... | E.g. Microcontrolador |
-| E.g. sensor XPTO            | E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...                                                                                        | E.g. Sensor           |
+| **Componente**        | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| **LED RGB**           | LED RGB de 5mm, fornece feedback visual ao usuário indicando status do reconhecimento (verde para sucesso, vermelho para erro). Possui brilho ajustável e alimentação de 2,0-3,3V.                                                                             | Atuador          |
+| **Relé**              | Relé de 5V para controle de corrente alternada, utilizado para ligar/desligar a alimentação da catraca, suportando corrente máxima de 10A                                                                                                                      | Atuador          |
+| **Sensor biométrico** | Sensor biométrico DY50 com capacidade de armazenamento de até 162 digitais é utilizado para captar as informações de alunos e funcionários e liberar a catraca em caso de aceite. Sua corrente de alimentação é de até 120mA                                   | Sensor           |
+| **RFID**              | RFID RC522 de 3.3V detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. O RFID trabalha em uma frequência de 13-26mA                                                                                                                 | Sensor           |
+| **LCD**               | LCD 1602 que trabalha em uma voltagem entre 4.5V e 5.5V e serve para fornecer feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. A sua corrente de trabalho varia entre 1mA a 1.5mA | Atuador          |
+| **Buzzer**            | Buzzer 5v ativo de 12mm, tem uma tensão que varia de 3.5V a 5.5V. Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). Sua corrente é de 25mA e tem uma frequência de Ressonância de 2300 a aproximadamente 500 Hz   | Atuador          |
+| **Microcontrolador**  | ESP-WROOM-32 com desempenho de até 600 DMIPS, memória flash de 32Mb. Serve para centralizar e processar os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema.                                                                     | Microcontrolador |
+| **Broker MQTT**       | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT.                                                            | Servidor         |
+| **HiveMQ**            | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT.                                                                                                                                                       | Servidor         |
+| **Banco de dados**    | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores.                                                                                                                                         | Software         |
+| **MariaDB**           | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar.                                                                                                                      | Software         |
+| **Frontend**          | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização.                                                                                                                                                       | Interface        |
+| **React**             | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB.                                                                                                                                                              | Framework        |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
+
+#### Visão Geral
+
+&nbsp;&nbsp;&nbsp;O presente documento apresenta a arquitetura detalhada do protótipo de sistema de controle de acesso baseado em biometria e RFID. O projeto integra sensores, atuadores, um microcontrolador ESP32 e uma infraestrutura de backend e frontend, visando atender aos requisitos funcionais e não funcionais estabelecidos.
+
+---
+
+#### Arquitetura Geral
+
+##### Dispositivos Físicos
+
+1. **Microcontrolador ESP32**
+
+   - Centraliza e processa os dados dos sensores e atuadores.
+   - Conecta-se ao backend via Wi-Fi utilizando o protocolo MQTT.
+
+2. **Componentes Físicos**
+   - **LED RGB**: Fornece feedback visual (verde para sucesso, vermelho para erro).
+   - **Relé**: Controla a liberação da catraca por meio de corrente alternada.
+   - **Sensor Biométrico**: Realiza a leitura e validação de digitais.
+   - **RFID RC522**: Detecta cartões de identificação e libera acesso quando validado.
+   - **Display LCD**: Exibe informações detalhadas como nome e ID do usuário.
+   - **Buzzer**: Fornece feedback sonoro para as interações do sistema.
+
+---
+
+#### Integração com a Nuvem
+
+1. **Broker MQTT (HiveMQ)**
+
+   - Gerencia a comunicação entre o ESP32 e o backend.
+   - Garante entrega confiável dos dados.
+
+2. **Backend**
+   - Desenvolvido em **C#**, processa e organiza os dados recebidos.
+   - Armazena informações em um banco de dados MariaDB para consultas eficientes.
+
+---
+
+#### Banco de Dados
+
+1. **MariaDB**
+   - Estrutura relacional para armazenar dados de alunos e funcionários.
+   - Suporte a consultas complexas e escalabilidade para até 10.000 usuários.
+
+---
+
+#### Frontend
+
+1. **Interface Gráfica**
+   - Desenvolvida em **React** para visualização intuitiva dos dados.
+   - **Recursos**:
+     - Filtros por data, cargo (alunos/funcionários) e presença/faltas.
+     - Monitoramento em tempo real.
+
+---
+
+#### Requisitos Atendidos
+
+##### Funcionais
+
+| **ID** | **Requisito Funcional**           | **Implementação**                                                   |
+| ------ | --------------------------------- | ------------------------------------------------------------------- |
+| RF01   | Cadastro de dados biométricos     | Utilização do sensor biométrico e RFID para registro.               |
+| RF02   | Coleta de dados biométricos       | Captura e validação das informações pelos sensores.                 |
+| RF03   | Feedback visual                   | LED RGB com sinais de sucesso ou falha.                             |
+| RF04   | Feedback sonoro                   | Buzzer fornece alertas sonoros diferenciados.                       |
+| RF05   | Marcação de ponto                 | Registro de presença com base na identificação biométrica ou RFID.  |
+| RF06   | Acesso aos dados dos alunos       | Organização dos dados no backend com exportação para Google Sheets. |
+| RF07   | Acesso aos dados dos funcionários | Organização e consulta eficiente dos dados.                         |
+| RF08   | Abertura da catraca               | Controle automático do relé para liberação.                         |
+
+##### Não Funcionais
+
+| **ID** | **Requisito Não Funcional**               | **Implementação**                                                                            |
+| ------ | ----------------------------------------- | -------------------------------------------------------------------------------------------- |
+| RNF01  | Tempo máximo de identificação: 5 segundos | ESP32 processa dados dos sensores rapidamente, garantindo resposta em tempo hábil.           |
+| RNF02  | Armazenamento seguro                      | Dados protegidos no MariaDB em conformidade com a LGPD.                                      |
+| RNF03  | Conectividade com e sem internet          | HiveMQ garante a comunicação entre dispositivos mesmo com falhas de internet.                |
+| RNF04  | Suporte para 10.000 alunos                | Arquitetura escalável para grandes volumes de dados.                                         |
+| RNF05  | Cadastro restrito a local autorizado      | Controle de hardware e software para garantir exclusividade de cadastro no local autorizado. |
+
+---
+
+#### Fluxo de Comunicação
+
+1. **Dispositivos Físicos → Backend**
+
+   - Comunicação via Wi-Fi e protocolo MQTT.
+   - Dados enviados do ESP32 para o HiveMQ.
+
+2. **Backend → Banco de Dados**
+
+   - Processamento dos dados em C#.
+   - Armazenamento no MariaDB.
+
+3. **Banco de Dados → Frontend**
+   - Exibição dos dados coletados em tempo real.
+   - Exportação de relatórios em formato acessível.
+
+---
+
+#### Justificativa das Tecnologias
+
+1. **ESP32**: Alto desempenho e conectividade Wi-Fi integrada.
+2. **HiveMQ**: Solução confiável para gerenciamento de dados IoT.
+3. **MariaDB**: Banco de dados robusto e eficiente.
+4. **React**: Framework versátil para criação de interfaces interativas.
+
+---
+
+#### Conclusão
+
+&nbsp;&nbsp;&nbsp;A arquitetura apresentada suporta todos os requisitos do projeto, garantindo escalabilidade, confiabilidade e segurança. Além disso, a integração entre hardware e software foi projetada para maximizar a eficiência do sistema, proporcionando uma experiência otimizada para os usuários e administradores.
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
@@ -1219,7 +1333,6 @@ switch (modo) {
 }
 ```
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;Cabe destacar que o excerto anterior, bem como detalhes sobre a implementação de cada uma das funções utilizadas, pode ser encontrado na biblioteca [biblioteca_biometrico](./../src/firmware/sensor_biometrico/biblioteca_biometrico/), especificamente no arquivo de implementação [ControleBiometrico.cpp](./../src/firmware/sensor_biometrico/biblioteca_biometrico/ControleBiometrico.cpp).
 
 &nbsp;&nbsp;&nbsp;&nbsp;Visando garantir o efetividade da funcionalidade descrita anteriormente, juntamente com a metrificação sobre essa efetividade, estabeleceu-se casos de teste, situações pelas quais o sistema passará que testarão sua integridade e capacidade em lidar com falhas. Os casso de teste elaborados seguem um padrão composto pela descrição do teste, as pré-condições necessárias para o funcionamento do teste, os procedimentos para testagem e os resultados esperados/alcançados. Por meio disso, a equipe poderá desenvolver uma solução mais robusta a falhas, sendo esta capaz de lidar com situações adversas enquanto permanece com seu funcionamento esperado.
@@ -1371,23 +1484,22 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C 
+### 3.4.3. Protótipo do Projeto com MQTT e I2C
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, é apresentado os cenários de uso do sistema de controle de acesso e frequência, baseando-se no protótipo implementado com ESP32, sensor biométrico, RFID e comunicação via MQTT e I2C, exposto na seção [3.4.2](#342-protótipo-físico-do-projeto-offline). A proposta inclui casos de sucesso e falha, ilustrando o comportamento do sistema em diferentes condições operacionais. A descrição detalha como configurar o ambiente para testar os cenários propostos, alinhando-se às necessidades do Instituto Apontar.
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;O [MQTT (Message Queuing Telemetry Transport)](https://aws.amazon.com/pt/what-is/mqtt/) é um protocolo de comunicação leve e eficiente, ideal para IoT, que utiliza o modelo **publicador/assinante**. Ele permite a transmissão de dados em tempo real, mesmo em redes de baixa largura de banda. O uso deste protocolo foi aderido para o desenvolvimento do projeto devido ao seu baixo consumo de memória, simplicidade e rapidez, além de ser ideal para comunicação entre computadores.
 
-  
-&nbsp;&nbsp;&nbsp;&nbsp;A comunicação no MQTT segue o modelo de **publicação/assinatura** (*publish/subscribe*). Os dispositivos podem publicar mensagens em "tópicos" e, simultaneamente, se inscrever para receber mensagens de tópicos específicos. Isso oferece uma abordagem flexível e escalável para a comunicação entre dispositivos. 
+&nbsp;&nbsp;&nbsp;&nbsp;A comunicação no MQTT segue o modelo de **publicação/assinatura** (_publish/subscribe_). Os dispositivos podem publicar mensagens em "tópicos" e, simultaneamente, se inscrever para receber mensagens de tópicos específicos. Isso oferece uma abordagem flexível e escalável para a comunicação entre dispositivos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;O protocolo MQTT suporta três níveis de **qualidade de serviço** (*QoS*) para garantir a confiabilidade na entrega das mensagens:  
-- **QoS 0:** A entrega da mensagem não é confirmada.  
-- **QoS 1:** Pelo menos uma vez - a mensagem é entregue pelo menos uma vez ao destinatário.  
-- **QoS 2:** Exatamente uma vez - a mensagem é entregue exatamente uma vez ao destinatário.  
+&nbsp;&nbsp;&nbsp;&nbsp;O protocolo MQTT suporta três níveis de **qualidade de serviço** (_QoS_) para garantir a confiabilidade na entrega das mensagens:
+
+- **QoS 0:** A entrega da mensagem não é confirmada.
+- **QoS 1:** Pelo menos uma vez - a mensagem é entregue pelo menos uma vez ao destinatário.
+- **QoS 2:** Exatamente uma vez - a mensagem é entregue exatamente uma vez ao destinatário.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além disso, o MQTT possui recursos como **retenção de mensagens**, permitindo que tópicos mantenham a última mensagem publicada para que novos assinantes recebam a mensagem mais recente ao se conectarem. O protocolo também gerencia bem desconexões intermitentes, possibilitando que dispositivos se reconectem automaticamente ao broker MQTT.
-  
+
 &nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html). A configuração pode ser vista na figura 29 abaixo:
 
 <br>
@@ -1408,18 +1520,17 @@ switch (comando) {
 
 - **SDA (Serial Data Line):** Uma linha bidirecional utilizada para a transferência de dados entre os dispositivos.
 - **SCL (Serial Clock Line):** Uma linha de clock que sincroniza a transmissão de dados entre os dispositivos.
-  
-&nbsp;&nbsp;&nbsp;&nbsp;Este protocolo foi escolhido pela facilidade de integração com sensores biométricos, RFID e outros dispositivos como displays LCD, reduzindo o número de pinos utilizados no ESP32 e otimizando a conectividade do sistema.
-  
-&nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
 
+&nbsp;&nbsp;&nbsp;&nbsp;Este protocolo foi escolhido pela facilidade de integração com sensores biométricos, RFID e outros dispositivos como displays LCD, reduzindo o número de pinos utilizados no ESP32 e otimizando a conectividade do sistema.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Este projeto busca implementar um sistema de controle de acesso e frequência para o Instituto Apontar, utilizando **ESP32**, sensores **RFID**, **biométricos**, displays **LCD** e comunicação via **MQTT**. Os dados de autenticação são transmitidos em tempo real para um broker MQTT, registrando logs de acesso e integrando-se ao Google Workspace para análise e acompanhamento de frequência e presença.
 
-- **Hardware:** ESP32, sensores biométricos, RFID, protoboard, e display LCD com comunicação I2C.  
-- **Software:** Firmware programado em C/C++ (Arduino IDE) com publicação e assinatura de tópicos MQTT.  
-- **Broker:** HiveMQ configurado com autenticação.  
-- **Google Workspace:** Integração para geração de logs e planilhas no Google Sheets.  
+- **Hardware:** ESP32, sensores biométricos, RFID, protoboard, e display LCD com comunicação I2C.
+- **Software:** Firmware programado em C/C++ (Arduino IDE) com publicação e assinatura de tópicos MQTT.
+- **Broker:** HiveMQ configurado com autenticação.
+- **Google Workspace:** Integração para geração de logs e planilhas no Google Sheets.
 - **Requisitos:** Conexão Wi-Fi estável, alimentação elétrica adequada e dispositivos previamente registrados no banco de dados.
 
 #### 3.4.3.1. Tópicos MQTT
@@ -1429,26 +1540,30 @@ switch (comando) {
 <div align="center">
 <sub>Quadro 16 - Tópicos MQTT</sub>
 
-| Tópico                           | Finalidade                                           | Exemplo de Uso                              |
-|----------------------------------|-----------------------------------------------------|---------------------------------------------|
-| `instituto/cadastro/biometrico/#`| Cadastro de usuários por biometria.                 | Registro de novos usuários.                 |
-| `instituto/acesso/biométrico/#`  | Autenticação biométrica para acesso.                | Entrada autorizada ou negada.               |
-| `instituto/acesso/rfid/#`        | Autenticação por cartões RFID.                      | Entrada autorizada ou negada.               |
-| `instituto/cadastro/rfid/#`      | Registro de novos cartões RFID.                     | Cadastro de novos cartões.                  |
-| `instituto/remocao/biometrico`   | Remoção de dados biométricos do banco de dados.     | Exclusão de usuários.                       |
+| Tópico                            | Finalidade                                      | Exemplo de Uso                |
+| --------------------------------- | ----------------------------------------------- | ----------------------------- |
+| `instituto/cadastro/biometrico/#` | Cadastro de usuários por biometria.             | Registro de novos usuários.   |
+| `instituto/acesso/biométrico/#`   | Autenticação biométrica para acesso.            | Entrada autorizada ou negada. |
+| `instituto/acesso/rfid/#`         | Autenticação por cartões RFID.                  | Entrada autorizada ou negada. |
+| `instituto/cadastro/rfid/#`       | Registro de novos cartões RFID.                 | Cadastro de novos cartões.    |
+| `instituto/remocao/biometrico`    | Remoção de dados biométricos do banco de dados. | Exclusão de usuários.         |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
 
 #### 1. `instituto/cadastro/biometrico/#`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para o registro de novos usuários no sistema utilizando sensores biométricos. Ele permite que os dispositivos responsáveis pelo cadastro enviem os dados biométricos ao broker, que os armazena e atualiza o banco de dados central.
 
 ##### Situações de Uso:
-A. **Cadastro de Aluno ou Colaborador**  
-   - **Configuração do Ambiente:** Dispositivo ESP32 com sensor biométrico configurado.  
-   - **Ação do Usuário:** Posicionar o dedo no sensor biométrico.  
-   - **Resposta Esperada:** O sistema registra os dados biométricos, publica no broker MQTT e exibe confirmação no display LCD.
+
+A. **Cadastro de Aluno ou Colaborador**
+
+- **Configuração do Ambiente:** Dispositivo ESP32 com sensor biométrico configurado.
+- **Ação do Usuário:** Posicionar o dedo no sensor biométrico.
+- **Resposta Esperada:** O sistema registra os dados biométricos, publica no broker MQTT e exibe confirmação no display LCD.
 
    <br>
 
@@ -1464,9 +1579,10 @@ A. **Cadastro de Aluno ou Colaborador**
 
 <br>
 
-B. **Falha no Cadastro Biométrico**  
-   - **Causa:** Impressão digital mal posicionada ou sensor desconectado.  
-   - **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
+B. **Falha no Cadastro Biométrico**
+
+- **Causa:** Impressão digital mal posicionada ou sensor desconectado.
+- **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
 
 <br>
 
@@ -1482,16 +1598,19 @@ B. **Falha no Cadastro Biométrico**
 
 <br>
 
---- 
+---
 
 #### 2. `instituto/acesso/biométrico/#`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico trata da autenticação de usuários por biometria para liberar o acesso a espaços do Instituto. Ele também registra logs de autenticação com detalhes como data, hora e status (permitido ou negado).
 
 ##### Situações de Uso:
-A. **Acesso Permitido**  
-   - **Configuração do Ambiente:** Sensor biométrico conectado ao ESP32 na entrada do espaço.  
-   - **Ação do Usuário:** Autenticar impressão digital.  
-   - **Resposta Esperada:** Acesso liberado, mensagem publicada no tópico e status exibido no LCD.
+
+A. **Acesso Permitido**
+
+- **Configuração do Ambiente:** Sensor biométrico conectado ao ESP32 na entrada do espaço.
+- **Ação do Usuário:** Autenticar impressão digital.
+- **Resposta Esperada:** Acesso liberado, mensagem publicada no tópico e status exibido no LCD.
 
 <br>
 
@@ -1507,9 +1626,10 @@ A. **Acesso Permitido**
 
 <br>
 
-B. **Acesso Negado**  
-   - **Causa:** Impressão digital não cadastrada ou fora do horário permitido.  
-   - **Resposta do Sistema:** Registro de tentativa falha no tópico e alerta no LCD.
+B. **Acesso Negado**
+
+- **Causa:** Impressão digital não cadastrada ou fora do horário permitido.
+- **Resposta do Sistema:** Registro de tentativa falha no tópico e alerta no LCD.
 
 <br>
 
@@ -1528,13 +1648,16 @@ B. **Acesso Negado**
 ---
 
 #### 3. `instituto/acesso/rfid/#`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para autenticação e acesso por meio de cartões RFID. Cada cartão contém um código único que é validado pelo sistema para permitir ou negar o acesso.
 
 ##### Situações de Uso:
-A. **Acesso por RFID**  
-   - **Configuração do Ambiente:** Leitor RFID conectado ao ESP32.  
-   - **Ação do Usuário:** Apresentar o cartão RFID ao leitor.  
-   - **Resposta Esperada:** Acesso liberado e log enviado ao broker.
+
+A. **Acesso por RFID**
+
+- **Configuração do Ambiente:** Leitor RFID conectado ao ESP32.
+- **Ação do Usuário:** Apresentar o cartão RFID ao leitor.
+- **Resposta Esperada:** Acesso liberado e log enviado ao broker.
 
 <br>
 
@@ -1550,9 +1673,10 @@ A. **Acesso por RFID**
 
 <br>
 
-B. **Cartão Inválido**  
-   - **Causa:** Código RFID não registrado.  
-   - **Resposta do Sistema:** Acesso negado e alerta no LCD.
+B. **Cartão Inválido**
+
+- **Causa:** Código RFID não registrado.
+- **Resposta do Sistema:** Acesso negado e alerta no LCD.
 
 <br>
 
@@ -1571,13 +1695,16 @@ B. **Cartão Inválido**
 ---
 
 #### 4. `instituto/cadastro/rfid/#`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico permite o registro de novos cartões RFID no sistema. O processo envolve a leitura do código do cartão e sua associação com o banco de dados central.
 
 ##### Situações de Uso:
-A. **Cadastro de Novo Cartão RFID**  
-   - **Configuração do Ambiente:** Leitor RFID configurado com ESP32.  
-   - **Ação do Usuário:** Aproximar o novo cartão RFID ao leitor.  
-   - **Resposta Esperada:** Código registrado com sucesso no sistema, mensagem publicada no tópico e confirmação no LCD.
+
+A. **Cadastro de Novo Cartão RFID**
+
+- **Configuração do Ambiente:** Leitor RFID configurado com ESP32.
+- **Ação do Usuário:** Aproximar o novo cartão RFID ao leitor.
+- **Resposta Esperada:** Código registrado com sucesso no sistema, mensagem publicada no tópico e confirmação no LCD.
 
 <br>
 
@@ -1593,9 +1720,10 @@ A. **Cadastro de Novo Cartão RFID**
 
 <br>
 
-B. **Falha no Registro do Cartão**  
-   - **Causa:** Conexão falha ou cartão já registrado.  
-   - **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
+B. **Falha no Registro do Cartão**
+
+- **Causa:** Conexão falha ou cartão já registrado.
+- **Resposta do Sistema:** Mensagem de erro publicada no tópico e exibida no LCD.
 
 <br>
 
@@ -1614,13 +1742,16 @@ B. **Falha no Registro do Cartão**
 ---
 
 #### 5. `instituto/remocao/biometrico`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este tópico é utilizado para remover registros biométricos de usuários do banco de dados. Ele permite a exclusão de dados quando um usuário não necessita mais de acesso.
 
 ##### Situações de Uso:
-A. **Remoção de Usuário**  
-   - **Configuração do Ambiente:** Interface de administração conectada ao broker MQTT.  
-   - **Ação do Usuário:** Enviar comando de remoção com identificação do usuário.  
-   - **Resposta Esperada:** Dados biométricos removidos com sucesso e confirmação publicada no tópico.
+
+A. **Remoção de Usuário**
+
+- **Configuração do Ambiente:** Interface de administração conectada ao broker MQTT.
+- **Ação do Usuário:** Enviar comando de remoção com identificação do usuário.
+- **Resposta Esperada:** Dados biométricos removidos com sucesso e confirmação publicada no tópico.
 
 <br>
 
@@ -1636,9 +1767,10 @@ A. **Remoção de Usuário**
 
 <br>
 
-B. **Erro na Remoção**  
-   - **Causa:** Usuário não encontrado no banco de dados.  
-   - **Resposta do Sistema:** Alerta publicado no tópico e registrado no log de erros.
+B. **Erro na Remoção**
+
+- **Causa:** Usuário não encontrado no banco de dados.
+- **Resposta do Sistema:** Alerta publicado no tópico e registrado no log de erros.
 
 <br>
 
@@ -1659,9 +1791,11 @@ B. **Erro na Remoção**
 &nbsp;&nbsp;&nbsp;&nbsp;Os códigos apresentados implementam métodos para publicação de mensagens em um sistema de controle de acesso e frequência utilizando o protocolo MQTT. Os métodos estão inseridos em uma classe chamada `MQTTManager` e cada um deles desempenha uma função específica relacionada à publicação de mensagens para diferentes tópicos. Para acessar todo o código fonte referente aos métodos MQTT, [clique aqui](../src/firmware/conexao_mqtt/biblioteca_mqtt/MqttManager.cpp). Abaixo segue a descrição detalhada de cada função:
 
 #### 1. `publicarAcesso`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este método é responsável por publicar informações sobre tentativas de acesso no sistema. Ele envia mensagens para o tópico relacionado a acessos, indicando se o acesso foi permitido ou negado.
 
 **Funcionamento:**
+
 - Verifica se o dispositivo está conectado ao Wi-Fi e ao cliente MQTT.
 - Cria uma mensagem JSON contendo:
   - Tipo de acesso (ex.: "biométrico" ou "RFID").
@@ -1679,12 +1813,12 @@ void MQTTManager::publicarAcesso(const char* tipo, int id, const char* status) {
         doc["tipo"] = tipo;
         doc["id"] = id;
         doc["status"] = status;
-        
+
         char jsonBuffer[200];
         serializeJson(doc, jsonBuffer);
-        
+
         String topic = String("instituto/acesso/") + tipo + "/" + String(id);
-        
+
         if (client.publish(topic.c_str(), jsonBuffer)) {
             Serial.print("[ACESSO] Publicado em: ");
             Serial.println(topic);
@@ -1696,9 +1830,11 @@ void MQTTManager::publicarAcesso(const char* tipo, int id, const char* status) {
 ```
 
 #### 2. `publicarCadastro`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Este método gerencia a publicação de mensagens relacionadas ao cadastro de novos usuários ou dispositivos no sistema.
 
 **Funcionamento:**
+
 - Verifica a conexão com o Wi-Fi e o cliente MQTT.
 - Cria uma mensagem JSON com as seguintes informações:
   - Tipo de cadastro (ex.: "biométrico" ou "RFID").
@@ -1708,7 +1844,7 @@ void MQTTManager::publicarAcesso(const char* tipo, int id, const char* status) {
 - Publica a mensagem no tópico apropriado (`instituto/cadastro/{tipo}/{id}`).
 - Registra no console se a publicação foi bem-sucedida ou falhou.
 
-``` cpp
+```cpp
 // Métodos de publicarCadastro e publicarRemocao seguem o mesmo padrão
 void MQTTManager::publicarCadastro(const char* tipo, int id, const char* status) {
     if (client.connected() && WiFi.isConnected()) {
@@ -1722,7 +1858,7 @@ void MQTTManager::publicarCadastro(const char* tipo, int id, const char* status)
         serializeJson(doc, jsonBuffer);
 
         String topic = String("instituto/cadastro/") + tipo + "/" + String(id);
-        
+
         if (client.publish(topic.c_str(), jsonBuffer)) {
             Serial.print("[CADASTRO] Publicado em: ");
             Serial.println(topic);
@@ -1734,9 +1870,11 @@ void MQTTManager::publicarCadastro(const char* tipo, int id, const char* status)
 ```
 
 #### 3. `publicarRemocao`
+
 &nbsp;&nbsp;&nbsp;&nbsp;Esta função publica mensagens relacionadas à remoção de usuários ou dispositivos do sistema.
 
 **Funcionamento:**
+
 - Verifica a conexão do dispositivo com o Wi-Fi e o cliente MQTT.
 - Cria um objeto JSON contendo:
   - Tipo de remoção (ex.: "biométrico" ou "RFID").
@@ -1758,7 +1896,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
         serializeJson(doc, jsonBuffer);
 
         String topic = String("instituto/remocao/") + tipo + "/" + String(id);
-        
+
         if (client.publish(topic.c_str(), jsonBuffer)) {
             Serial.print("[REMOCAO] Publicado em: ");
             Serial.println(topic);
@@ -1766,7 +1904,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
             Serial.println("[REMOCAO] Falha ao publicar");
         }
     }
-} 
+}
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos definidos acima organizam as operações do sistema, permitindo um fluxo eficiente e rastreável de informações entre os dispositivos e o broker MQTT. A implementação segue as melhores práticas para garantir confiabilidade, segurança e escalabilidade no sistema de controle de acesso do Instituto Apontar.
@@ -1775,20 +1913,21 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os **casos de uso** descritos abrangem cenários práticos de interação do usuário com o sistema, incluindo autenticação biométrica, acesso via RFID e comandos administrativos. Cada caso foi validado com testes que simulam tanto condições ideais (cenários de sucesso) quanto situações adversas (cenários de falha). Esses testes fornecem uma base sólida para garantir que o sistema funcione conforme esperado, mesmo em situações de erro ou interrupções.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os testes dos casos de uso abrangeram cenários de sucesso e falha descritos acima. Cada teste foi validado com logs publicados no broker MQTT e exibição de mensagens em tempo real no LCD.  
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes dos casos de uso abrangeram cenários de sucesso e falha descritos acima. Cada teste foi validado com logs publicados no broker MQTT e exibição de mensagens em tempo real no LCD.
 
 <div align="center">
 <sub>Quadro 17 - Casos de uso</sub>
 
-| **#** | **Título**                   | **Cenário de Sucesso**                                                                                           | **Cenário de Falha**                                                                                                      |
-|-------|------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| 01    | Cadastro Biométrico          | 1. Usuário posiciona o dedo no sensor biométrico.<br>2. Sistema registra dados e confirma no LCD: "Cadastro Concluído". | Impressão digital não reconhecida ou sensor desconectado.<br>Mensagem no LCD: "Erro no Cadastro".                        |
-| 02    | Autenticação por Biometria   | 1. Usuário autentica a impressão digital.<br>2. Sistema valida e exibe no LCD: "Acesso Permitido".                | Impressão digital não cadastrada ou fora do horário permitido.<br>Mensagem no LCD: "Acesso Negado".                     |
-| 03    | Autenticação por RFID        | 1. Usuário apresenta o cartão RFID ao leitor.<br>2. Sistema valida o código e confirma no LCD: "Acesso Liberado". | Cartão inválido ou não registrado.<br>Mensagem no LCD: "Cartão Inválido".                                                |
-| 04    | Remoção de Dados Biométricos | 1. Administrador envia comando de remoção via MQTT.<br>2. Dados são removidos e confirmação é enviada ao broker.  | Registro inexistente no banco de dados.<br>Mensagem de erro registrada no broker.                                        |
-| 05    | Falhas de Comunicação        | Sistema tenta reconexão automática ao detectar queda de Wi-Fi.<br>Reconexão bem-sucedida sem impacto funcional.  | Reconexão falha.<br>Mensagem no LCD: "Erro de Conexão". Tentativas armazenadas localmente para envio posterior ao broker. |
+| **#** | **Título**                   | **Cenário de Sucesso**                                                                                                  | **Cenário de Falha**                                                                                                      |
+| ----- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 01    | Cadastro Biométrico          | 1. Usuário posiciona o dedo no sensor biométrico.<br>2. Sistema registra dados e confirma no LCD: "Cadastro Concluído". | Impressão digital não reconhecida ou sensor desconectado.<br>Mensagem no LCD: "Erro no Cadastro".                         |
+| 02    | Autenticação por Biometria   | 1. Usuário autentica a impressão digital.<br>2. Sistema valida e exibe no LCD: "Acesso Permitido".                      | Impressão digital não cadastrada ou fora do horário permitido.<br>Mensagem no LCD: "Acesso Negado".                       |
+| 03    | Autenticação por RFID        | 1. Usuário apresenta o cartão RFID ao leitor.<br>2. Sistema valida o código e confirma no LCD: "Acesso Liberado".       | Cartão inválido ou não registrado.<br>Mensagem no LCD: "Cartão Inválido".                                                 |
+| 04    | Remoção de Dados Biométricos | 1. Administrador envia comando de remoção via MQTT.<br>2. Dados são removidos e confirmação é enviada ao broker.        | Registro inexistente no banco de dados.<br>Mensagem de erro registrada no broker.                                         |
+| 05    | Falhas de Comunicação        | Sistema tenta reconexão automática ao detectar queda de Wi-Fi.<br>Reconexão bem-sucedida sem impacto funcional.         | Reconexão falha.<br>Mensagem no LCD: "Erro de Conexão". Tentativas armazenadas localmente para envio posterior ao broker. |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
 
@@ -1799,20 +1938,21 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <div align="center">
 <sub>Quadro 18 - Situações de uso</sub>
 
-| **#** | **Configuração do ambiente**                                                                                                   | **Ação do usuário**                                                       | **Resposta esperada do sistema**                                                                                                                                  |
-|-------|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 01    | ESP32 conectado ao sensor biométrico, broker MQTT configurado e LCD via I2C.                                                  | Usuário posiciona o dedo no sensor biométrico para cadastro.              | Dados biométricos registrados, mensagem "Cadastro Concluído" exibida no LCD e confirmação enviada ao broker MQTT.                                                |
-| 02    | Sensor biométrico configurado e banco de dados atualizado com registros válidos.                                              | Usuário autentica impressão digital para acessar uma sala.                | Acesso liberado, log publicado no broker MQTT com data/hora e mensagem "Acesso Permitido" exibida no LCD.                                                        |
-| 03    | Leitor RFID conectado ao ESP32 e banco de dados com códigos RFID válidos.                                                     | Usuário apresenta o cartão RFID ao leitor para acesso.                    | Código validado, mensagem "Acesso Liberado" no LCD e log enviado ao broker MQTT.                                                                                 |
-| 04    | Leitor RFID conectado ao ESP32 com cartão não registrado.                                                                     | Usuário tenta acessar com um cartão inválido.                             | Acesso negado, mensagem "Cartão Inválido" exibida no LCD e tentativa de acesso registrada no broker MQTT.                                                         |
-| 05    | Broker MQTT configurado com interface administrativa para comandos de remoção.                                               | Administrador envia comando para remover registro biométrico de um usuário. | Dados removidos com sucesso do banco de dados, log registrado no broker e mensagem "Remoção Concluída" exibida no LCD.                                           |
-| 06    | Sensor biométrico configurado, mas com problema de conexão (simulado para teste).                                             | Usuário tenta cadastrar impressão digital.                                | Mensagem "Erro no Cadastro" exibida no LCD e log de erro enviado ao broker MQTT.                                                                                 |
-| 07    | Conexão Wi-Fi instável simulada durante operação do ESP32.                                                                    | Usuário tenta autenticar acesso.                                          | Sistema tenta reconexão automática. Se persistir, mensagem "Erro de Conexão" exibida no LCD e alerta enviado ao broker MQTT.                                       |
-| 08    | Ambiente configurado para integração com Google Sheets, com planilha de logs criada e acessível.                              | Usuário realiza autenticação biométrica.                                  | Log de entrada registrado na planilha Google Sheets, incluindo nome, data, hora e status (permitido/negado).                                                     |
-| 09    | Leitor RFID configurado com ESP32 para associar novos cartões.                                                                | Administrador aproxima um novo cartão para cadastro.                      | Código registrado no banco de dados, mensagem "Cartão Cadastrado" exibida no LCD e log de cadastro enviado ao broker MQTT.                                        |
-| 10    | ESP32 configurado com LCD e conexão MQTT ativa, mas com broker offline (simulado para teste).                                 | Usuário tenta acessar por biometria.                                      | Mensagem "Erro de Conexão com Servidor" exibida no LCD. A tentativa de acesso é armazenada localmente para envio ao broker quando a conexão for restabelecida.     |
+| **#** | **Configuração do ambiente**                                                                     | **Ação do usuário**                                                         | **Resposta esperada do sistema**                                                                                                                               |
+| ----- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01    | ESP32 conectado ao sensor biométrico, broker MQTT configurado e LCD via I2C.                     | Usuário posiciona o dedo no sensor biométrico para cadastro.                | Dados biométricos registrados, mensagem "Cadastro Concluído" exibida no LCD e confirmação enviada ao broker MQTT.                                              |
+| 02    | Sensor biométrico configurado e banco de dados atualizado com registros válidos.                 | Usuário autentica impressão digital para acessar uma sala.                  | Acesso liberado, log publicado no broker MQTT com data/hora e mensagem "Acesso Permitido" exibida no LCD.                                                      |
+| 03    | Leitor RFID conectado ao ESP32 e banco de dados com códigos RFID válidos.                        | Usuário apresenta o cartão RFID ao leitor para acesso.                      | Código validado, mensagem "Acesso Liberado" no LCD e log enviado ao broker MQTT.                                                                               |
+| 04    | Leitor RFID conectado ao ESP32 com cartão não registrado.                                        | Usuário tenta acessar com um cartão inválido.                               | Acesso negado, mensagem "Cartão Inválido" exibida no LCD e tentativa de acesso registrada no broker MQTT.                                                      |
+| 05    | Broker MQTT configurado com interface administrativa para comandos de remoção.                   | Administrador envia comando para remover registro biométrico de um usuário. | Dados removidos com sucesso do banco de dados, log registrado no broker e mensagem "Remoção Concluída" exibida no LCD.                                         |
+| 06    | Sensor biométrico configurado, mas com problema de conexão (simulado para teste).                | Usuário tenta cadastrar impressão digital.                                  | Mensagem "Erro no Cadastro" exibida no LCD e log de erro enviado ao broker MQTT.                                                                               |
+| 07    | Conexão Wi-Fi instável simulada durante operação do ESP32.                                       | Usuário tenta autenticar acesso.                                            | Sistema tenta reconexão automática. Se persistir, mensagem "Erro de Conexão" exibida no LCD e alerta enviado ao broker MQTT.                                   |
+| 08    | Ambiente configurado para integração com Google Sheets, com planilha de logs criada e acessível. | Usuário realiza autenticação biométrica.                                    | Log de entrada registrado na planilha Google Sheets, incluindo nome, data, hora e status (permitido/negado).                                                   |
+| 09    | Leitor RFID configurado com ESP32 para associar novos cartões.                                   | Administrador aproxima um novo cartão para cadastro.                        | Código registrado no banco de dados, mensagem "Cartão Cadastrado" exibida no LCD e log de cadastro enviado ao broker MQTT.                                     |
+| 10    | ESP32 configurado com LCD e conexão MQTT ativa, mas com broker offline (simulado para teste).    | Usuário tenta acessar por biometria.                                        | Mensagem "Erro de Conexão com Servidor" exibida no LCD. A tentativa de acesso é armazenada localmente para envio ao broker quando a conexão for restabelecida. |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
 </div>
 <br>
 
@@ -1888,4 +2028,3 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 [27] MARCELO, T. RM-ODP - Reference Model for Open Distributed Processing. Disponível em: [https://www.youtube.com/watch?v=zZwth0YGlIg](https://www.youtube.com/watch?v=zZwth0YGlIg).
 
 [28] PRIETO-DIAZ, R. et al. The ODP Book - Chapter 1. Disponível em: [https://theodpbook.lcc.uma.es/docs/Chapter1.pdf](https://theodpbook.lcc.uma.es/docs/Chapter1.pdf).
-
