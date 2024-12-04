@@ -861,7 +861,7 @@ _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui
 \_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
 <div align="center">
 <sub>Figura 16 - Arquitetura da solução</sub>
-<img src="../assets/secao_3/arquitetura/ArquiteturaDoProtótipo.png" width="100%">
+<img src="../assets/secao_3/arquitetura/ArquiteturaDoPrototipo.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
