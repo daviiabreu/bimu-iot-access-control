@@ -1792,6 +1792,98 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 </div>
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Clique nos links para visualizar o funcionamento do [Cadastro](https://youtu.be/ijoTepKAJh4) e o funcionamento da [verificação](https://youtu.be/ziR796cxEWE). Abaixo encontra-se os testes realizados de acordo com o quadro acima:
+
+<br>
+
+<div align="center">
+<sub>Figura 40 - Aguardando digital uso do LCD</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/aguardando.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso 0:** Esperando a entrada do dedo no leitor digital ou encostar o cartão RFID.
+
+<br>
+
+<div align="center">
+<sub>Figura 41 - Cadastrando a digital</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/cadastro_encontrada.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso 1:** Esperando a entrada do dedo no leitor digital ou encostar o cartão RFID.
+
+<br>
+
+<div align="center">
+<sub>Figura 41 - Digital Encontrada</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/encontrada.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+**Caso 1:** Esperando a entrada do dedo no leitor digital ou encostar o cartão RFID.
+
+<br>
+
+<div align="center">
+<sub>Figura 40 - Digital não encontrada</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/nao_encontrada.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+<sub>Figura 40 - Rfid entrada</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/rfid_encontrada.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+<sub>Figura 40 - Mensagens no Broker HiveMQ WebSocket</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/mqtt/biometria/mqtt.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
 #### 3.4.3.2. Situações de uso
 
 &nbsp;&nbsp;&nbsp;&nbsp;As **situações de uso** detalham a configuração do ambiente, a interação do usuário e as respostas esperadas do sistema em contextos operacionais. Elas expandem os casos de uso, abordando um espectro mais amplo de funcionalidades e cenários, incluindo problemas de conexão e integração com ferramentas externas, como Google Sheets. Essa conexão entre os dois tópicos reflete a robustez do sistema, que foi projetado para ser resiliente e fornecer feedback claro aos usuários.
