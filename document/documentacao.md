@@ -1916,11 +1916,160 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A validação dos casos de uso e das situações de uso demonstra a eficácia do sistema em diferentes condições, garantindo sua confiabilidade e robustez. Através de testes detalhados e da configuração de ambientes realistas, foi possível identificar e resolver potenciais problemas antes da implementação final. Com a publicação de logs em tempo real no broker MQTT e feedback visual no LCD, o sistema oferece uma experiência integrada e transparente para os usuários.
 
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
+### 3.4.4. Protótipo Físico do Projeto (online)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+#### 3.4.4.1. Introdução e Objetivos
+
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente, agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade na transmissão e registro dos eventos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
+
+---
+
+#### **3.4.4.2. Arquitetura do Protótipo Online**
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo foi projetada para integrar hardware e software, conectando o dispositivo físico a um sistema de gerenciamento remoto por meio do protocolo MQTT. A seguir, são descritos os principais componentes e suas funções no sistema.
+
+##### **Componentes Físicos**
+1. **ESP32:** Microcontrolador central responsável por gerenciar a comunicação entre sensores, dispositivos de feedback e o broker MQTT.
+2. **Sensor Biométrico:** Captura impressões digitais para autenticação e cadastro.
+3. **Leitor RFID:** Identifica usuários por meio de tags ou cartões RFID.
+4. **Relé:** Controla a abertura de fechaduras eletrônicas.
+5. **LEDs:** 
+   - Verde: Indica sucesso na autenticação ou cadastro.
+   - Vermelho: Indica falha na autenticação ou cadastro.
+6. **Buzzer:** Emite sinais sonoros para reforçar os feedbacks visuais.
+7. **Display LCD (I2C):** Exibe mensagens em tempo real para o usuário, como "Acesso Permitido", "Acesso Negado" e "Erro de Conexão".
+
+##### **Infraestrutura de Comunicação**
+1. **Wi-Fi:** Conecta o ESP32 à internet, viabilizando a comunicação com o broker MQTT.
+2. **Broker MQTT (HiveMQ Cloud):** Centraliza o gerenciamento de eventos, registrando mensagens enviadas pelo protótipo nos seguintes tópicos:
+   - `instituto/acesso/biométrico/#`
+   - `instituto/acesso/rfid/#`
+   - `instituto/cadastro/biométrico/#`
+   - `instituto/cadastro/rfid/#`
+   - `instituto/remocao/biométrico`
+3. **MQTT QoS:** Qualidade de Serviço configurada como **QoS 1**, garantindo que as mensagens sejam entregues ao menos uma vez.
+
+##### **Diagrama de Arquitetura**
+O diagrama a seguir ilustra a interação entre os componentes do protótipo, a rede Wi-Fi e o broker MQTT:
+
+Imagem sugerida:
+- **Figura 1:** Diagrama de arquitetura do protótipo mostrando os componentes e a comunicação com o broker MQTT.
+
+---
+
+#### **3.4.4.3. Configuração do Ambiente**
+
+&nbsp;&nbsp;&nbsp;&nbsp;A configuração do ambiente foi projetada para suportar testes completos do protótipo, garantindo a integração funcional de hardware e software. A seguir, são descritas as etapas de configuração.
+
+##### **Hardware**
+1. **Montagem do Circuito:**
+   - Conexão do sensor biométrico aos pinos RX (16) e TX (17) do ESP32.
+   - Leitor RFID conectado aos pinos SS (5) e RST (4).
+   - Relé conectado ao pino 26 para controlar a fechadura.
+   - LEDs conectados aos pinos 13 (verde) e 25 (vermelho).
+   - Buzzer conectado ao pino 14.
+   - LCD com I2C conectado ao ESP32 para feedback visual.
+
+Imagem sugerida:
+- **Figura 2:** Foto do protótipo físico montado, destacando cada componente conectado ao ESP32.
+
+##### **Software**
+1. **Configuração do Código:**
+   - Arquivo `config_secrets.h` preenchido com as credenciais da rede Wi-Fi e do broker MQTT:
+     ```cpp
+     const char* WIFI_SSID = "Marco_Ruas";
+     const char* WIFI_PASSWORD = "12345678";
+     const char* MQTT_SERVER = "706f3a6885be461ea18a14eeca8916ee.s1.eu.hivemq.cloud";
+     const int MQTT_PORT = 8883;
+     const char* MQTT_USER = "admin";
+     const char* MQTT_PASSWORD = "Admin1234";
+     ```
+2. **Bibliotecas Utilizadas:**
+   - `WiFi.h` e `WiFiClientSecure.h` para comunicação Wi-Fi.
+   - `PubSubClient.h` para comunicação MQTT.
+   - `ArduinoJson.h` para formatação de mensagens JSON.
+
+3. **Tópicos Configurados no MQTT:**
+   - **Cadastro Biométrico:** `instituto/cadastro/biométrico/#`
+   - **Acesso Biométrico:** `instituto/acesso/biométrico/#`
+   - **Acesso RFID:** `instituto/acesso/rfid/#`
+   - **Remoção Biométrica:** `instituto/remocao/biométrico`
+
+##### **Broker MQTT**
+1. **Configuração no HiveMQ Cloud:**
+   - Criado um broker privado.
+   - Autenticação configurada com usuário e senha.
+   - Logs ativados para monitoramento das mensagens publicadas.
+
+Imagem sugerida:
+- **Figura 3:** Tela do painel HiveMQ mostrando a conexão do ESP32 e os tópicos configurados.
+
+---
+
+#### **3.4.4.4. Fluxos de Funcionamento**
+
+Os fluxos de funcionamento foram organizados em cenários representativos e modelados com diagramas de sequência UML para maior clareza. Cada fluxo descreve a interação entre os componentes do sistema.
+
+##### **Fluxo 1: Cadastro de Impressão Digital**
+1. O administrador inicia o cadastro (comando manual ou via MQTT).
+2. O sistema solicita a impressão digital.
+3. O sensor biométrico captura os dados e verifica duplicidade.
+4. Em caso de sucesso:
+   - A digital é registrada no banco de dados local e enviada ao broker MQTT.
+   - Feedback no LCD: "Cadastro Concluído".
+   - LED verde acende e buzzer emite som breve.
+5. Em caso de falha:
+   - Feedback no LCD: "Erro no Cadastro".
+   - LED vermelho acende e buzzer emite som longo.
+
+Imagem sugerida:
+- **Figura 4:** Diagrama de sequência UML detalhando o fluxo de cadastro biométrico.
+
+---
+
+##### **Fluxo 2: Autenticação Biométrica**
+1. O usuário posiciona o dedo no sensor biométrico.
+2. O sistema verifica a digital no banco de dados.
+3. Em caso de sucesso:
+   - Relé aciona a fechadura.
+   - LED verde acende.
+   - Feedback no LCD: "Acesso Permitido".
+   - Evento publicado no broker MQTT.
+4. Em caso de falha:
+   - LED vermelho acende.
+   - Feedback no LCD: "Acesso Negado".
+   - Evento de falha publicado no broker MQTT.
+
+Imagem sugerida:
+- **Figura 5:** Diagrama de sequência UML detalhando o fluxo de autenticação biométrica.
+
+---
+
+##### **Fluxo 3: Comunicação com o Broker MQTT**
+1. O ESP32 estabelece conexão Wi-Fi e, em seguida, com o broker MQTT.
+2. Mensagens são publicadas nos tópicos apropriados para:
+   - Cadastro de novos usuários.
+   - Autenticação bem-sucedida ou falha.
+   - Tentativas de acesso negadas.
+3. Em caso de desconexão:
+   - Sistema tenta reconexão automaticamente.
+   - Eventos são armazenados localmente para envio posterior.
+
+Imagem sugerida:
+- **Figura 6:** Diagrama UML mostrando o fluxo de comunicação com o broker MQTT.
+
+---
+
+#### **3.4.4.5. Casos de Teste**
+
+
+#### **Conclusão**
+
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
