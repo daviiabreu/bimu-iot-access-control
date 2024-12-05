@@ -1943,39 +1943,26 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;O projeto desenvolvido para atender ao Instituto Apontar utiliza tecnologias como sensores biométricos, leitores RFID, comunicação MQTT e feedback visual e sonoro. Durante a concepção do protótipo, foi decidido não incluir botões físicos e sensores analógicos. Essa escolha foi fundamentada nos requisitos funcionais e nas necessidades específicas da aplicação, conforme documentado.
 
-#### **1. Ausência de Botões**
-
-##### **1.1. Automação Completa do Processo**
+###### **3.4.4.3. Automação Completa do Processo**
 &nbsp;&nbsp;&nbsp;&nbsp;O sistema foi projetado para operar de forma completamente automatizada, dispensando a necessidade de botões físicos para iniciar processos como autenticação ou cadastro. A autenticação biométrica e a leitura de RFID são ativadas automaticamente quando o usuário interage com os respectivos sensores. Essa abordagem simplifica a experiência do usuário, eliminando etapas manuais e tornando o sistema mais intuitivo.
 
-##### **1.2. Conformidade com os Requisitos do Parceiro**
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto Apontar não especificou a necessidade de botões físicos no sistema. O foco principal está na validação segura de acessos e no registro de ponto, o que é garantido pelos sensores digitais utilizados. Dessa forma, a inclusão de botões seria redundante e não atenderia a nenhuma necessidade prática identificada na análise de requisitos.
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, o Instituto Apontar não especificou a necessidade de botões físicos no sistema. O foco principal está na validação segura de acessos e no registro de ponto, o que é garantido pelos sensores digitais utilizados. Dessa forma, a inclusão de botões seria redundante e não atenderia a nenhuma necessidade prática identificada na análise de requisitos.
 
-##### **1.3. Redução de Pontos de Falha**
-&nbsp;&nbsp;&nbsp;&nbsp;Botões físicos podem apresentar desgaste com o tempo devido ao uso contínuo. Ao evitar a inclusão desses componentes, o sistema torna-se mais durável e confiável, especialmente em ambientes de uso frequente, como instituições educacionais.
+###### **3.4.4.4. Uso Exclusivo de Sensores Digitais**
 
----
-
-#### **2. Uso Exclusivo de Sensores Digitais**
-
-##### **2.1. Precisão e Robustez**
 &nbsp;&nbsp;&nbsp;&nbsp;Sensores digitais, como o leitor biométrico e o RFID, foram escolhidos por fornecerem respostas precisas e binárias (sim/não). Diferentemente de sensores analógicos, que dependem de leituras contínuas e variáveis, os sensores digitais eliminam ambiguidades de leitura, aumentando a segurança e a confiabilidade do processamento de dados.
 
-##### **2.2. Alinhamento com os Requisitos**
-&nbsp;&nbsp;&nbsp;&nbsp;Sensores analógicos são amplamente utilizados em projetos que necessitam de monitoramento contínuo de variáveis, como temperatura, luz ou umidade. No entanto, o sistema projetado não requer esse tipo de monitoramento, uma vez que a aplicação é voltada exclusivamente para autenticação e registro de ponto. Por isso, a escolha de sensores digitais está perfeitamente alinhada aos requisitos do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, sensores analógicos são amplamente utilizados em projetos que necessitam de monitoramento contínuo de variáveis, como temperatura, luz ou umidade. No entanto, o sistema projetado não requer esse tipo de monitoramento, uma vez que a aplicação é voltada exclusivamente para autenticação e validação de presença. Por isso, a escolha de sensores digitais está perfeitamente alinhada aos requisitos do projeto.
 
-##### **2.3. Integração com a Regra de Negócio**
-&nbsp;&nbsp;&nbsp;&nbsp;A autenticação do sistema depende exclusivamente de processos binários, nos quais o acesso é permitido ou negado com base em validações biométricas ou RFID. Esses processos, por sua natureza, são digitais e não exigem a interpretação de dados analógicos.
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a autenticação do sistema depende exclusivamente de processos binários, nos quais o acesso é permitido ou negado com base em validações biométricas ou RFID. Esses processos, por sua natureza, são digitais e não exigem a interpretação de dados analógicos.
 
----
-
-#### **Conclusão**
-&nbsp;&nbsp;&nbsp;&nbsp;A ausência de botões físicos e sensores analógicos no projeto foi uma decisão fundamentada nos requisitos do Instituto Apontar e na natureza da aplicação. A escolha por sensores digitais, juntamente com a automação completa dos processos, proporciona:
+##### **Conclusão**
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a ausência de botões físicos e sensores analógicos nos componentes físicos do projeto foi uma decisão fundamentada nos requisitos do Instituto Apontar e na natureza da aplicação. A escolha por sensores digitais, juntamente com a automação completa dos processos, proporciona:
 - **Simplicidade na interação do usuário.**
 - **Maior precisão e segurança nos acessos.**
 - **Redução de complexidade e pontos de falha no sistema.**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, o projeto foi otimizado para atender ao propósito desejado, garantindo funcionalidade, eficiência e confiabilidade.
+&nbsp;&nbsp;&nbsp;&nbsp;Assim, o projeto foi otimizado para atender ao propósito desejado, garantindo funcionalidade, eficiência e confiabilidade.
 
 ##### **Infraestrutura de Comunicação**
 1. **Wi-Fi:** Conecta o ESP32 à internet, viabilizando a comunicação com o broker MQTT.
