@@ -1922,11 +1922,9 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente, agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade na transmissão e registro dos eventos.
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade e segurança na transmissão e registro dos eventos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
-
----
 
 #### **3.4.4.2. Arquitetura do Protótipo Online**
 
@@ -1943,6 +1941,42 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 6. **Buzzer:** Emite sinais sonoros para reforçar os feedbacks visuais.
 7. **Display LCD (I2C):** Exibe mensagens em tempo real para o usuário, como "Acesso Permitido", "Acesso Negado" e "Erro de Conexão".
 
+&nbsp;&nbsp;&nbsp;&nbsp;O projeto desenvolvido para atender ao Instituto Apontar utiliza tecnologias como sensores biométricos, leitores RFID, comunicação MQTT e feedback visual e sonoro. Durante a concepção do protótipo, foi decidido não incluir botões físicos e sensores analógicos. Essa escolha foi fundamentada nos requisitos funcionais e nas necessidades específicas da aplicação, conforme documentado.
+
+#### **1. Ausência de Botões**
+
+##### **1.1. Automação Completa do Processo**
+&nbsp;&nbsp;&nbsp;&nbsp;O sistema foi projetado para operar de forma completamente automatizada, dispensando a necessidade de botões físicos para iniciar processos como autenticação ou cadastro. A autenticação biométrica e a leitura de RFID são ativadas automaticamente quando o usuário interage com os respectivos sensores. Essa abordagem simplifica a experiência do usuário, eliminando etapas manuais e tornando o sistema mais intuitivo.
+
+##### **1.2. Conformidade com os Requisitos do Parceiro**
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto Apontar não especificou a necessidade de botões físicos no sistema. O foco principal está na validação segura de acessos e no registro de ponto, o que é garantido pelos sensores digitais utilizados. Dessa forma, a inclusão de botões seria redundante e não atenderia a nenhuma necessidade prática identificada na análise de requisitos.
+
+##### **1.3. Redução de Pontos de Falha**
+&nbsp;&nbsp;&nbsp;&nbsp;Botões físicos podem apresentar desgaste com o tempo devido ao uso contínuo. Ao evitar a inclusão desses componentes, o sistema torna-se mais durável e confiável, especialmente em ambientes de uso frequente, como instituições educacionais.
+
+---
+
+#### **2. Uso Exclusivo de Sensores Digitais**
+
+##### **2.1. Precisão e Robustez**
+&nbsp;&nbsp;&nbsp;&nbsp;Sensores digitais, como o leitor biométrico e o RFID, foram escolhidos por fornecerem respostas precisas e binárias (sim/não). Diferentemente de sensores analógicos, que dependem de leituras contínuas e variáveis, os sensores digitais eliminam ambiguidades de leitura, aumentando a segurança e a confiabilidade do processamento de dados.
+
+##### **2.2. Alinhamento com os Requisitos**
+&nbsp;&nbsp;&nbsp;&nbsp;Sensores analógicos são amplamente utilizados em projetos que necessitam de monitoramento contínuo de variáveis, como temperatura, luz ou umidade. No entanto, o sistema projetado não requer esse tipo de monitoramento, uma vez que a aplicação é voltada exclusivamente para autenticação e registro de ponto. Por isso, a escolha de sensores digitais está perfeitamente alinhada aos requisitos do projeto.
+
+##### **2.3. Integração com a Regra de Negócio**
+&nbsp;&nbsp;&nbsp;&nbsp;A autenticação do sistema depende exclusivamente de processos binários, nos quais o acesso é permitido ou negado com base em validações biométricas ou RFID. Esses processos, por sua natureza, são digitais e não exigem a interpretação de dados analógicos.
+
+---
+
+#### **Conclusão**
+&nbsp;&nbsp;&nbsp;&nbsp;A ausência de botões físicos e sensores analógicos no projeto foi uma decisão fundamentada nos requisitos do Instituto Apontar e na natureza da aplicação. A escolha por sensores digitais, juntamente com a automação completa dos processos, proporciona:
+- **Simplicidade na interação do usuário.**
+- **Maior precisão e segurança nos acessos.**
+- **Redução de complexidade e pontos de falha no sistema.**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, o projeto foi otimizado para atender ao propósito desejado, garantindo funcionalidade, eficiência e confiabilidade.
+
 ##### **Infraestrutura de Comunicação**
 1. **Wi-Fi:** Conecta o ESP32 à internet, viabilizando a comunicação com o broker MQTT.
 2. **Broker MQTT (HiveMQ Cloud):** Centraliza o gerenciamento de eventos, registrando mensagens enviadas pelo protótipo nos seguintes tópicos:
@@ -1952,14 +1986,6 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
    - `instituto/cadastro/rfid/#`
    - `instituto/remocao/biométrico`
 3. **MQTT QoS:** Qualidade de Serviço configurada como **QoS 1**, garantindo que as mensagens sejam entregues ao menos uma vez.
-
-##### **Diagrama de Arquitetura**
-O diagrama a seguir ilustra a interação entre os componentes do protótipo, a rede Wi-Fi e o broker MQTT:
-
-Imagem sugerida:
-- **Figura 1:** Diagrama de arquitetura do protótipo mostrando os componentes e a comunicação com o broker MQTT.
-
----
 
 #### **3.4.4.3. Configuração do Ambiente**
 
@@ -1973,9 +1999,6 @@ Imagem sugerida:
    - LEDs conectados aos pinos 13 (verde) e 25 (vermelho).
    - Buzzer conectado ao pino 14.
    - LCD com I2C conectado ao ESP32 para feedback visual.
-
-Imagem sugerida:
-- **Figura 2:** Foto do protótipo físico montado, destacando cada componente conectado ao ESP32.
 
 ##### **Software**
 1. **Configuração do Código:**
@@ -2005,10 +2028,6 @@ Imagem sugerida:
    - Autenticação configurada com usuário e senha.
    - Logs ativados para monitoramento das mensagens publicadas.
 
-Imagem sugerida:
-- **Figura 3:** Tela do painel HiveMQ mostrando a conexão do ESP32 e os tópicos configurados.
-
----
 
 #### **3.4.4.4. Fluxos de Funcionamento**
 
@@ -2026,11 +2045,6 @@ Os fluxos de funcionamento foram organizados em cenários representativos e mode
    - Feedback no LCD: "Erro no Cadastro".
    - LED vermelho acende e buzzer emite som longo.
 
-Imagem sugerida:
-- **Figura 4:** Diagrama de sequência UML detalhando o fluxo de cadastro biométrico.
-
----
-
 ##### **Fluxo 2: Autenticação Biométrica**
 1. O usuário posiciona o dedo no sensor biométrico.
 2. O sistema verifica a digital no banco de dados.
@@ -2044,11 +2058,6 @@ Imagem sugerida:
    - Feedback no LCD: "Acesso Negado".
    - Evento de falha publicado no broker MQTT.
 
-Imagem sugerida:
-- **Figura 5:** Diagrama de sequência UML detalhando o fluxo de autenticação biométrica.
-
----
-
 ##### **Fluxo 3: Comunicação com o Broker MQTT**
 1. O ESP32 estabelece conexão Wi-Fi e, em seguida, com o broker MQTT.
 2. Mensagens são publicadas nos tópicos apropriados para:
@@ -2059,13 +2068,9 @@ Imagem sugerida:
    - Sistema tenta reconexão automaticamente.
    - Eventos são armazenados localmente para envio posterior.
 
-Imagem sugerida:
-- **Figura 6:** Diagrama UML mostrando o fluxo de comunicação com o broker MQTT.
-
----
-
 #### **3.4.4.5. Casos de Teste**
 
+DIAGRAMA UML (ZILO) + CASOS DE TESTE AQUI
 
 #### **Conclusão**
 
