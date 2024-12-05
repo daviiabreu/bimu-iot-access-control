@@ -2032,6 +2032,8 @@ Os fluxos de funcionamento foram organizados em cenários representativos e mode
    - Feedback no LCD: "Erro no Cadastro".
    - LED vermelho acende e buzzer emite som longo.
 
+INSERIR DIAGRAMA UML 1
+
 ##### **Fluxo 2: Autenticação Biométrica**
 1. O usuário posiciona o dedo no sensor biométrico.
 2. O sistema verifica a digital no banco de dados.
@@ -2045,6 +2047,8 @@ Os fluxos de funcionamento foram organizados em cenários representativos e mode
    - Feedback no LCD: "Acesso Negado".
    - Evento de falha publicado no broker MQTT.
 
+INSERIR DIAGRAMA UML 2
+
 ##### **Fluxo 3: Comunicação com o Broker MQTT**
 1. O ESP32 estabelece conexão Wi-Fi e, em seguida, com o broker MQTT.
 2. Mensagens são publicadas nos tópicos apropriados para:
@@ -2055,9 +2059,11 @@ Os fluxos de funcionamento foram organizados em cenários representativos e mode
    - Sistema tenta reconexão automaticamente.
    - Eventos são armazenados localmente para envio posterior.
 
+INSERIR DIAGRAMA UML 3
+
 #### **3.4.4.5. Casos de Teste**
 
-DIAGRAMA UML (ZILO) + CASOS DE TESTE AQUI
+COLOCAR CASOS DE TESTE BASEADOS NOS DIAGRAMAS AQUI
 
 #### **Conclusão**
 
