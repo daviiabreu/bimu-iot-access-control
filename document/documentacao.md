@@ -1824,12 +1824,12 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso 1:** Esperando a entrada do dedo no leitor digital ou encostar o cartão RFID.
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso 1:** Cadastrando nova digital no leitor digital.
 
 <br>
 
 <div align="center">
-<sub>Figura 41 - Digital Encontrada</sub>
+<sub>Figura 42 - Digital Encontrada</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/encontrada.jpeg" alt='X' width="100%">
@@ -1840,12 +1840,12 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 <br>
 
-**Caso 1:** Esperando a entrada do dedo no leitor digital ou encostar o cartão RFID.
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso 2:** Fazendo a verificação se a digital existe no sistema ou não, nesse caso a digital existe e o sistema envia para o mqtt.
 
 <br>
 
 <div align="center">
-<sub>Figura 40 - Digital não encontrada</sub>
+<sub>Figura 43 - Digital não encontrada</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/nao_encontrada.jpeg" alt='X' width="100%">
@@ -1856,10 +1856,12 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso 3:** Fazendo a verificação se a digital existe no sistema ou não, nesse caso a digital não existe e o sistema não envia para o mqtt.
+
 <br>
 
 <div align="center">
-<sub>Figura 40 - Rfid entrada</sub>
+<sub>Figura 44 - Rfid entrada</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/rfid_encontrada.jpeg" alt='X' width="100%">
@@ -1870,10 +1872,12 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso 4:** Fazendo a verificação se o RFID existe no sistema ou não, nesse caso o RFID existe e o sistema envia para o mqtt.
+
 <br>
 
 <div align="center">
-<sub>Figura 40 - Mensagens no Broker HiveMQ WebSocket</sub>
+<sub>Figura 45 - Mensagens no Broker HiveMQ WebSocket</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/mqtt.png" alt='X' width="100%">
@@ -1883,6 +1887,8 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 </div>
 
 <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Acima é mostrado todas mensagens recebidas nos tópicos inscritos que foram realizados os testes, utilizando o [HiveMQ WebSocket](https://www.hivemq.com/demos/websocket-client/?).
 
 #### 3.4.3.2. Situações de uso
 
