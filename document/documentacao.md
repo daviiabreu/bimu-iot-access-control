@@ -1838,7 +1838,7 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 | 6     | Limpar registro de RFID;         | 1. Selecionar opção "4" para deleção de histórico; <br> 2. Confirmação;                                                                                            |
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;A partir desses testes, foi possível obter as seguintes ocorrências de falhas:
+&nbsp;&nbsp;&nbsp;&nbsp; Após a aplicação dos testes, obtivemos as seguintes ocorrências de falhas:
 
 | Ocorrência | Teste | Descrição                                                                                                                | Testador           |
 |:----------:|:-----:|------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -1857,7 +1857,7 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 | 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
   
 
-Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário
+Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
