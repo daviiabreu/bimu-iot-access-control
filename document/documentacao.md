@@ -1371,7 +1371,7 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C 
+### <a name="c7"></a>3.4.3. Protótipo do Projeto com MQTT e I2C 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, é apresentado os cenários de uso do sistema de controle de acesso e frequência, baseando-se no protótipo implementado com ESP32, sensor biométrico, RFID e comunicação via MQTT e I2C, exposto na seção [3.4.2](#342-protótipo-físico-do-projeto-offline). A proposta inclui casos de sucesso e falha, ilustrando o comportamento do sistema em diferentes condições operacionais. A descrição detalha como configurar o ambiente para testar os cenários propostos, alinhando-se às necessidades do Instituto Apontar.
 
@@ -1920,7 +1920,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 #### 3.4.4.1. Introdução e Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente, agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente na [seção 3.4.3.](#c4), agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade e segurança na transmissão e registro dos eventos.
 
@@ -1940,29 +1940,14 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
    - Vermelho: Indica falha na autenticação ou cadastro.
 6. **Buzzer:** Emite sinais sonoros para reforçar os feedbacks visuais.
 7. **Display LCD (I2C):** Exibe mensagens em tempo real para o usuário, como "Acesso Permitido", "Acesso Negado" e "Erro de Conexão".
+8. **Botão:** Utilizado para reiniciar o dispositivo, caso necessário.
+9. **Sensor analógico:** Monitora a conexão com WiFi para garantir boa comunicação. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;O projeto desenvolvido para atender ao Instituto Apontar utiliza tecnologias como sensores biométricos, leitores RFID, comunicação MQTT e feedback visual e sonoro. Durante a concepção do protótipo, foi decidido não incluir botões físicos e sensores analógicos. Essa escolha foi fundamentada nos requisitos funcionais e nas necessidades específicas da aplicação, conforme documentado.
+&nbsp;&nbsp;&nbsp;&nbsp;O projeto desenvolvido para atender ao Instituto Apontar utiliza tecnologias como sensores biométricos, leitores RFID, comunicação MQTT e feedback visual e sonoro.
 
 ###### **3.4.4.3. Automação Completa do Processo**
 &nbsp;&nbsp;&nbsp;&nbsp;O sistema foi projetado para operar de forma completamente automatizada, dispensando a necessidade de botões físicos para iniciar processos como autenticação ou cadastro. A autenticação biométrica e a leitura de RFID são ativadas automaticamente quando o usuário interage com os respectivos sensores. Essa abordagem simplifica a experiência do usuário, eliminando etapas manuais e tornando o sistema mais intuitivo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Além disso, o Instituto Apontar não especificou a necessidade de botões físicos no sistema. O foco principal está na validação segura de acessos e no registro de ponto, o que é garantido pelos sensores digitais utilizados. Dessa forma, a inclusão de botões seria redundante e não atenderia a nenhuma necessidade prática identificada na análise de requisitos.
-
-###### **3.4.4.4. Uso Exclusivo de Sensores Digitais**
-
-&nbsp;&nbsp;&nbsp;&nbsp;Sensores digitais, como o leitor biométrico e o RFID, foram escolhidos por fornecerem respostas precisas e binárias (sim/não). Diferentemente de sensores analógicos, que dependem de leituras contínuas e variáveis, os sensores digitais eliminam ambiguidades de leitura, aumentando a segurança e a confiabilidade do processamento de dados.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Além disso, sensores analógicos são amplamente utilizados em projetos que necessitam de monitoramento contínuo de variáveis, como temperatura, luz ou umidade. No entanto, o sistema projetado não requer esse tipo de monitoramento, uma vez que a aplicação é voltada exclusivamente para autenticação e validação de presença. Por isso, a escolha de sensores digitais está perfeitamente alinhada aos requisitos do projeto.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a autenticação do sistema depende exclusivamente de processos binários, nos quais o acesso é permitido ou negado com base em validações biométricas ou RFID. Esses processos, por sua natureza, são digitais e não exigem a interpretação de dados analógicos.
-
-##### **Conclusão**
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a ausência de botões físicos e sensores analógicos nos componentes físicos do projeto foi uma decisão fundamentada nos requisitos do Instituto Apontar e na natureza da aplicação. A escolha por sensores digitais, juntamente com a automação completa dos processos, proporciona:
-- **Simplicidade na interação do usuário.**
-- **Maior precisão e segurança nos acessos.**
-- **Redução de complexidade e pontos de falha no sistema.**
-
-&nbsp;&nbsp;&nbsp;&nbsp;Assim, o projeto foi otimizado para atender ao propósito desejado, garantindo funcionalidade, eficiência e confiabilidade.
 
 ##### **Infraestrutura de Comunicação**
 1. **Wi-Fi:** Conecta o ESP32 à internet, viabilizando a comunicação com o broker MQTT.
@@ -1986,6 +1971,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
    - LEDs conectados aos pinos 13 (verde) e 25 (vermelho).
    - Buzzer conectado ao pino 14.
    - LCD com I2C conectado ao ESP32 para feedback visual.
+   - Botão conectado ao pino XX.
 
 ##### **Software**
 1. **Configuração do Código:**
