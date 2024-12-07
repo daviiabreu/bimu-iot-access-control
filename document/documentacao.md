@@ -1922,15 +1922,59 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente na [seção 3.4.3.](#c4), agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
 
+<br>
+
+<div align="center">
+<sub>Figura XX - Protótipo físico Online</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade e segurança na transmissão e registro dos eventos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
 
 #### **3.4.4.2. Arquitetura do Protótipo Online**
 
+##### **Visão Geral**
+
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo foi projetada para integrar hardware e software, conectando o dispositivo físico a um sistema de gerenciamento remoto por meio do protocolo MQTT. A seguir, são descritos os principais componentes e suas funções no sistema.
 
-##### **Componentes Físicos**
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura geral do protótipo pode ser dividida em três camadas principais:
+
+1. **Camada de Dispositivos Físicos**
+2. **Camada de Comunicação**
+3. **Camada de Aplicação e Banco de Dados**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essas camadas podem ser visualaizadas na imagem a seguir:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Arquitetura do protótipo online</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+Para informações mais detalhadas, consulte a [seção 3.3.4](#c4).
+
+
+##### **Camada de Dispositivos Físicos**
+
+Os dispositivos físicos são responsáveis por capturar dados e interagir com os usuários. Cada componente foi escolhido para atender aos requisitos funcionais e oferecer confiabilidade na operação do sistema:
+
 1. **ESP32:** Microcontrolador central responsável por gerenciar a comunicação entre sensores, dispositivos de feedback e o broker MQTT.
 2. **Sensor Biométrico:** Captura impressões digitais para autenticação e cadastro.
 3. **Leitor RFID:** Identifica usuários por meio de tags ou cartões RFID.
@@ -1943,12 +1987,6 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 8. **Botão:** Utilizado para reiniciar o dispositivo, caso necessário.
 9. **Sensor analógico:** Monitora a conexão com WiFi para garantir boa comunicação. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;O projeto desenvolvido para atender ao Instituto Apontar utiliza tecnologias como sensores biométricos, leitores RFID, comunicação MQTT e feedback visual e sonoro.
-
-###### **3.4.4.3. Automação Completa do Processo**
-&nbsp;&nbsp;&nbsp;&nbsp;O sistema foi projetado para operar de forma completamente automatizada, dispensando a necessidade de botões físicos para iniciar processos como autenticação ou cadastro. A autenticação biométrica e a leitura de RFID são ativadas automaticamente quando o usuário interage com os respectivos sensores. Essa abordagem simplifica a experiência do usuário, eliminando etapas manuais e tornando o sistema mais intuitivo.
-
-
 ##### **Infraestrutura de Comunicação**
 1. **Wi-Fi:** Conecta o ESP32 à internet, viabilizando a comunicação com o broker MQTT.
 2. **Broker MQTT (HiveMQ Cloud):** Centraliza o gerenciamento de eventos, registrando mensagens enviadas pelo protótipo nos seguintes tópicos:
@@ -1958,6 +1996,20 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
    - `instituto/cadastro/rfid/#`
    - `instituto/remocao/biométrico`
 3. **MQTT QoS:** Qualidade de Serviço configurada como **QoS 1**, garantindo que as mensagens sejam entregues ao menos uma vez.
+
+##### **Camada de Aplicação e Banco de Dados**
+
+- **Backend (.NET):**  
+  - Processa os dados recebidos e organiza-os.  
+  - Garante segurança e escalabilidade na manipulação dos dados.
+  
+- **Banco de Dados (PostgreSQL):**  
+  - Armazena os dados dos alunos e funcionários.  
+  - Suporta até **10.000 usuários** com consultas eficientes.
+
+- **Frontend (React):**  
+  - Interface web para visualização e filtragem dos dados.  
+  - Funcionalidades incluem filtros por data, cargos e status.
 
 #### **3.4.4.3. Configuração do Ambiente**
 
@@ -2001,57 +2053,143 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
    - Autenticação configurada com usuário e senha.
    - Logs ativados para monitoramento das mensagens publicadas.
 
+##### **Integração com a Nuvem**
 
-#### **3.4.4.4. Fluxos de Funcionamento**
+A comunicação entre dispositivos e o backend é gerenciada de forma confiável pelo protocolo MQTT:
+
+1. **Dispositivos Físicos → Backend:**  
+   - Comunicação via Wi-Fi utilizando MQTT.  
+   - Dados são enviados ao HiveMQ para processamento.
+
+2. **Backend → Banco de Dados:**  
+   - Backend em **.NET** processa os dados e armazena no **PostgreSQL**.
+
+3. **Banco de Dados → Frontend:**  
+   - Dados são exibidos em tempo real na interface web.  
+   - Suporte para exportação de relatórios.
+
+Dessa forma, esta arquitetura foi projetada para garantir **segurança**, **desempenho** e **escalabilidade** no controle de acesso. A integração entre hardware, software e interface web proporciona uma solução eficiente e de fácil uso. 
+
+##### **3.4.4.4. Front-End da Aplicação**
+
+O front-end da aplicação do protótipo online foi desenvolvido com o objetivo de oferecer uma interface intuitiva e eficiente para monitorar e gerenciar os dados de entradas e saídas registrados pelo dispositivo físico. Neste estágio do protótipo, já é possível acessar o menu principal e visualizar os registros de acessos em tempo real, garantindo uma experiência de uso fluida e informativa.
+
+###### **Interface de Navegação**
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Menu com interface de navegação</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+O sistema apresenta um **menu lateral** que permite aos usuários navegar facilmente entre as seções principais da aplicação. As opções disponíveis incluem:
+
+- **Home:** Página inicial do sistema.
+- **Dashboard:** Exibe análises e estatísticas relacionadas aos registros.
+- **Dados Professores:** Informações detalhadas dos professores.
+- **Dados Alunos:** Informações dos alunos.
+- **Dados Responsáveis:** Informações dos responsáveis pelos alunos.
+- **Entradas e Saídas:** Histórico de acessos registrados.
+- **Ponto Eletrônico:** Registro de ponto dos funcionários.
+
+Cada seção do menu é identificada com um ícone visual e uma descrição textual, facilitando o acesso rápido às funcionalidades do sistema.
+
+###### **Visualização de Entradas e Saídas**
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Página de entradas e saídas</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+A página de **Entradas e Saídas** é a principal interface para consulta dos registros de acessos. Ela permite aos usuários:
+
+- **Pesquisar e Filtrar Registros:** Uma barra de pesquisa facilita a busca por registros específicos.
+- **Visualizar o Histórico:** Os dados são exibidos em uma tabela organizada com informações detalhadas, como:
+  - **Nome da Pessoa:** Identificação do usuário que realizou o acesso.
+  - **Cargo:** Função da pessoa (aluno, professor, etc.).
+  - **Data e Hora:** Quando o acesso foi registrado.
+  - **Dia da Semana:** Dia correspondente ao registro.
+  - **Porta:** Local ou área onde o acesso foi registrado.
+  - **Entrada/Saída:** Indicação se foi uma entrada ou saída.
+
+Essa organização garante que os usuários possam visualizar facilmente os detalhes de cada evento de acesso.
+
+###### **Integração com o Backend**
+
+O front-end está integrado ao backend da aplicação por meio de **requisições à API**. Através dessa integração, os dados são carregados em tempo real, garantindo que os registros exibidos estejam sempre atualizados. A comunicação utiliza o **protocolo MQTT**, assegurando a confiabilidade no envio e recebimento das informações.
+
+###### **Funcionalidades Futuras**
+
+Embora o protótipo atual já permita o acesso e a visualização dos registros de entradas e saídas, a arquitetura do front-end foi projetada para ser facilmente expandida. Futuras implementações vão incluir:
+
+- **Gráficos e Dashboards Interativos:** Para análise visual dos registros.
+- **Notificações em Tempo Real:** Alertas instantâneos de eventos importantes.
+- **Exportação de Dados:** Relatórios em formatos como PDF ou Excel.
+- **Gestão de Usuários:** Cadastro e gerenciamento direto pela interface.
+
+##### **3.4.4.5. Fluxos de Funcionamento**
 
 Os fluxos de funcionamento foram organizados em cenários representativos e modelados com diagramas de sequência UML para maior clareza. Cada fluxo descreve a interação entre os componentes do sistema.
 
-##### **Fluxo 1: Cadastro de Impressão Digital**
-1. O administrador inicia o cadastro (comando manual ou via MQTT).
-2. O sistema solicita a impressão digital.
-3. O sensor biométrico captura os dados e verifica duplicidade.
-4. Em caso de sucesso:
-   - A digital é registrada no banco de dados local e enviada ao broker MQTT.
-   - Feedback no LCD: "Cadastro Concluído".
-   - LED verde acende e buzzer emite som breve.
-5. Em caso de falha:
-   - Feedback no LCD: "Erro no Cadastro".
-   - LED vermelho acende e buzzer emite som longo.
+###### **Fluxo 1: NOME DO FLUXO**
 
-INSERIR DIAGRAMA UML 1
+<br>
 
-##### **Fluxo 2: Autenticação Biométrica**
-1. O usuário posiciona o dedo no sensor biométrico.
-2. O sistema verifica a digital no banco de dados.
-3. Em caso de sucesso:
-   - Relé aciona a fechadura.
-   - LED verde acende.
-   - Feedback no LCD: "Acesso Permitido".
-   - Evento publicado no broker MQTT.
-4. Em caso de falha:
-   - LED vermelho acende.
-   - Feedback no LCD: "Acesso Negado".
-   - Evento de falha publicado no broker MQTT.
+<div align="center">
+<sub>Figura XX - DESCRIÇÃO</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
 
-INSERIR DIAGRAMA UML 2
+<br>
 
-##### **Fluxo 3: Comunicação com o Broker MQTT**
-1. O ESP32 estabelece conexão Wi-Fi e, em seguida, com o broker MQTT.
-2. Mensagens são publicadas nos tópicos apropriados para:
-   - Cadastro de novos usuários.
-   - Autenticação bem-sucedida ou falha.
-   - Tentativas de acesso negadas.
-3. Em caso de desconexão:
-   - Sistema tenta reconexão automaticamente.
-   - Eventos são armazenados localmente para envio posterior.
+Descrição do diagrama UML aqui.
 
-INSERIR DIAGRAMA UML 3
+###### **Fluxo 2: NOME FLUXO 2**
 
-#### **3.4.4.5. Casos de Teste**
+
+<br>
+
+<div align="center">
+<sub>Figura XX - DESCRIÇÃO</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+Descrição do diagrama UML 2 aqui.
+
+##### **3.4.4.5. Casos de Teste**
 
 COLOCAR CASOS DE TESTE BASEADOS NOS DIAGRAMAS AQUI
 
-#### **Conclusão**
+##### **Conclusão**
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
