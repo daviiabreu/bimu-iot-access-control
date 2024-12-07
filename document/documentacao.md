@@ -879,7 +879,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 | **Broker MQTT**       | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT.                                                            | Servidor         |
 | **HiveMQ**            | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT.                                                                                                                                                       | Servidor         |
 | **Banco de dados**    | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores.                                                                                                                                         | Software         |
-| **MariaDB**           | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar.                                                                                                                      | Software         |
+| **PostgreSQL**        | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar.                                                                                                                      | Software         |
 | **Frontend**          | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização.                                                                                                                                                       | Interface        |
 | **React**             | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB.                                                                                                                                                              | Framework        |
 
@@ -890,7 +890,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 #### Visão Geral
 
-&nbsp;&nbsp;&nbsp;O presente documento apresenta a arquitetura detalhada do protótipo de sistema de controle de acesso baseado em biometria e RFID. O projeto integra sensores, atuadores, um microcontrolador ESP32 e uma infraestrutura de backend e frontend, visando atender aos requisitos funcionais e não funcionais estabelecidos.
+&nbsp;&nbsp;&nbsp;&nbsp;Este documento descreve a arquitetura detalhada do protótipo de sistema de controle de acesso que combina componentes físicos e infraestrutura de software para atender aos requisitos estabelecidos. A solução integra sensores, atuadores, um microcontrolador ESP32, protocolos de comunicação modernos, um backend desenvolvido em .NET, banco de dados PostgreSQL e uma interface frontend em React, garantindo desempenho e escalabilidade.
 
 ---
 
@@ -898,55 +898,65 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ##### Dispositivos Físicos
 
+Os dispositivos físicos são responsáveis por capturar dados e interagir com os usuários. Cada componente foi escolhido para atender requisitos funcionais e oferecer confiabilidade na operação do sistema:
+
 1. **Microcontrolador ESP32**
 
    - Centraliza e processa os dados dos sensores e atuadores.
-   - Conecta-se ao backend via Wi-Fi utilizando o protocolo MQTT.
+   - Realiza a conexão com o backend utilizando o protocolo MQTT via Wi-Fi.
 
 2. **Componentes Físicos**
-   - **LED RGB**: Fornece feedback visual (verde para sucesso, vermelho para erro).
-   - **Relé**: Controla a liberação da catraca por meio de corrente alternada.
-   - **Sensor Biométrico**: Realiza a leitura e validação de digitais.
-   - **RFID RC522**: Detecta cartões de identificação e libera acesso quando validado.
-   - **Display LCD**: Exibe informações detalhadas como nome e ID do usuário.
-   - **Buzzer**: Fornece feedback sonoro para as interações do sistema.
+   - **LED RGB**: Oferece feedback visual com cores distintas para indicar sucesso ou erro no reconhecimento.
+   - **Relé**: Controla o acionamento da catraca utilizando corrente alternada.
+   - **Sensor Biométrico DY50**: Coleta e valida digitais, liberando o acesso em caso de validação positiva.
+   - **RFID RC522**: Identifica cartões e complementa a validação biométrica.
+   - **Display LCD 1602**: Exibe mensagens detalhadas, como nome e ID do usuário, e alerta em caso de erro.
+   - **Buzzer**: Proporciona feedback sonoro, indicando sucesso ou erro nas interações do sistema.
 
 ---
 
-#### Integração com a Nuvem
+##### Integração com a Nuvem
+
+&nbsp;&nbsp;&nbsp;&nbsp;A comunicação entre dispositivos e o backend é feita utilizando uma arquitetura orientada a IoT. O processo é gerenciado de forma confiável pelo protocolo MQTT, conforme descrito abaixo:
 
 1. **Broker MQTT (HiveMQ)**
 
-   - Gerencia a comunicação entre o ESP32 e o backend.
-   - Garante entrega confiável dos dados.
+   - Facilita a troca de mensagens em tempo real entre o ESP32 e o backend.
+   - Assegura a entrega confiável dos dados, mesmo em ambientes com conectividade limitada.
 
 2. **Backend**
-   - Desenvolvido em **C#**, processa e organiza os dados recebidos.
-   - Armazena informações em um banco de dados MariaDB para consultas eficientes.
+   - Desenvolvido em **.NET**, é responsável por processar os dados recebidos, organizá-los e armazená-los no banco de dados.
+   - Garante segurança e escalabilidade no tratamento das informações.
 
 ---
 
-#### Banco de Dados
+##### Banco de Dados
 
-1. **MariaDB**
-   - Estrutura relacional para armazenar dados de alunos e funcionários.
-   - Suporte a consultas complexas e escalabilidade para até 10.000 usuários.
+O sistema utiliza o banco de dados relacional PostgreSQL, que fornece estrutura e suporte para grandes volumes de dados. Este banco foi escolhido pela sua robustez, eficiência e compatibilidade com soluções modernas de backend.
+
+1. **PostgreSQL**
+   - Gerencia os dados coletados de alunos e funcionários.
+   - Permite consultas complexas, organização eficiente e escalabilidade para suportar até 10.000 usuários.
 
 ---
 
-#### Frontend
+##### Frontend
+
+&nbsp;&nbsp;&nbsp;&nbsp;A interface web foi desenvolvida para oferecer ao usuário final uma experiência intuitiva e funcionalidades avançadas de filtragem e monitoramento:
 
 1. **Interface Gráfica**
-   - Desenvolvida em **React** para visualização intuitiva dos dados.
-   - **Recursos**:
-     - Filtros por data, cargo (alunos/funcionários) e presença/faltas.
-     - Monitoramento em tempo real.
+   - Desenvolvida em **React**, oferece interação e visualização dos dados coletados.
+   - **Funcionalidades principais**:
+     - Filtros por data, cargos (alunos/funcionários) e status (presenças/faltas).
+     - Monitoramento de dados em tempo real.
 
 ---
 
 #### Requisitos Atendidos
 
 ##### Funcionais
+
+Os requisitos funcionais garantem que o sistema atenda aos objetivos principais de operação e interação. A tabela abaixo apresenta os requisitos e suas respectivas implementações:
 
 | **ID** | **Requisito Funcional**           | **Implementação**                                                   |
 | ------ | --------------------------------- | ------------------------------------------------------------------- |
@@ -961,10 +971,12 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ##### Não Funcionais
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais garantem a eficiência, segurança e escalabilidade do sistema. A tabela abaixo descreve como esses requisitos foram implementados:
+
 | **ID** | **Requisito Não Funcional**               | **Implementação**                                                                            |
 | ------ | ----------------------------------------- | -------------------------------------------------------------------------------------------- |
 | RNF01  | Tempo máximo de identificação: 5 segundos | ESP32 processa dados dos sensores rapidamente, garantindo resposta em tempo hábil.           |
-| RNF02  | Armazenamento seguro                      | Dados protegidos no MariaDB em conformidade com a LGPD.                                      |
+| RNF02  | Armazenamento seguro                      | Dados protegidos no PostgreSQL em conformidade com a LGPD.                                   |
 | RNF03  | Conectividade com e sem internet          | HiveMQ garante a comunicação entre dispositivos mesmo com falhas de internet.                |
 | RNF04  | Suporte para 10.000 alunos                | Arquitetura escalável para grandes volumes de dados.                                         |
 | RNF05  | Cadastro restrito a local autorizado      | Controle de hardware e software para garantir exclusividade de cadastro no local autorizado. |
@@ -975,32 +987,35 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 1. **Dispositivos Físicos → Backend**
 
-   - Comunicação via Wi-Fi e protocolo MQTT.
-   - Dados enviados do ESP32 para o HiveMQ.
+   - Comunicação realizada via Wi-Fi utilizando o protocolo MQTT.
+   - Dados capturados pelo ESP32 são enviados para o HiveMQ.
 
 2. **Backend → Banco de Dados**
 
-   - Processamento dos dados em C#.
-   - Armazenamento no MariaDB.
+   - Processamento dos dados no backend desenvolvido em .NET.
+   - Armazenamento das informações no banco de dados PostgreSQL.
 
 3. **Banco de Dados → Frontend**
-   - Exibição dos dados coletados em tempo real.
-   - Exportação de relatórios em formato acessível.
+   - Dados organizados são exibidos na interface web em tempo real.
+   - Possibilidade de exportação para relatórios e análises externas.
 
 ---
 
 #### Justificativa das Tecnologias
 
-1. **ESP32**: Alto desempenho e conectividade Wi-Fi integrada.
-2. **HiveMQ**: Solução confiável para gerenciamento de dados IoT.
-3. **MariaDB**: Banco de dados robusto e eficiente.
-4. **React**: Framework versátil para criação de interfaces interativas.
+&nbsp;&nbsp;&nbsp;&nbsp;As tecnologias escolhidas foram selecionadas com base em critérios de confiabilidade, escalabilidade e eficiência:
+
+1. **ESP32**: Microcontrolador com alto desempenho, conectividade Wi-Fi integrada e suporte para múltiplos sensores.
+2. **HiveMQ**: Broker MQTT confiável para comunicação em tempo real entre dispositivos IoT e backend.
+3. **PostgreSQL**: Banco de dados robusto e escalável, ideal para grandes volumes de dados e consultas complexas.
+4. **React**: Framework moderno para construção de interfaces interativas e responsivas.
+5. **.NET**: Plataforma versátil e confiável para desenvolvimento do backend, com suporte a integração e segurança avançada.
 
 ---
 
 #### Conclusão
 
-&nbsp;&nbsp;&nbsp;A arquitetura apresentada suporta todos os requisitos do projeto, garantindo escalabilidade, confiabilidade e segurança. Além disso, a integração entre hardware e software foi projetada para maximizar a eficiência do sistema, proporcionando uma experiência otimizada para os usuários e administradores.
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
@@ -1525,12 +1540,11 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;No protótipo, o display LCD conectado via I2C exibe mensagens em tempo real, como status de autenticação (acesso permitido ou negado) e notificações de erro. O uso do I2C no LCD melhora a experiência do usuário, garantindo feedback imediato em cada interação com o sistema. Enquanto o protocolo MQTT garante a transmissão remota dos logs de acesso, o I2C no LCD assegura uma comunicação local instantânea e intuitiva.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Este projeto busca implementar um sistema de controle de acesso e frequência para o Instituto Apontar, utilizando **ESP32**, sensores **RFID**, **biométricos**, displays **LCD** e comunicação via **MQTT**. Os dados de autenticação são transmitidos em tempo real para um broker MQTT, registrando logs de acesso e integrando-se ao Google Workspace para análise e acompanhamento de frequência e presença.
+&nbsp;&nbsp;&nbsp;&nbsp;Este projeto busca implementar um sistema de controle de acesso e frequência para o Instituto Apontar, utilizando **ESP32**, sensores **RFID**, **biométricos**, displays **LCD** e comunicação via **MQTT**. Os dados de autenticação são transmitidos em tempo real para um broker MQTT, registrando logs de acesso e integrando-se ao nosso sistema para análise e acompanhamento de frequência e presença.
 
 - **Hardware:** ESP32, sensores biométricos, RFID, protoboard, e display LCD com comunicação I2C.
 - **Software:** Firmware programado em C/C++ (Arduino IDE) com publicação e assinatura de tópicos MQTT.
 - **Broker:** HiveMQ configurado com autenticação.
-- **Google Workspace:** Integração para geração de logs e planilhas no Google Sheets.
 - **Requisitos:** Conexão Wi-Fi estável, alimentação elétrica adequada e dispositivos previamente registrados no banco de dados.
 
 #### 3.4.3.1. Tópicos MQTT
