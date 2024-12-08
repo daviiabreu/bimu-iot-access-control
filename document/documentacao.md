@@ -105,7 +105,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 <img src="../assets/secao_3/negocios/forcas-porter.png" alt="Cinco Forças de Porter">
 <br>
 <br>
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
@@ -250,7 +250,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -1467,7 +1467,7 @@ switch (comando) {
 
 #### 3.4.2.3. Casos de teste
 
-&nbsp;&nbsp;&nbCasos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
+&nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a seguir, no Quadro 15, estão reunidos os casos de teste elaborados para as funcionalidades anteriormente descritas juntamente com testes relacionados a integração dessas partes:
 
@@ -1499,7 +1499,7 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C
+### <a name="c7"></a>3.4.3. Protótipo do Projeto com MQTT e I2C
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, é apresentado os cenários de uso do sistema de controle de acesso e frequência, baseando-se no protótipo implementado com ESP32, sensor biométrico, RFID e comunicação via MQTT e I2C, exposto na seção [3.4.2](#342-protótipo-físico-do-projeto-offline). A proposta inclui casos de sucesso e falha, ilustrando o comportamento do sistema em diferentes condições operacionais. A descrição detalha como configurar o ambiente para testar os cenários propostos, alinhando-se às necessidades do Instituto Apontar.
 
@@ -2068,13 +2068,498 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A validação dos casos de uso e das situações de uso demonstra a eficácia do sistema em diferentes condições, garantindo sua confiabilidade e robustez. Através de testes detalhados e da configuração de ambientes realistas, foi possível identificar e resolver potenciais problemas antes da implementação final. Com a publicação de logs em tempo real no broker MQTT e feedback visual no LCD, o sistema oferece uma experiência integrada e transparente para os usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;O Protótipo Físico Online demonstrou ser eficaz na integração de hardware e conectividade via MQTT para monitoramento remoto de acessos biométricos e por RFID. Os testes identificaram falhas específicas, como travamentos durante o cadastro de cartões RFID e a falta de confirmação na exclusão de registros, indicando pontos claros para melhorias.
 
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)
+&nbsp;&nbsp;&nbsp;&nbsp;Apesar dessas questões, a arquitetura modular, a confiabilidade da comunicação e os feedbacks em tempo real garantiram uma experiência de uso satisfatória. Com os ajustes sugeridos, o sistema estará ainda mais robusto e eficiente, atendendo às necessidades de controle de acesso em ambientes conectados.
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+### 3.4.4. Protótipo Físico do Projeto (online)
+
+#### 3.4.4.1. Introdução e Objetivos
+
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente na [seção 3.4.3.](#c4), agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Protótipo físico Online</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/prototipo_online/prototipo-online.jpg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade e segurança na transmissão e registro dos eventos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
+
+#### **3.4.4.2. Arquitetura do Protótipo Online**
+
+##### **Visão Geral**
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo foi projetada para integrar hardware e software, conectando o dispositivo físico a um sistema de gerenciamento remoto por meio do protocolo MQTT. A seguir, são descritos os principais componentes e suas funções no sistema.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura geral do protótipo pode ser dividida em três camadas principais:
+
+1. **Camada de Dispositivos Físicos**
+2. **Camada de Comunicação**
+3. **Camada de Aplicação e Banco de Dados**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essas camadas podem ser visualizadas na imagem a seguir:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Arquitetura do protótipo online</sub>
+<br>
+<br>
+<img src="../assets/secao_3/arquitetura/ArquiteturaDoPrototipo.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para informações mais detalhadas, consulte a [seção 3.3.4](#c4).
+
+
+##### **Camada de Dispositivos Físicos**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dispositivos físicos são responsáveis por capturar dados e interagir com os usuários. Cada componente foi escolhido para atender aos requisitos funcionais e oferecer confiabilidade na operação do sistema:
+
+1. **ESP32:** Microcontrolador central responsável por gerenciar a comunicação entre sensores, dispositivos de feedback e o broker MQTT.
+2. **Sensor Biométrico:** Captura impressões digitais para autenticação e cadastro.
+3. **Leitor RFID:** Identifica usuários por meio de tags ou cartões RFID.
+4. **Relé:** Controla a abertura de fechaduras eletrônicas.
+5. **LEDs:** 
+   - Verde: Indica sucesso na autenticação ou cadastro.
+   - Vermelho: Indica falha na autenticação ou cadastro.
+6. **Buzzer:** Emite sinais sonoros para reforçar os feedbacks visuais.
+7. **Display LCD (I2C):** Exibe mensagens em tempo real para o usuário, como "Acesso Permitido", "Acesso Negado" e "Erro de Conexão".
+8. **Botão:** Utilizado para reiniciar o dispositivo, caso necessário.
+9. **Sensor analógico:** Monitora a conexão com WiFi para garantir boa comunicação. 
+
+##### **Infraestrutura de Comunicação**
+1. **Wi-Fi:** Conecta o ESP32 à internet, viabilizando a comunicação com o broker MQTT.
+2. **Broker MQTT (HiveMQ Cloud):** Centraliza o gerenciamento de eventos, registrando mensagens enviadas pelo protótipo nos seguintes tópicos:
+   - `instituto/acesso/biométrico/#`
+   - `instituto/acesso/rfid/#`
+   - `instituto/cadastro/biométrico/#`
+   - `instituto/cadastro/rfid/#`
+   - `instituto/remocao/biométrico`
+3. **MQTT QoS:** Qualidade de Serviço configurada como **QoS 1**, garantindo que as mensagens sejam entregues ao menos uma vez.
+
+##### **Camada de Aplicação e Banco de Dados**
+
+- **Backend (.NET):**  
+  - Processa os dados recebidos e organiza-os.  
+  - Garante segurança e escalabilidade na manipulação dos dados.
+  
+- **Banco de Dados (PostgreSQL):**  
+  - Armazena os dados dos alunos e funcionários.  
+  - Suporta até **10.000 usuários** com consultas eficientes.
+
+- **Frontend (React):**  
+  - Interface web para visualização e filtragem dos dados.  
+  - Funcionalidades incluem filtros por data, cargos e status.
+
+#### **3.4.4.3. Configuração do Ambiente**
+
+&nbsp;&nbsp;&nbsp;&nbsp;A configuração do ambiente foi projetada para suportar testes completos do protótipo, garantindo a integração funcional de hardware e software. A seguir, são descritas as etapas de configuração.
+
+##### **Hardware**
+1. **Montagem do Circuito:**
+   - Conexão do sensor biométrico aos pinos RX (16) e TX (17) do ESP32.
+   - Leitor RFID conectado aos pinos SS (5) e RST (4).
+   - Relé conectado ao pino 26 para controlar a fechadura.
+   - LEDs conectados aos pinos 13 (verde) e 25 (vermelho).
+   - Buzzer conectado ao pino 14.
+   - LCD com I2C conectado ao ESP32 para feedback visual.
+   - Botão conectado ao pino XX.
+
+##### **Software**
+1. **Configuração do Código:**
+   - Arquivo `config_secrets.h` preenchido com as credenciais da rede Wi-Fi e do broker MQTT:
+     ```cpp
+     const char* WIFI_SSID = "Marco_Ruas";
+     const char* WIFI_PASSWORD = "12345678";
+     const char* MQTT_SERVER = "706f3a6885be461ea18a14eeca8916ee.s1.eu.hivemq.cloud";
+     const int MQTT_PORT = 8883;
+     const char* MQTT_USER = "admin";
+     const char* MQTT_PASSWORD = "Admin1234";
+     ```
+2. **Bibliotecas Utilizadas:**
+   - `WiFi.h` e `WiFiClientSecure.h` para comunicação Wi-Fi.
+   - `PubSubClient.h` para comunicação MQTT.
+   - `ArduinoJson.h` para formatação de mensagens JSON.
+
+3. **Tópicos Configurados no MQTT:**
+   - **Cadastro Biométrico:** `instituto/cadastro/biométrico/#`
+   - **Acesso Biométrico:** `instituto/acesso/biométrico/#`
+   - **Acesso RFID:** `instituto/acesso/rfid/#`
+   - **Remoção Biométrica:** `instituto/remocao/biométrico`
+
+##### **Broker MQTT**
+1. **Configuração no HiveMQ Cloud:**
+   - Criado um broker privado.
+   - Autenticação configurada com usuário e senha.
+   - Logs ativados para monitoramento das mensagens publicadas.
+
+##### **Integração com a Nuvem**
+
+A comunicação entre dispositivos e o backend é gerenciada de forma confiável pelo protocolo MQTT:
+
+1. **Dispositivos Físicos → Backend:**  
+   - Comunicação via Wi-Fi utilizando MQTT.  
+   - Dados são enviados ao HiveMQ para processamento.
+
+2. **Backend → Banco de Dados:**  
+   - Backend em **.NET** processa os dados e armazena no **PostgreSQL**.
+
+3. **Banco de Dados → Frontend:**  
+   - Dados são exibidos em tempo real na interface web.  
+   - Suporte para exportação de relatórios.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, esta arquitetura foi projetada para garantir **segurança**, **desempenho** e **escalabilidade** no controle de acesso. A integração entre hardware, software e interface web proporciona uma solução eficiente e de fácil uso. 
+
+##### **3.4.4.4. Front-End da Aplicação**
+
+&nbsp;&nbsp;&nbsp;&nbsp;O front-end da aplicação do protótipo online foi desenvolvido com o objetivo de oferecer uma interface intuitiva e eficiente para monitorar e gerenciar os dados de entradas e saídas registrados pelo dispositivo físico. Neste estágio do protótipo, já é possível acessar o menu principal e visualizar os registros de acessos em tempo real, garantindo uma experiência de uso fluida e informativa.
+
+###### **Interface de Navegação**
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Menu com interface de navegação</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/prototipo_online/dashboard.jpg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;O sistema apresenta um **menu lateral** que permite aos usuários navegar facilmente entre as seções principais da aplicação. As opções disponíveis incluem:
+
+- **Home:** Página inicial do sistema.
+- **Dashboard:** Exibe análises e estatísticas relacionadas aos registros.
+- **Dados Professores:** Informações detalhadas dos professores.
+- **Dados Alunos:** Informações dos alunos.
+- **Dados Responsáveis:** Informações dos responsáveis pelos alunos.
+- **Entradas e Saídas:** Histórico de acessos registrados.
+- **Ponto Eletrônico:** Registro de ponto dos funcionários.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cada seção do menu é identificada com um ícone visual e uma descrição textual, facilitando o acesso rápido às funcionalidades do sistema.
+
+###### **Visualização de Entradas e Saídas**
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Página de entradas e saídas</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/prototipo_online/entradas-saidas.jpg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A página de **Entradas e Saídas** é a principal interface para consulta dos registros de acessos. Ela permite aos usuários:
+
+- **Pesquisar e Filtrar Registros:** Uma barra de pesquisa facilita a busca por registros específicos.
+- **Visualizar o Histórico:** Os dados são exibidos em uma tabela organizada com informações detalhadas, como:
+  - **Nome da Pessoa:** Identificação do usuário que realizou o acesso.
+  - **Cargo:** Função da pessoa (aluno, professor, etc.).
+  - **Data e Hora:** Quando o acesso foi registrado.
+  - **Dia da Semana:** Dia correspondente ao registro.
+  - **Porta:** Local ou área onde o acesso foi registrado.
+  - **Entrada/Saída:** Indicação se foi uma entrada ou saída.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa organização garante que os usuários possam visualizar facilmente os detalhes de cada evento de acesso.
+
+###### **Integração com o Backend**
+
+&nbsp;&nbsp;&nbsp;&nbsp;O front-end está integrado ao backend da aplicação por meio de **requisições à API**. Através dessa integração, os dados são carregados em tempo real, garantindo que os registros exibidos estejam sempre atualizados. A comunicação utiliza o **protocolo MQTT**, assegurando a confiabilidade no envio e recebimento das informações.
+
+###### **Funcionalidades Futuras**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Embora o protótipo atual já permita o acesso e a visualização dos registros de entradas e saídas, a arquitetura do front-end foi projetada para ser facilmente expandida. Futuras implementações vão incluir:
+
+- **Gráficos e Dashboards Interativos:** Para análise visual dos registros.
+- **Notificações em Tempo Real:** Alertas instantâneos de eventos importantes.
+- **Exportação de Dados:** Relatórios em formatos como PDF ou Excel.
+- **Gestão de Usuários:** Cadastro e gerenciamento direto pela interface.
+
+##### **3.4.4.5. Fluxos de Funcionamento**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Fluxos de funcionamento representam os processos operacionais de um sistema, demonstrando como os componentes interagem entre si em diferentes cenários. Esses fluxos são essenciais para entender a dinâmica e a sequência de ações necessárias para que o sistema desempenhe suas funções corretamente. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os fluxos de funcionamento foram organizados em cenários representativos e modelados com diagramas de sequência UML para maior clareza. Cada fluxo descreve a interação entre os componentes do sistema.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Diagrama UML referente ao fluxo de autenticação</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/prototipo_online/fluxo-autenticacao.jpg
+" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+O fluxo descrito no diagrama UML acima apresenta o processo de autenticação de acesso do usuário, seja aluno, funcionário ou responsável, através da biometria ou do cartão RFID, integrando componentes físicos e digitais. A seguir está o detalhamento dos processos:
+
+#### Fluxo de autenticação bem-sucedida
+1. O usuário aproxima o cartão RFID ou o dedo aos respectivos sensores.
+2. O leitor verifica as credenciais e envia ao ESP32 que o acesso foi autorizado.
+3. O ESP32 envia o comando para o atuador, abrindo a trava.
+4. Simultaneamente ao passo 3, o ESP32 manda um feedback visual e sonoro para o usuário, através de um painel LCD, um LED verde e um _buzzer_.
+5. O ESP32 envia o registro de acesso ao Broker. 
+6. O Broker envia o registro de acesso para o Backend da aplicação através da API.
+7. O Backend da aplicação envia para o banco de dados o registro para que fique armazenado.
+
+#### Fluxo de Autenticação Falha
+1. O usuário aproxima o cartão RFID ou o dedo aos respectivos sensores.
+2. O leitor verifica as credenciais e envia ao ESP32 que o acesso foi negado.
+3. O ESP32 manda um feedback visual e sonoro para o usuário, através de um painel LCD, um LED vermelho e um _buzzer_.
+4. O ESP32 não envia o comando de abertura para o atuador.
+5. O ESP32 envia o registro de tentativa de acesso ao Broker.
+6. O Broker envia o registro de tentativa de acesso para o Backend da aplicação através da API.
+7. O Backend da aplicação envia para o banco de dados o registro para que fique armazenado.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Diagrama UML referente ao fluxo de cadastro</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/prototipo_online/fluxo-cadastro.jpg
+" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um usuário novo, seja ele aluno, funcionário ou responsável no sistema. O diagrama engloba toda a arquitetura, desde a parte física (_hardware_) até as diversas partes do software. A seguir está o detalhamento dos processos:
+
+#### Fluxo de Inicial:
+
+1. Usuário informa ao gerente os seus dados para cadastro.
+2. O gerente registra os dados informados através de uma tela da aplicação web.
+3. O gerente pede para o usuário colocar o dedo no leitor biométrico.
+
+#### Caso de Sucesso:
+
+4. Os dados biométricos conseguem ser lidos pelo leitor.
+5. O leitor envia um feedback visual e sonoro positivo ao usuário, através de um display LCD, um LED verde e um _buzzer_.
+6. O Frontend da aplicação envia os dados registrados para o Backend através da API.
+7. De maneira simultânea ao passo 6, o leitor envia o ID criado para o usuário para o ESP, que envia o ID para o Backend da aplicação através da API.
+8. O Backend sintetiza esses dados em um único registro e envia ao banco de dados para que fique armazenado lá.
+
+#### Caso de falha na digital:
+
+4. O usuário tenta enviar seus dados biométricos ao dispositivo duas ou três vezes, mas o leitor não consegue reconhecê-lo.
+5. O gerente então registra que o usuário receberá um cartão RFID e seu respectivo ID na tela de Frontend da aplicação. 
+6. O gerente entrega ao usuário seu cartão RFID.
+7. O Frontend da aplicação envia ao Backend os dados já sintetizado com o ID.
+8. O Backend envia ao banco de dados os dados com o ID.
+
+##### **3.4.4.5. Casos de Teste**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
+
+&nbsp;&nbsp;&nbsp;&nbsp;Foi abordada uma variedade de testes com usuários, que são descritos no quadro a seguir.
+
+<br>
+<div align="center">
+<sup>Quadro X - Roteiro dos testes realizados</sup>
+<br>
+<br>
+
+| **Nº** | **Teste**                               | **Ação 1**                                              | **Ação 2**                                      | **Ação 3**                              | **Ação 4**                           | **Confirmação**      |
+|---------|-----------------------------------------|---------------------------------------------------------|------------------------------------------------|----------------------------------------|--------------------------------------|---------------------|
+| **1**   | **Cadastrar digital**                  | Selecionar opção "c" para cadastro                      | Indicar ID                                     | Posicionar digital 1ª vez              | Posicionar digital 2ª vez            | Confirmação         |
+| **2**   | **Tentar abrir a porta com digital**   | Selecionar opção "v" para verificação                   | Posicionar digital cadastrada sobre o sensor  | Aguardar tempo de leitura              |                                      | Confirmação         |
+| **3**   | **Limpar registro de digitais**        | Selecionar opção "d" para deleção de histórico          | Pressionar "s" para confirmar exclusão        |                                        |                                      | Confirmação         |
+| **4**   | **Cadastrar cartão RFID**              | Selecionar opção "1" para cadastro                      | Posicionar tag RFID próximo ao leitor         |                                        |                                      | Confirmação         |
+| **5**   | **Tentar abrir a porta com RFID**      | Selecionar opção "v" para verificação                   | Posicionar tag cadastrada sobre o leitor RFID | Aguardar tempo de leitura              |                                      | Confirmação         |
+| **6**   | **Limpar registro de RFID**            | Selecionar opção "4" para deleção de histórico          |                                                |                                        |                                      | Confirmação         |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes foram realizados durante o período de desenvolvivento da aula de UX, com a professora Bruna Mayer, e os resultados obtidos em cada etapa de cada teste podem ser visualizados na tabela a seguir:
+
+<br>
+<div align="center">
+<sup>Quadro XX - Resultados Teste 1: cadastro de digital</sup>
+<br>
+<br>
+
+| **Nome**          | **Perfil/Persona**                                           | **Resultado da Tarefa** | **Selecionar Opção "C" para Cadastro** | **Indicar ID**                                                                 | **Posicionar Digital 1ª Vez** | **Posicionar Digital 2ª Vez** | **Confirmação**             |
+|-------------------|--------------------------------------------------------------|-------------------------|----------------------------------------|-------------------------------------------------------------------------------|--------------------------------|--------------------------------|-----------------------------|
+| **Guilherme Carvalho** | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Inseriu um ID inválido (texto "gui"), depois colocou o ID 3000, também inválido. Por fim, inseriu o ID 230. | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Matheus Jorge**     | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" e Enter com sucesso     | Ficou confuso em relação ao que tinha que fazer após digitar "C", mas conseguiu realizar a tarefa com sucesso | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Enzo Salvador**     | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Inseriu o ID com facilidade                                                 | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Cibele Leal**       | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Ficou indecisa com o número para o ID                                        | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Danilo Martins**    | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Inseriu o ID com facilidade                                                 | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu confirmação         |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Resultados teste 2: abrir a porta com a digital</sup>
+<br>
+<br>
+
+| **Nome**            | **Resultado da Tarefa**          | **Selecionar Opção "V" para Verificação**                                                       | **Posicionar Digital Cadastrada sobre o Sensor Biométrico** | **Aguardar Tempo de Leitura** | **Confirmação**             | **Comentários**                                                          |
+|---------------------|----------------------------------|------------------------------------------------------------------------------------------------|-------------------------------------------------------------|-------------------------------|-------------------------------------|-------------------------------------------------------------------------|
+| **Guilherme Carvalho** | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        |                                                                         |
+| **Matheus Jorge**      | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        | Realizou um teste com digital não cadastrada e obteve feedback negativo |
+| **Enzo Salvador**      | Conseguiu com dificuldade        | Pressionou "V" com sucesso, mas o sistema travou. Teve que aguardar o retorno para prosseguir  | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        |                                                                         |
+| **Cibele Leal**        | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        |                                                                         |
+| **Danilo Martins**     | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        | Realizou um teste com digital não cadastrada e obteve feedback negativo |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 3: limpar registro de digitais</sup>
+<br>
+<br>
+
+| **Nome**            | **Resultado da Tarefa**           | **Selecionar Opção "D" para Deleção de Histórico**                          | **Pressionar "S" para Confirmar Exclusão**      | **Confirmação**             | **Comentários**                                                       |
+|---------------------|-----------------------------------|----------------------------------------------------------------------------|-------------------------------------------------|-------------------------------------|-----------------------------------------------------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "D" com sucesso, entrando no modo de deleção                    | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Matheus Jorge**      | Sucesso                           | Teve dificuldade em encontrar a opção de limpeza, mas conseguiu pressionar "D" | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "D" com sucesso, entrando no modo de deleção                    | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Cibele Leal**        | Sucesso                           | Pressionou "D" com sucesso, entrando no modo de deleção                    | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Danilo Martins**     | Sucesso                           | Pressionou "A", entrando no modo de deleção única de registro              | Confirmou o delete com o "S"                    | Recebeu a confirmação        | Testou apagar digital por digital e obteve sucesso                    |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 4: cadastro de cartão RFID</sup>
+<br>
+<br>
+
+| **Nome**              | **Resultado da Tarefa**           | **Selecionar Opção "1" para Cadastro de Cartão**                           | **Posicionar Cartão RFID**                                        | **Confirmação**             |
+|-----------------------|-----------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------|-----------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "1" com sucesso, entrando no modo cadastro de cartão           | Demorou a encontrar o sensor, mas aproximou o cartão            | Recebeu a confirmação       |
+| **Matheus Jorge**      | Sucesso                           | Teve dificuldade em encontrar a opção de cadastro                         | Posicionou o cartão com facilidade                               | Recebeu a confirmação       |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "1" com sucesso, entrando no modo cadastro de cartão           | Posicionou o cartão com facilidade                               | Recebeu a confirmação       |
+| **Cibele Leal**        | Conseguiu com dificuldade         | Teve dificuldade em encontrar a opção de cadastro                         | Posicionou o cartão com facilidade, mas o sistema falhou         | Recebeu a confirmação       |
+| **Danilo Martins**     | Conseguiu com dificuldade         | Pressionou "1" com sucesso, entrando no modo cadastro de cartão           | Posicionou o cartão com facilidade, mas o sistema falhou         | Recebeu a confirmação       |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 5: validação com RFID</sup>
+<br>
+<br>
+
+| **Nome**              | **Resultado da Tarefa**           | **Selecionar Opção "V" para Verificação**                               | **Posicionar Tag Cadastrada sobre o Leitor RFID**      | **Aguardar Tempo de Leitura**                               | **Confirmação**             |
+|-----------------------|-----------------------------------|------------------------------------------------------------------------|--------------------------------------------------------|------------------------------------------------------------|-----------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Colocou o cartão com sucesso                           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Matheus Jorge**      | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Cibele Leal**        | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Danilo Martins**     | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 6: remoção de cadastro de cartão RFID</sup>
+<br>
+<br>
+
+| **Nome**              | **Resultado da Tarefa**           | **Selecionar Opção "4" para Limpeza de Dados dos Cartões**                 | **Confirmação**                                | **Comentários**                                        |
+|-----------------------|-----------------------------------|----------------------------------------------------------------------------|-----------------------------------------------|-------------------------------------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
+| **Matheus Jorge**      | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         | Testou se o cartão estava descadastrado              |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
+| **Cibele Leal**        | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
+| **Danilo Martins**     | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         | Sugeriu adicionar confirmação para exclusão          |
+
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Após esses testes, os resultados foram analisados e resumidos no quadro a seguir, que resume e categoriza os principais problemas encontrados.
+
+<br>
+<div align="center">
+<sup>Quadro XX - Principais falhas e problemas acerca do sistema</sup>
+<br>
+<br>
+
+| **Tarefa**                         | **Severidade** | **Resumo do Ocorrido e Potenciais Melhorias**                                                                                       | **Participantes com Problema**             |
+|------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|
+| **4. Cadastrar cartão RFID**       | 3. Alta        | Problema de usabilidade: O sistema travou durante a execução do teste e o usuário foi incapaz de cadastrar novos cartões (provavelmente falha no sistema de armazenamento). A falha deve ser investigada e corrigida. | 4 (Cibele Leal) e 5 (Danilo Martins)  |
+| **6. Limpar registro de RFID**     | 3. Alta        | Sugestão: Adicionar sistema de confirmação antes de excluir uma tag RFID do sistema.                                           | 5 (Danilo Martins)                     |
+| 2. Tentar abrir a porta com digital | 2. Baixa       | Problema de usabilidade: O sistema travou durante a execução do teste. A causa deve ser investigada e, se possível, corrigida.    | 3 (Enzo Salvador)                      |
+| **1. Cadastrar digital**           | 1. Cosmética   | Problema de compreensão do conteúdo: Usuário tentou inserir um ID não numérico, apesar de indicadas as limitações do ID.        | 1 (Guilherme Carvalho)                 |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
 ### 3.4.4.1 Testes de guerrilha
 &nbsp;&nbsp;&nbsp;&nbsp;Ao desenvolver uma solução para um problema, é essencial avaliar se ela atende às necessidades do cliente e se o faz de maneira satisfatória. Muitas vezes, uma solução pode resolver o problema, mas apresentar uma usabilidade complexa, prejudicando a experiência do usuário.
