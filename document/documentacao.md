@@ -1914,7 +1914,9 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A validação dos casos de uso e das situações de uso demonstra a eficácia do sistema em diferentes condições, garantindo sua confiabilidade e robustez. Através de testes detalhados e da configuração de ambientes realistas, foi possível identificar e resolver potenciais problemas antes da implementação final. Com a publicação de logs em tempo real no broker MQTT e feedback visual no LCD, o sistema oferece uma experiência integrada e transparente para os usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;O Protótipo Físico Online demonstrou ser eficaz na integração de hardware e conectividade via MQTT para monitoramento remoto de acessos biométricos e por RFID. Os testes identificaram falhas específicas, como travamentos durante o cadastro de cartões RFID e a falta de confirmação na exclusão de registros, indicando pontos claros para melhorias.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Apesar dessas questões, a arquitetura modular, a confiabilidade da comunicação e os feedbacks em tempo real garantiram uma experiência de uso satisfatória. Com os ajustes sugeridos, o sistema estará ainda mais robusto e eficiente, atendendo às necessidades de controle de acesso em ambientes conectados.
 
 ### 3.4.4. Protótipo Físico do Projeto (online)
 
@@ -2372,6 +2374,29 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | **Enzo Salvador**      | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
 | **Cibele Leal**        | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
 | **Danilo Martins**     | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         | Sugeriu adicionar confirmação para exclusão          |
+
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Após esses testes, os resultados foram analisados e resumidos no quadro a seguir, que resume e categoriza os principais problemas encontrados.
+
+<br>
+<div align="center">
+<sup>Quadro XX - Principais falhas e problemas acerca do sistema</sup>
+<br>
+<br>
+
+| **Tarefa**                         | **Severidade** | **Resumo do Ocorrido e Potenciais Melhorias**                                                                                       | **Participantes com Problema**             |
+|------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|
+| **4. Cadastrar cartão RFID**       | 3. Alta        | Problema de usabilidade: O sistema travou durante a execução do teste e o usuário estava incapaz de cadastrar novos cartões (provavelmente falha no sistema de armazenamento). A falha deve ser investigada e corrigida. | 4 (Cibele Leal) e 5 (Danilo Martins)  |
+| **6. Limpar registro de RFID**     | 3. Alta        | Sugestão: Adicionar sistema de confirmação antes de excluir uma tag RFID do sistema.                                           | 5 (Danilo Martins)                     |
+| 2. Tentar abrir a porta com digital | 2. Baixa       | Problema de usabilidade: O sistema travou durante a execução do teste. A causa deve ser investigada e, se possível, corrigida.    | 3 (Enzo Salvador)                      |
+| **1. Cadastrar digital**           | 1. Cosmética   | Problema de compreensão do conteúdo: Usuário tentou inserir um ID não numérico, apesar de indicadas as limitações do ID.        | 1 (Guilherme Carvalho)                 |
 
 <br>
 <br>
