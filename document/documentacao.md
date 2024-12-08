@@ -1962,7 +1962,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <sub>Figura XX - Arquitetura do protótipo online</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/prototipo_online/prototipo-online.jpg" alt='X' width="100%">
+<img src="../assets/secao_3/arquitetura/ArquiteturaDoPrototipo.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
