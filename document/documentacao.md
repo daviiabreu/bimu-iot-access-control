@@ -1339,7 +1339,7 @@ switch (comando) {
 
 #### 3.4.2.3. Casos de teste
 
-&nbsp;&nbsp;&nbCasos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
+&nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a seguir, no Quadro 15, estão reunidos os casos de teste elaborados para as funcionalidades anteriormente descritas juntamente com testes relacionados a integração dessas partes:
 
@@ -1968,12 +1968,12 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 <br>
 
-Para informações mais detalhadas, consulte a [seção 3.3.4](#c4).
+&nbsp;&nbsp;&nbsp;&nbsp;Para informações mais detalhadas, consulte a [seção 3.3.4](#c4).
 
 
 ##### **Camada de Dispositivos Físicos**
 
-Os dispositivos físicos são responsáveis por capturar dados e interagir com os usuários. Cada componente foi escolhido para atender aos requisitos funcionais e oferecer confiabilidade na operação do sistema:
+&nbsp;&nbsp;&nbsp;&nbsp;Os dispositivos físicos são responsáveis por capturar dados e interagir com os usuários. Cada componente foi escolhido para atender aos requisitos funcionais e oferecer confiabilidade na operação do sistema:
 
 1. **ESP32:** Microcontrolador central responsável por gerenciar a comunicação entre sensores, dispositivos de feedback e o broker MQTT.
 2. **Sensor Biométrico:** Captura impressões digitais para autenticação e cadastro.
@@ -2068,11 +2068,11 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
    - Dados são exibidos em tempo real na interface web.  
    - Suporte para exportação de relatórios.
 
-Dessa forma, esta arquitetura foi projetada para garantir **segurança**, **desempenho** e **escalabilidade** no controle de acesso. A integração entre hardware, software e interface web proporciona uma solução eficiente e de fácil uso. 
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, esta arquitetura foi projetada para garantir **segurança**, **desempenho** e **escalabilidade** no controle de acesso. A integração entre hardware, software e interface web proporciona uma solução eficiente e de fácil uso. 
 
 ##### **3.4.4.4. Front-End da Aplicação**
 
-O front-end da aplicação do protótipo online foi desenvolvido com o objetivo de oferecer uma interface intuitiva e eficiente para monitorar e gerenciar os dados de entradas e saídas registrados pelo dispositivo físico. Neste estágio do protótipo, já é possível acessar o menu principal e visualizar os registros de acessos em tempo real, garantindo uma experiência de uso fluida e informativa.
+&nbsp;&nbsp;&nbsp;&nbsp;O front-end da aplicação do protótipo online foi desenvolvido com o objetivo de oferecer uma interface intuitiva e eficiente para monitorar e gerenciar os dados de entradas e saídas registrados pelo dispositivo físico. Neste estágio do protótipo, já é possível acessar o menu principal e visualizar os registros de acessos em tempo real, garantindo uma experiência de uso fluida e informativa.
 
 ###### **Interface de Navegação**
 
@@ -2090,7 +2090,7 @@ O front-end da aplicação do protótipo online foi desenvolvido com o objetivo 
 
 <br>
 
-O sistema apresenta um **menu lateral** que permite aos usuários navegar facilmente entre as seções principais da aplicação. As opções disponíveis incluem:
+&nbsp;&nbsp;&nbsp;&nbsp;O sistema apresenta um **menu lateral** que permite aos usuários navegar facilmente entre as seções principais da aplicação. As opções disponíveis incluem:
 
 - **Home:** Página inicial do sistema.
 - **Dashboard:** Exibe análises e estatísticas relacionadas aos registros.
@@ -2100,7 +2100,7 @@ O sistema apresenta um **menu lateral** que permite aos usuários navegar facilm
 - **Entradas e Saídas:** Histórico de acessos registrados.
 - **Ponto Eletrônico:** Registro de ponto dos funcionários.
 
-Cada seção do menu é identificada com um ícone visual e uma descrição textual, facilitando o acesso rápido às funcionalidades do sistema.
+&nbsp;&nbsp;&nbsp;&nbsp;Cada seção do menu é identificada com um ícone visual e uma descrição textual, facilitando o acesso rápido às funcionalidades do sistema.
 
 ###### **Visualização de Entradas e Saídas**
 
@@ -2118,7 +2118,7 @@ Cada seção do menu é identificada com um ícone visual e uma descrição text
 
 <br>
 
-A página de **Entradas e Saídas** é a principal interface para consulta dos registros de acessos. Ela permite aos usuários:
+&nbsp;&nbsp;&nbsp;&nbsp;A página de **Entradas e Saídas** é a principal interface para consulta dos registros de acessos. Ela permite aos usuários:
 
 - **Pesquisar e Filtrar Registros:** Uma barra de pesquisa facilita a busca por registros específicos.
 - **Visualizar o Histórico:** Os dados são exibidos em uma tabela organizada com informações detalhadas, como:
@@ -2129,15 +2129,15 @@ A página de **Entradas e Saídas** é a principal interface para consulta dos r
   - **Porta:** Local ou área onde o acesso foi registrado.
   - **Entrada/Saída:** Indicação se foi uma entrada ou saída.
 
-Essa organização garante que os usuários possam visualizar facilmente os detalhes de cada evento de acesso.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa organização garante que os usuários possam visualizar facilmente os detalhes de cada evento de acesso.
 
 ###### **Integração com o Backend**
 
-O front-end está integrado ao backend da aplicação por meio de **requisições à API**. Através dessa integração, os dados são carregados em tempo real, garantindo que os registros exibidos estejam sempre atualizados. A comunicação utiliza o **protocolo MQTT**, assegurando a confiabilidade no envio e recebimento das informações.
+&nbsp;&nbsp;&nbsp;&nbsp;O front-end está integrado ao backend da aplicação por meio de **requisições à API**. Através dessa integração, os dados são carregados em tempo real, garantindo que os registros exibidos estejam sempre atualizados. A comunicação utiliza o **protocolo MQTT**, assegurando a confiabilidade no envio e recebimento das informações.
 
 ###### **Funcionalidades Futuras**
 
-Embora o protótipo atual já permita o acesso e a visualização dos registros de entradas e saídas, a arquitetura do front-end foi projetada para ser facilmente expandida. Futuras implementações vão incluir:
+&nbsp;&nbsp;&nbsp;&nbsp;Embora o protótipo atual já permita o acesso e a visualização dos registros de entradas e saídas, a arquitetura do front-end foi projetada para ser facilmente expandida. Futuras implementações vão incluir:
 
 - **Gráficos e Dashboards Interativos:** Para análise visual dos registros.
 - **Notificações em Tempo Real:** Alertas instantâneos de eventos importantes.
@@ -2146,17 +2146,18 @@ Embora o protótipo atual já permita o acesso e a visualização dos registros 
 
 ##### **3.4.4.5. Fluxos de Funcionamento**
 
-Os fluxos de funcionamento foram organizados em cenários representativos e modelados com diagramas de sequência UML para maior clareza. Cada fluxo descreve a interação entre os componentes do sistema.
+&nbsp;&nbsp;&nbsp;&nbsp;Fluxos de funcionamento representam os processos operacionais de um sistema, demonstrando como os componentes interagem entre si em diferentes cenários. Esses fluxos são essenciais para entender a dinâmica e a sequência de ações necessárias para que o sistema desempenhe suas funções corretamente. 
 
-###### **Fluxo 1: NOME DO FLUXO**
+&nbsp;&nbsp;&nbsp;&nbsp;Os fluxos de funcionamento foram organizados em cenários representativos e modelados com diagramas de sequência UML para maior clareza. Cada fluxo descreve a interação entre os componentes do sistema.
 
 <br>
 
 <div align="center">
-<sub>Figura XX - DESCRIÇÃO</sub>
+<sub>Figura XX - Diagrama UML referente ao fluxo de autenticação</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/fluxo-autenticacao.jpg
+" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2164,18 +2165,34 @@ Os fluxos de funcionamento foram organizados em cenários representativos e mode
 
 <br>
 
-Descrição do diagrama UML aqui.
+O fluxo descrito no diagrama UML acima apresenta o processo de autenticação de acesso do usuário, seja aluno, funcionário ou responsável, através da biometria ou do cartão RFID, integrando componentes físicos e digitais. A seguir está o detalhamento dos processos:
 
-###### **Fluxo 2: NOME FLUXO 2**
+#### Fluxo de autenticação bem-sucedidda
+1. O usuário aproxima o cartão RFID ou o dedo aos respectivos sensores.
+2. O leitor verifica as credenciais e envia ao ESP32 que o acesso foi autorizado.
+3. O ESP32 envia o comando para o atuador, abrindo a trava.
+4. Simultaneamente ao passo 3, o ESP32 manda um feedback visual e sonoro para o usuário, através de um painel LCD, um LED verde e um _buzzer_.
+5. O ESP32 envia o registro de acesso ao Broker. 
+6. O Broker envia o registro de acesso para o Backend da aplicação através da API.
+7. O Backend da aplicação envia para o banco de dados o registro para que fique armazenado.
 
+#### Fluxo de Autenticação Falha
+1. O usuário aproxima o cartão RFID ou o dedo aos respectivos sensores.
+2. O leitor verifica as credenciais e envia ao ESP32 que o acesso foi negado.
+3. O ESP32 manda um feedback visual e sonoro para o usuário, através de um painel LCD, um LED vermelho e um _buzzer_.
+4. O ESP32 não envia o comando de abertura para o atuador.
+5. O ESP32 envia o registro de tentativa de acesso ao Broker.
+6. O Broker envia o registro de tentativa de acesso para o Backend da aplicação através da API.
+7. O Backend da aplicação envia para o banco de dados o registro para que fique armazenado.
 
 <br>
 
 <div align="center">
-<sub>Figura XX - DESCRIÇÃO</sub>
+<sub>Figura XX - Diagrama UML referente ao fluxo de cadastro</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/fluxo-cadastro.jpg
+" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2183,11 +2200,37 @@ Descrição do diagrama UML aqui.
 
 <br>
 
-Descrição do diagrama UML 2 aqui.
+O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um usuário novo, seja ele aluno, funcionário ou responsável no sistema. O diagrama engloba toda a arquitetura, desde a parte física (_hardware_) até as diversas partes do software. A seguir está o detalhamento dos processos:
+
+#### Fluxo de Inicial:
+
+1. Usuário informa ao gerente os seus dados para cadastro.
+2. O gerente registra os dados informados através de uma tela da aplicação web.
+3. O gerente pede para o usuário colocar o dedo no leitor biométrico.
+
+#### Caso de Sucesso:
+
+4. Os dados biométricos conseguem ser lidos pelo leitor.
+5. O leitor envia um feedback visual e sonoro positivo ao usuário, através de um display LCD, um LED verde e um _buzzer_.
+6. O Frontend da aplicação envia os dados registrados para o Backend através da API.
+7. De maneira simultânea ao passo 6, o leitor envia o ID criado para o usuário para o ESP, que envia o ID para o Backend da aplicação através da API.
+8. O Backend sintetiza esses dados em um único registro e envia ao banco de dados para que fique armazenado lá.
+
+#### Caso de falha na digital:
+
+4. O usuário tenta enviar seus dados biométricos ao dispositivo duas ou três vezes, mas não o leitor não consegue reconhecê-lo.
+5. O gerente então registra que o usuário receberá um cartão RFID e seu respectivo ID na tela de Frontend da aplicação. 
+6. O gerente entrega ao usuário seu cartão RFID.
+7. O Frontend da aplicação envia ao Backend os dados já sintetizado com o ID.
+8. O Backend envia ao banco de dados os dados com o ID.
+
+
 
 ##### **3.4.4.5. Casos de Teste**
 
-COLOCAR CASOS DE TESTE BASEADOS NOS DIAGRAMAS AQUI
+&nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
+
+
 
 ##### **Conclusão**
 
