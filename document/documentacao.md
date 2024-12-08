@@ -105,7 +105,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 <img src="../assets/secao_3/negocios/forcas-porter.png" alt="Cinco Forças de Porter">
 <br>
 <br>
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
@@ -250,7 +250,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2108,7 +2108,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 2. **Camada de Comunicação**
 3. **Camada de Aplicação e Banco de Dados**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essas camadas podem ser visualaizadas na imagem a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp;Essas camadas podem ser visualizadas na imagem a seguir:
 
 <br>
 
@@ -2323,7 +2323,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 
 O fluxo descrito no diagrama UML acima apresenta o processo de autenticação de acesso do usuário, seja aluno, funcionário ou responsável, através da biometria ou do cartão RFID, integrando componentes físicos e digitais. A seguir está o detalhamento dos processos:
 
-#### Fluxo de autenticação bem-sucedidda
+#### Fluxo de autenticação bem-sucedida
 1. O usuário aproxima o cartão RFID ou o dedo aos respectivos sensores.
 2. O leitor verifica as credenciais e envia ao ESP32 que o acesso foi autorizado.
 3. O ESP32 envia o comando para o atuador, abrindo a trava.
@@ -2374,7 +2374,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 #### Caso de falha na digital:
 
-4. O usuário tenta enviar seus dados biométricos ao dispositivo duas ou três vezes, mas não o leitor não consegue reconhecê-lo.
+4. O usuário tenta enviar seus dados biométricos ao dispositivo duas ou três vezes, mas o leitor não consegue reconhecê-lo.
 5. O gerente então registra que o usuário receberá um cartão RFID e seu respectivo ID na tela de Frontend da aplicação. 
 6. O gerente entrega ao usuário seu cartão RFID.
 7. O Frontend da aplicação envia ao Backend os dados já sintetizado com o ID.
@@ -2404,7 +2404,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2427,7 +2427,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2448,7 +2448,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2469,7 +2469,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2490,7 +2490,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2511,7 +2511,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2533,7 +2533,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
@@ -2547,7 +2547,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 | **Tarefa**                         | **Severidade** | **Resumo do Ocorrido e Potenciais Melhorias**                                                                                       | **Participantes com Problema**             |
 |------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|
-| **4. Cadastrar cartão RFID**       | 3. Alta        | Problema de usabilidade: O sistema travou durante a execução do teste e o usuário estava incapaz de cadastrar novos cartões (provavelmente falha no sistema de armazenamento). A falha deve ser investigada e corrigida. | 4 (Cibele Leal) e 5 (Danilo Martins)  |
+| **4. Cadastrar cartão RFID**       | 3. Alta        | Problema de usabilidade: O sistema travou durante a execução do teste e o usuário foi incapaz de cadastrar novos cartões (provavelmente falha no sistema de armazenamento). A falha deve ser investigada e corrigida. | 4 (Cibele Leal) e 5 (Danilo Martins)  |
 | **6. Limpar registro de RFID**     | 3. Alta        | Sugestão: Adicionar sistema de confirmação antes de excluir uma tag RFID do sistema.                                           | 5 (Danilo Martins)                     |
 | 2. Tentar abrir a porta com digital | 2. Baixa       | Problema de usabilidade: O sistema travou durante a execução do teste. A causa deve ser investigada e, se possível, corrigida.    | 3 (Enzo Salvador)                      |
 | **1. Cadastrar digital**           | 1. Cosmética   | Problema de compreensão do conteúdo: Usuário tentou inserir um ID não numérico, apesar de indicadas as limitações do ID.        | 1 (Guilherme Carvalho)                 |
@@ -2555,7 +2555,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 <br>
 
-<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
 </div>
 
