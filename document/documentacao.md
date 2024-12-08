@@ -1928,7 +1928,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <sub>Figura XX - Protótipo físico Online</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/prototipo-online.jpg" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -1960,7 +1960,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <sub>Figura XX - Arquitetura do protótipo online</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/prototipo-online.jpg" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2082,7 +2082,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 <sub>Figura XX - Menu com interface de navegação</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/dashboard.jpg" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2110,7 +2110,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 <sub>Figura XX - Página de entradas e saídas</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/CAMINHO/NOME.png" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/entradas-saidas.jpg" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2232,7 +2232,6 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 
 
-##### **Conclusão**
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
