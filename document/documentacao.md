@@ -2224,14 +2224,161 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 7. O Frontend da aplicação envia ao Backend os dados já sintetizado com o ID.
 8. O Backend envia ao banco de dados os dados com o ID.
 
-
-
 ##### **3.4.4.5. Casos de Teste**
 
 &nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
+&nbsp;&nbsp;&nbsp;&nbsp;Foi abordada uma variedade de testes com usuários, que são descritos no quadro a seguir.
 
+<br>
+<div align="center">
+<sup>Quadro X - Roteiro dos testes realizados</sup>
+<br>
+<br>
 
+| **Nº** | **Teste**                               | **Ação 1**                                              | **Ação 2**                                      | **Ação 3**                              | **Ação 4**                           | **Confirmação**      |
+|---------|-----------------------------------------|---------------------------------------------------------|------------------------------------------------|----------------------------------------|--------------------------------------|---------------------|
+| **1**   | **Cadastrar digital**                  | Selecionar opção "c" para cadastro                      | Indicar ID                                     | Posicionar digital 1ª vez              | Posicionar digital 2ª vez            | Confirmação         |
+| **2**   | **Tentar abrir a porta com digital**   | Selecionar opção "v" para verificação                   | Posicionar digital cadastrada sobre o sensor  | Aguardar tempo de leitura              |                                      | Confirmação         |
+| **3**   | **Limpar registro de digitais**        | Selecionar opção "d" para deleção de histórico          | Pressionar "s" para confirmar exclusão        |                                        |                                      | Confirmação         |
+| **4**   | **Cadastrar cartão RFID**              | Selecionar opção "1" para cadastro                      | Posicionar tag RFID próximo ao leitor         |                                        |                                      | Confirmação         |
+| **5**   | **Tentar abrir a porta com RFID**      | Selecionar opção "v" para verificação                   | Posicionar tag cadastrada sobre o leitor RFID | Aguardar tempo de leitura              |                                      | Confirmação         |
+| **6**   | **Limpar registro de RFID**            | Selecionar opção "4" para deleção de histórico          |                                                |                                        |                                      | Confirmação         |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes foram realizados durante o período de desenvolvivento da aula de UX, com a professora Bruna Mayer, e os resultados obtidos em cada etapa de cada teste podem ser visualizados na tabela a seguir:
+
+<br>
+<div align="center">
+<sup>Quadro XX - Resultados Teste 1: cadastro de digital</sup>
+<br>
+<br>
+
+| **Nome**          | **Perfil/Persona**                                           | **Resultado da Tarefa** | **Selecionar Opção "C" para Cadastro** | **Indicar ID**                                                                 | **Posicionar Digital 1ª Vez** | **Posicionar Digital 2ª Vez** | **Confirmação**             |
+|-------------------|--------------------------------------------------------------|-------------------------|----------------------------------------|-------------------------------------------------------------------------------|--------------------------------|--------------------------------|-----------------------------|
+| **Guilherme Carvalho** | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Inseriu um ID inválido (texto "gui"), depois colocou o ID 3000, também inválido. Por fim, inseriu o ID 230. | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Matheus Jorge**     | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" e Enter com sucesso     | Ficou confuso em relação ao que tinha que fazer após digitar "C", mas conseguiu realizar a tarefa com sucesso | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Enzo Salvador**     | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Inseriu o ID com facilidade                                                 | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Cibele Leal**       | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Ficou indecisa com o número para o ID                                        | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu a confirmação       |
+| **Danilo Martins**    | Aluno do 1° ano. Atuou no papel de alguém que deve realizar o cadastro de estudantes | Sucesso                 | Pressionou "C" com sucesso             | Inseriu o ID com facilidade                                                 | Posicionou com sucesso        | Posicionou com sucesso        | Recebeu confirmação         |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Resultados teste 2: abrir a porta com a digital</sup>
+<br>
+<br>
+
+| **Nome**            | **Resultado da Tarefa**          | **Selecionar Opção "V" para Verificação**                                                       | **Posicionar Digital Cadastrada sobre o Sensor Biométrico** | **Aguardar Tempo de Leitura** | **Confirmação**             | **Comentários**                                                          |
+|---------------------|----------------------------------|------------------------------------------------------------------------------------------------|-------------------------------------------------------------|-------------------------------|-------------------------------------|-------------------------------------------------------------------------|
+| **Guilherme Carvalho** | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        |                                                                         |
+| **Matheus Jorge**      | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        | Realizou um teste com digital não cadastrada e obteve feedback negativo |
+| **Enzo Salvador**      | Conseguiu com dificuldade        | Pressionou "V" com sucesso, mas o sistema travou. Teve que aguardar o retorno para prosseguir  | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        |                                                                         |
+| **Cibele Leal**        | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        |                                                                         |
+| **Danilo Martins**     | Sucesso                          | Pressionou "V" com sucesso, entrando no modo de verificação                                     | Posicionou corretamente                                     | Aguardou a leitura            | Recebeu a confirmação        | Realizou um teste com digital não cadastrada e obteve feedback negativo |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 3: limpar registro de digitais</sup>
+<br>
+<br>
+
+| **Nome**            | **Resultado da Tarefa**           | **Selecionar Opção "D" para Deleção de Histórico**                          | **Pressionar "S" para Confirmar Exclusão**      | **Confirmação**             | **Comentários**                                                       |
+|---------------------|-----------------------------------|----------------------------------------------------------------------------|-------------------------------------------------|-------------------------------------|-----------------------------------------------------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "D" com sucesso, entrando no modo de deleção                    | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Matheus Jorge**      | Sucesso                           | Teve dificuldade em encontrar a opção de limpeza, mas conseguiu pressionar "D" | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "D" com sucesso, entrando no modo de deleção                    | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Cibele Leal**        | Sucesso                           | Pressionou "D" com sucesso, entrando no modo de deleção                    | Confirmou o delete com o "S"                    | Recebeu a confirmação        |                                                                       |
+| **Danilo Martins**     | Sucesso                           | Pressionou "A", entrando no modo de deleção única de registro              | Confirmou o delete com o "S"                    | Recebeu a confirmação        | Testou apagar digital por digital e obteve sucesso                    |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 4: cadastro de cartão RFID</sup>
+<br>
+<br>
+
+| **Nome**              | **Resultado da Tarefa**           | **Selecionar Opção "1" para Cadastro de Cartão**                           | **Posicionar Cartão RFID**                                        | **Confirmação**             |
+|-----------------------|-----------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------|-----------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "1" com sucesso, entrando no modo cadastro de cartão           | Demorou a encontrar o sensor, mas aproximou o cartão            | Recebeu a confirmação       |
+| **Matheus Jorge**      | Sucesso                           | Teve dificuldade em encontrar a opção de cadastro                         | Posicionou o cartão com facilidade                               | Recebeu a confirmação       |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "1" com sucesso, entrando no modo cadastro de cartão           | Posicionou o cartão com facilidade                               | Recebeu a confirmação       |
+| **Cibele Leal**        | Conseguiu com dificuldade         | Teve dificuldade em encontrar a opção de cadastro                         | Posicionou o cartão com facilidade, mas o sistema falhou         | Recebeu a confirmação       |
+| **Danilo Martins**     | Conseguiu com dificuldade         | Pressionou "1" com sucesso, entrando no modo cadastro de cartão           | Posicionou o cartão com facilidade, mas o sistema falhou         | Recebeu a confirmação       |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 5: validação com RFID</sup>
+<br>
+<br>
+
+| **Nome**              | **Resultado da Tarefa**           | **Selecionar Opção "V" para Verificação**                               | **Posicionar Tag Cadastrada sobre o Leitor RFID**      | **Aguardar Tempo de Leitura**                               | **Confirmação**             |
+|-----------------------|-----------------------------------|------------------------------------------------------------------------|--------------------------------------------------------|------------------------------------------------------------|-----------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Colocou o cartão com sucesso                           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Matheus Jorge**      | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Cibele Leal**        | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+| **Danilo Martins**     | Sucesso                           | Pressionou "V" com sucesso, entrando no modo de verificação            | Conseguiu posicionar o cartão com facilidade           | Aguardou a leitura (tempo de espera menor que o sensor biométrico) | Recebeu a confirmação       |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
+
+<br>
+<div align="center">
+<sup>Quadro XX - Teste 6: remoção de cadastro de cartão RFID</sup>
+<br>
+<br>
+
+| **Nome**              | **Resultado da Tarefa**           | **Selecionar Opção "4" para Limpeza de Dados dos Cartões**                 | **Confirmação**                                | **Comentários**                                        |
+|-----------------------|-----------------------------------|----------------------------------------------------------------------------|-----------------------------------------------|-------------------------------------------------------|
+| **Guilherme Carvalho** | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
+| **Matheus Jorge**      | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         | Testou se o cartão estava descadastrado              |
+| **Enzo Salvador**      | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
+| **Cibele Leal**        | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         |                                                       |
+| **Danilo Martins**     | Sucesso                           | Pressionou "4" com sucesso, entrando na limpeza de dados dos cartões       | Recebeu a confirmação                         | Sugeriu adicionar confirmação para exclusão          |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelos grupo BiMu (2024)</sup>
+
+</div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
