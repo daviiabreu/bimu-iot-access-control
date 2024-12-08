@@ -2076,6 +2076,41 @@ _Aqui você deve registrar diversas situações de uso de seu sistema como um to
 **Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
+### 3.4.4.1 Testes de guerrilha
+&nbsp;&nbsp;&nbsp;&nbsp;Ao desenvolver uma solução para um problema, é essencial avaliar se ela atende às necessidades do cliente e se o faz de maneira satisfatória. Muitas vezes, uma solução pode resolver o problema, mas apresentar uma usabilidade complexa, prejudicando a experiência do usuário.
+&nbsp;&nbsp;&nbsp;&nbsp;Para evitar falhas na solução e garantir uma boa usabilidade, realizamos os seguintes casos de teste:
+
+| Teste | Objetivo                         | Etapas                                                                                                                                                             |
+|:-----:|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1     | Cadastrar digital                | 1. Selecionar opção "c" para cadastro; <br> 2. Indicar ID; <br> 3. Posicionar digital 1° vez; <br> 4. Posicionar digital 2° vez; <br> 5. Confirmação;              |
+| 2     | Tentar abrir a porta com digital | 1. Selecionar opção "v" para verificação; <br> 2. Posicionar digital cadastrada sobre o sensor biométrico; <br> 3. Aguardar tempo de leitura; <br> 4. Confirmação; |
+| 3     | Limpar registro de digitais      | 1. Selecionar opção "d" para deleção de histórico; <br> 2. Pressionar "s" para confirmar o exclusão do histórico de digitais; <br> 3. Confirmação;                 |
+| 4     | Cadastrar cartão RFID            | 1. Selecionar opção "1" para cadastro; <br> 2. Posicionar tag RFID próximo ao leitor; 3. Confirmação;                                                              |
+| 5     | Tentar abrir a porta com RFID    | 1. Selecionar opção "v" para verificação; <br> 2. Posicionar tag cadastrada sobre o leitor RFID; <br> 3. Aguardar tempo de leitura; <br> 4. Confirmação;           |
+| 6     | Limpar registro de RFID;         | 1. Selecionar opção "4" para deleção de histórico; <br> 2. Confirmação;                                                                                            |
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; Após a aplicação dos testes, obtivemos as seguintes ocorrências de falhas:
+
+| Ocorrência | Teste | Descrição                                                                                                                | Testador           |
+|:----------:|:-----:|------------------------------------------------------------------------------------------------------------------------|------------------|
+| 1          | 1     | Compreensão: Inseriu um ID inválido (texto "gui"), depois colocou o ID 3000, também inválido. Por fim, inseriu o ID 230. | Guilherme Carvalho |
+| 2          | 2     | Técnico: Pressionou "V" com sucesso, mas o sistema travou. Teve que aguardar o retorno para prosseguir com os testes     | Enzo Salvador      |
+| 3          | 4     | Compreensão: Teve dificuldade em encontrar a opção de cadastro                                                           | Cibele Leal        |
+| 4          | 4     | Técnico: Posicionou o cartão com facilidade, mas o sistema falhou                                                        | Danilo Martins     | 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com esses resultados, houve a seguinte proposta de solução para os problemas identificados:
+
+| Proposta de solução | Ocorrência | Descrição                                                       |   |
+|:-------------------:|:----------:|---------------------------------------------------------------|:---:|
+| 1                   | 1          | Adicionar texto de retorno caso o usuário insira um ID inválido |   |
+| 2                   | 2          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
+| 3                   | 3          | Desenvolver menu mais intuitivo para o usuário                  |   |
+| 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
+  
+
+Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
+
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
