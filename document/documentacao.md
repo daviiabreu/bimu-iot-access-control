@@ -483,7 +483,7 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido.
 
-### 3.1.7. Bill of Material (BOM) (sprint 4)
+### 3.1.7. Bill of Material (BOM)
 
 &nbsp;&nbsp;&nbsp;O Bill of Materials (BOM) ou Lista de Materiais é um método utilizado para listar detalhadamente todos os componentes e materiais necessários para o desenvolvimento do protótipo do projeto. Isso visa garantir uma gestão eficaz e o controle dos recursos, facilitando a estimativa de custos, a organização do desenvolvimento e a execução do projeto. O BOM é uma representação detalhada de todos os componentes, peças, subconjuntos e materiais necessários para a produção de um produto. Ele inclui informações sobre a quantidade de cada item, suas descrições, números de peça, fornecedores e outras informações relevantes. Além disso, o BOM pode ser utilizado em diferentes fases do ciclo de vida do produto, desde o planejamento inicial até a produção em série e manutenção.
 
@@ -897,7 +897,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução é totalmente finalizada, englobando todos os requisitos não funcionais e funcionais desenvolvidos anteriormente, além de contar com o planejamento geral do software, detalhando pontos especificos como a utilização do HiveMQ para o MQTT, a utilização da MariaDB para o banco de dados ou o React para o desenvolvimento do frontend.
 
-### 3.3.4. Arquitetura do Protótipo(sprint 4)
+### 3.3.4. Arquitetura do Protótipo
 
 [Video da arquitetura detalhada](https://drive.google.com/file/d/13kfvuA35JwizDxdHeIlZHTzS462vWKi6/view?usp=sharing)
 
