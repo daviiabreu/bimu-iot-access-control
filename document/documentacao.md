@@ -485,7 +485,55 @@ Para os fins desta Política de Privacidade:
 
 ### 3.1.7. Bill of Material (BOM) (sprint 4)
 
-\_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
+&nbsp;&nbsp;&nbsp;O Bill of Materials (BOM) ou Lista de Materiais é um método utilizado para listar detalhadamente todos os componentes e materiais necessários para o desenvolvimento do protótipo do projeto. Isso visa garantir uma gestão eficaz e o controle dos recursos, facilitando a estimativa de custos, a organização do desenvolvimento e a execução do projeto. O BOM é uma representação detalhada de todos os componentes, peças, subconjuntos e materiais necessários para a produção de um produto. Ele inclui informações sobre a quantidade de cada item, suas descrições, números de peça, fornecedores e outras informações relevantes. Além disso, o BOM pode ser utilizado em diferentes fases do ciclo de vida do produto, desde o planejamento inicial até a produção em série e manutenção.
+
+&nbsp;&nbsp;&nbsp;Uma das principais vantagens do uso de um BOM é a melhoria na precisão da gestão de estoques. Ao detalhar todos os materiais necessários para a produção, as empresas conseguem planejar de forma mais eficaz os níveis de estoque, minimizando o risco de falta ou excesso de componentes. Isso resulta em uma redução significativa dos custos operacionais, além de evitar desperdícios e otimizar a utilização de recursos. Um BOM detalhado também facilita o planejamento de aquisições, o que mantem a continuidade dos processos produtivos sem interrupções.
+
+&nbsp;&nbsp;&nbsp;Para este projeto, será necessário prever todos os componentes de hardware e software que integrarão o sistema de controle de acesso e frequência através de leitura biométrica. Um exemplo de componente que faz parte desta lista é a PCB [(Placa de Circuito Impresso)](https://www.kmabrasil.com.br/blog/o-que-e-um-pcb-e-por-que-precisamos-deles?srsltid=AfmBOopvE3m4b4QqdCniiWg_urknSmyZdMCI1S_PB4RMA4iTdJfaauBz). A PCB é útil para fazer a integração dos diversos componentes eletrônicos, como sensores biométricos e microcontroladores. Ela serve como a base para a montagem dos circuitos eletrônicos, sendo um item importante na definição dos custos e da complexidade da montagem do protótipo.
+
+&nbsp;&nbsp;&nbsp;A inclusão detalhada de todos os componentes no BOM, como a PCB, oferece uma visão clara dos recursos necessários, permitindo melhor controle de custos, planejamento de aquisições e otimização da produção. Isso garante que todos os itens estejam disponíveis e integrados conforme o planejado, minimizando riscos e atrasos. Abaixo, encontra-se a imagem do BOM desenvolvido para o projeto **IoT** de acordo com a [solução proposta](#12-proposta-da-solução) (figura x). 
+
+<br>
+
+<div align="center">
+<sub>Figura X - Bill of Material</sub>
+<img src="../assets/secao_3/bom/bom.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo BIMU (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;De acordo com o BOM apresentado que pode ser acessado através deste [BOM](https://docs.google.com/spreadsheets/d/1i84_nvifDeWDzZvR_gDkoUcV6MMNjxAE/edit?usp=sharing&ouid=110519082548136774298&rtpof=true&sd=true), são descritos os componentes que serão utilizados no projeto de IoT desenvolvido para o parceiro. Cada item desempenha um papel na funcionalidade e na eficiência do controle de acesso. A seleção e identificação de componentes foram realizadas após uma pesquisa para garantir a adequação às necessidades do projeto. A seguir é detalhado os componentes utilizados:
+
+#### **Microcontrolador:**
+1. **ESP-32 Wroom 32u**:
+   - O ESP-32 Wroom 32u é um microcontrolador de baixo custo e alta performance, ideal para projetos de IoT devido à sua capacidade de conectar-se a redes Wi-Fi e Bluetooth. Ele possui múltiplos núcleos, o que permite a execução de tarefas simultâneas, como processamento de dados dos sensores e comunicação com a rede. A sua flexibilidade e potência são essenciais para o controle de acesso e a integração com os sensores biométricos e RFID.
+
+#### **Sensores:**
+1. **Leitor RFID (RC522)**:
+   - O Leitor RFID RC522 é um dispositivo usado para realizar a leitura de tags RFID. Ele se comunica com o ESP-32 através de um protocolo SPI, sendo responsável pela identificação e autenticação dos usuários. Sua aplicação principal neste projeto será no controle de acesso, onde ele será utilizado para verificar a identidade dos indivíduos que tentarem acessar o local monitorado.
+
+2. **Sensor Biométrico DY50**:
+   - O Sensor Biométrico DY50 é um dispositivo de leitura de impressão digital, usado para garantir a autenticação de usuários de forma mais segura. O sensor captura as impressões digitais e as compara com as cadastradas no sistema, permitindo ou negando o acesso de acordo com a correspondência. Ele é fundamental para o controle de frequência e segurança, oferecendo uma camada adicional de proteção.
+
+#### **Custos diversos:**
+1. **Itens adicionais:**
+   - **Display LCD 16x2**: Utilizado para mostrar informações como status de autenticação ou mensagens de erro. Seu preço é de R$ 19,99.
+   - **2 Leds difuso 5mm**: LEDs de sinalização usados para indicar ações no sistema, como sucesso ou falha na autenticação. O custo é de R$ 1,00 cada.
+   - **Buzzer ativo**: Usado para emitir sinais sonoros, como notificações de erro ou sucesso nas tentativas de acesso, com custo de R$ 6,99.
+   - **Placa PCI**: Placa de circuito impresso utilizada para montar os componentes, com preço de R$ 21,10.
+   - **Solda em tubo 4m Western**: Necessária para a realização de conexões nos componentes eletrônicos, com custo de R$ 13,90.
+   - **Carcaça**: Protetor físico para os componentes eletrônicos, com preço de R$ 20,00.
+
+### **Custos totais:**
+- **Hardware**: O custo total dos componentes eletrônicos utilizados no projeto é de **R$ 216,96**.
+
+### **Multa:**
+- Em caso de descumprimento de legislação ambiental, multa variável de aproximadamente **R$ 50,00**.
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com esse Bill Of Material desenvolvido para este projeto detalha todos os componentes necessários para a construção e implementação do sistema de controle de acesso e frequência utilizando tecnologia IoT. A escolha dos materiais e a análise de custos são essenciais para garantir que o protótipo seja viável, eficiente e seguro. Com um planejamento cuidadoso e uma gestão eficiente dos recursos, o projeto tem grandes chances de ser bem-sucedido na execução e no cumprimento de seus objetivos. A transparência na identificação dos itens e seus custos permite um controle rigoroso do orçamento, além de assegurar a disponibilidade dos materiais necessários, minimizando possíveis atrasos na produção e implementação do sistema.
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário
 
