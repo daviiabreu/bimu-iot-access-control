@@ -2084,7 +2084,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <sub>Figura XX - Protótipo físico Online</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/prototipo_online/prototipo.jpg" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/prototipo.jpeg" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2093,6 +2093,21 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade e segurança na transmissão e registro dos eventos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda foi desenvolvida uma case para o prototipo, que esta em fase de desenvolvimento mas conta com abertura para o sensor lcd, digital e leds, alem de uma abertura na lateral para deixar o som do buzzer mais audivel. Na parte de tras, a fixacao é feita por 4 parafusos. A case foi cortada na maquina a laser com material acrílico 3mm, e pode ser vista na imagem XX.
+<br>
+
+<div align="center">
+<sub>Figura XX - Case do protótipo</sub>
+<br>
+<br>
+<img src="./../assets/secao_3/prototipo_online/case.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
 
