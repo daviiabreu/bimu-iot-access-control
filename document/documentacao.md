@@ -2179,7 +2179,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
    - LEDs conectados aos pinos 13 (verde) e 25 (vermelho).
    - Buzzer conectado ao pino 14.
    - LCD com I2C conectado ao ESP32 para feedback visual.
-   - Botão conectado ao pino XX.
+   - Botão conectado ao pino 34.
 
 ##### **Software**
 1. **Configuração do Código:**
