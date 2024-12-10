@@ -108,7 +108,7 @@ Para garantir a correta execução do projeto ESP-42, certifique-se de atender a
 
 &nbsp;&nbsp;&nbsp;&nbsp;Informações mais detalhadas sobre a instalação completa do projeto podem ser encontradas nele.
 
-[**Clique aqui para acessar o Manual de Instruções**](https://docs.google.com/document/d/1zzpDwJzoZm2AtAILqwlDfhTMf2NrttlS).
+[**Clique aqui para acessar o Manual de Instruções do projeto**](https://docs.google.com/document/d/1zzpDwJzoZm2AtAILqwlDfhTMf2NrttlS).
 
 ## 🗃 Histórico de lançamentos
 
