@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 const Login = () => {
-  const [email, setEmail] = useState(''); // Estado para o email
+  const [username, setUsername] = useState(''); // Estado para o usuário
   const [password, setPassword] = useState(''); // Estado para a senha
   const [errorMessage, setErrorMessage] = useState(''); // Mensagem de erro para validação
 
@@ -52,16 +52,16 @@ const Login = () => {
         <h1 className="text-center text-2xl font-bold mb-6 text-white">Bem vindo!</h1>
         <form onSubmit={handleSubmit}>
           <div className="mb-4">
-            <label htmlFor="email" className="block text-sm font-medium text-white">
-              Email
+            <label htmlFor="username" className="block text-sm font-medium text-white">
+              Usuário
             </label>
             <input
-              type="email"
-              id="email"
+              type="text"
+              id="username"
               className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500"
-              placeholder="Digite seu email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              placeholder="Digite seu usuário"
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
               required
             />
           </div>
