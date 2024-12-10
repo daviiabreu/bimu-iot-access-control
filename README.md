@@ -112,16 +112,27 @@ Para garantir a correta execução do projeto ESP-42, certifique-se de atender a
 
 ## 🗃 Histórico de lançamentos
 
-* 0.5.0 - XX/XX/2023
-    * 
-* 0.4.0 - XX/XX/2023
-    * 
-* 0.3.0 - XX/XX/2023
-    * 
-* 0.2.0 - XX/XX/2023
-    * 
-* 0.1.0 - XX/XX/2023
-    *
+### 0.5.0 - 19/12/2024  
+- Protótipo Final do Projeto  
+- Manual de instruções
+
+### 0.4.0 - 06/12/2024  
+- Protótipo Físico Online  
+- Fluxos de Funcionamento com UML  
+
+### 0.3.0 - 22/11/2024  
+- Protótipo Físico Offline  
+- Testes de Guerrilha  
+
+### 0.2.0 - 08/11/2024  
+- Código do Firmware ESP32  
+- Implementação de Sensor Biométrico e RFID  
+
+### 0.1.0 - 25/10/2024  
+- Requisitos Funcionais e Não Funcionais  
+- Estrutura Inicial do Projeto  
+- Análise de negócios
+
 
 ## 📋 Licença/License
 
