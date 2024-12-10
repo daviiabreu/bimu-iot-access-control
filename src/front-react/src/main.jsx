@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './index.css'
 import App from './App.jsx'
 import Login from './pages/LoginSite.jsx'
+import Cadastro from './pages/Cadastro.jsx'
 import Nav from './pages/Nav.jsx'
 import EntradasESaidas from './pages/entradas-e-saidas.jsx'
 
@@ -15,7 +16,7 @@ createRoot(document.getElementById('root')).render(
         <Route path='/configuracoes' element={<App/>}/>
         <Route path='/entradas-e-saidas' element={< EntradasESaidas/>}/>
         <Route path='/login' element={<Login/>}/>
-        <Route path='/nav' element={<Nav/>}/>
+        <Route path='/cadastro' element={<Cadastro/>}/>
       </Routes>
     </BrowserRouter>
   </StrictMode>,
