@@ -2662,6 +2662,9 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 &nbsp;&nbsp;&nbsp;&nbsp; Nessa etapa do projeto, é de extrema importância o refinamento da solução e a testagem do produto final, levando em consideração os feedbacks obtidos nos testes de guerrilha e possíveis falhas encontradas na solução durante seu desenvolvimento. Vale destacar que, para o desenvolvimento do trabalho, a solução também foi testada e avaliada por professores, orientadores e alunos, e suas opiniões foram levadas em consideração no refinamento deste projeto.
 
+### 3.4.5.1 Casos de uso
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção  e os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais)
+
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
