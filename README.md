@@ -55,6 +55,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Assim, o projeto de controle de acesso e frequência IoT representa uma inovação importante para o Instituto Apontar, combinando tecnologia acessível e design centrado no usuário para otimizar processos administrativos e promover um ambiente educacional mais eficiente e seguro.
 
+[Link para o vídeo de demonstração do funcionamento do projeto]()
 
 ## 📁 Estrutura de pastas
 
