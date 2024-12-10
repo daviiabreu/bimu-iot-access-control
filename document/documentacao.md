@@ -2142,7 +2142,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta etapa, o protótipo foi configurado para integrar todas as funcionalidades de hardware (ESP32, sensores biométricos e RFID, LEDs, buzzer, relé e LCD com I2C) com comunicação online. O sistema utiliza MQTT para transmitir dados e eventos para um broker configurado no HiveMQ Cloud, garantindo confiabilidade e segurança na transmissão e registro dos eventos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ainda foi desenvolvida uma case para o protótipo, que está em fase de desenvolvimento mas conta com abertura para o sensor lcd, digital e leds, alem de uma abertura na lateral para deixar o som do buzzer mais audível. Na parte de trás, a fixaão é feita por 4 parafusos. A case foi cortada na máquina a laser com material acrílico 3mm, e pode ser vista na imagem XX.
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda foi desenvolvida uma case para o protótipo, que está em fase de desenvolvimento mas conta com abertura para o sensor lcd, digital e leds, alem de uma abertura na lateral para deixar o som do buzzer mais audível. Na parte de trás, a fixação é feita por 4 parafusos. A case foi cortada na máquina a laser com material acrílico 3mm, e pode ser vista na imagem XX.
 <br>
 
 <div align="center">
@@ -2375,8 +2375,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 <sub>Figura XX - Diagrama UML referente ao fluxo de autenticação</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/prototipo_online/fluxo-autenticacao.jpg
-" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/fluxo-autenticacao.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2410,8 +2409,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de autenticação de
 <sub>Figura XX - Diagrama UML referente ao fluxo de cadastro</sub>
 <br>
 <br>
-<img src="./../assets/secao_3/prototipo_online/fluxo-cadastro.jpg
-" alt='X' width="100%">
+<img src="./../assets/secao_3/prototipo_online/fluxo-cadastro.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
