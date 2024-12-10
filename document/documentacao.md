@@ -2657,12 +2657,10 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
   
 
-Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
-
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
-Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+&nbsp;&nbsp;&nbsp;&nbsp; Nessa etapa do projeto, é de extrema importância o refinamento da solução e a testagem do produto final, levando em consideração os feedbacks obtidos nos testes de guerrilha e possíveis falhas encontradas na solução durante seu desenvolvimento. Vale destacar que, para o desenvolvimento do trabalho, a solução também foi testada e avaliada por professores, orientadores e alunos, e suas opiniões foram levadas em consideração no refinamento deste projeto.
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
