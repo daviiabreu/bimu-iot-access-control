@@ -1,10 +1,20 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 
 const Cadastro = () => {
   const [nomeSelecionado, setNomeSelecionado] = useState(""); // Nome selecionado
   const [tipoPessoa, setTipoPessoa] = useState(""); // Tipo de pessoa
   const [senha, setSenha] = useState(""); // Senha
   const [confirmarSenha, setConfirmarSenha] = useState(""); // Confirmar senha
+  const [erroSenha, setErroSenha] = useState(""); // Erro de validação da senha
+
+  useEffect(() => {
+    // Verificar se o JWT está salvo no localStorage
+    const token = localStorage.getItem("jwt");
+    if (token) {
+      // Redirecionar para a tela de login
+      window.location.href = "/login";
+    }
+  }, []);
 
   const handleNomeChange = (e) => {
     setNomeSelecionado(e.target.value); // Atualiza o nome selecionado
@@ -15,11 +25,42 @@ const Cadastro = () => {
   };
 
   const handleSenhaChange = (e) => {
-    setSenha(e.target.value); // Atualiza a senha
+    const novaSenha = e.target.value;
+    setSenha(novaSenha);
+
+    // Validação de senha com regex
+    const regex =
+      /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
+    if (!regex.test(novaSenha)) {
+      setErroSenha(
+        "A senha deve ter no mínimo 8 caracteres, incluindo letra maiúscula, letra minúscula, número e caractere especial."
+      );
+    } else {
+      setErroSenha("");
+    }
   };
 
   const handleConfirmarSenhaChange = (e) => {
     setConfirmarSenha(e.target.value); // Atualiza confirmar senha
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    // Verificar se as senhas coincidem
+    if (senha !== confirmarSenha) {
+      alert("As senhas não coincidem!");
+      return;
+    }
+
+    // Validar antes de submeter
+    if (erroSenha) {
+      alert("Por favor, corrija os erros antes de continuar.");
+      return;
+    }
+
+    // Simulação de envio dos dados
+    alert("Cadastro realizado com sucesso!");
   };
 
   return (
@@ -28,7 +69,7 @@ const Cadastro = () => {
         <h1 className="text-center text-2xl font-bold mb-6 text-white">
           Cadastro
         </h1>
-        <form>
+        <form onSubmit={handleSubmit}>
           {/* Dropdown Nome */}
           <div className="mb-4">
             <label htmlFor="nome" className="block text-sm font-medium text-white">
@@ -63,16 +104,6 @@ const Cadastro = () => {
             </select>
           </div>
 
-          {/* Exibir Tipo de Pessoa Selecionado */}
-          {tipoPessoa && (
-            <div className="mb-4">
-              <label className="block text-sm font-medium text-white">
-                Tipo selecionado:
-              </label>
-              <p className="mt-1 text-white">{tipoPessoa}</p>
-            </div>
-          )}
-
           {/* Campo Senha */}
           <div className="mb-4">
             <label htmlFor="senha" className="block text-sm font-medium text-white">
@@ -83,8 +114,12 @@ const Cadastro = () => {
               id="senha"
               className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500"
               placeholder="Digite sua senha"
+              value={senha}
               onChange={handleSenhaChange}
             />
+            {erroSenha && (
+              <p className="mt-1 text-sm text-yellow-300">{erroSenha}</p>
+            )}
           </div>
 
           {/* Campo Confirmar Senha */}
@@ -97,6 +132,7 @@ const Cadastro = () => {
               id="confirmarSenha"
               className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500"
               placeholder="Confirme sua senha"
+              value={confirmarSenha}
               onChange={handleConfirmarSenhaChange}
             />
           </div>

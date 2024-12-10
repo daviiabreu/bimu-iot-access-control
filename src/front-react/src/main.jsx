@@ -5,7 +5,7 @@ import './index.css'
 import App from './App.jsx'
 import Login from './pages/LoginSite.jsx'
 import Cadastro from './pages/Cadastro.jsx'
-import Nav from './pages/Nav.jsx'
+import Error from './pages/ErrorPage.jsx'
 import EntradasESaidas from './pages/entradas-e-saidas.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -13,10 +13,10 @@ createRoot(document.getElementById('root')).render(
     <BrowserRouter>
       <Routes>
         <Route path='/' element={<App/>}/>
-        <Route path='/configuracoes' element={<App/>}/>
         <Route path='/entradas-e-saidas' element={< EntradasESaidas/>}/>
         <Route path='/login' element={<Login/>}/>
         <Route path='/cadastro' element={<Cadastro/>}/>
+        <Route path='*' element={<Error />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>,

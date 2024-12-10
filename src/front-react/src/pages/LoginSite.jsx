@@ -1,11 +1,56 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 
 const Login = () => {
+  const [email, setEmail] = useState(''); // Estado para o email
+  const [password, setPassword] = useState(''); // Estado para a senha
+  const [errorMessage, setErrorMessage] = useState(''); // Mensagem de erro para validação
+
+  useEffect(() => {
+    // Verificar se o JWT está salvo no localStorage
+    const token = localStorage.getItem('jwt');
+    if (token) {
+      // Redirecionar para a página principal (ou outra página)
+      window.location.href = '/';
+    }
+  }, []);
+
+  const handlePasswordChange = (e) => {
+    const newPassword = e.target.value;
+    setPassword(newPassword);
+
+    // Validação de senha com regex
+    const regex =
+      /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
+    if (!regex.test(newPassword)) {
+      setErrorMessage(
+        'A senha deve ter no mínimo 6 caracteres, incluindo letra maiúscula, letra minúscula, número e caractere especial.'
+      );
+    } else {
+      setErrorMessage('');
+    }
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    // Verificar se há erros antes de submeter
+    if (errorMessage) {
+      alert('Por favor, corrija os erros antes de continuar.');
+      return;
+    }
+
+    // Simulação de autenticação e salvamento do JWT
+    const mockToken = 'mock-jwt-token';
+    localStorage.setItem('jwt', mockToken);
+    alert('Login realizado com sucesso!');
+    window.location.href = '/';
+  };
+
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-100">
       <div className="bg-red-800 p-8 rounded-lg shadow-lg w-96">
         <h1 className="text-center text-2xl font-bold mb-6 text-white">Bem vindo!</h1>
-        <form>
+        <form onSubmit={handleSubmit}>
           <div className="mb-4">
             <label htmlFor="email" className="block text-sm font-medium text-white">
               Email
@@ -15,6 +60,9 @@ const Login = () => {
               id="email"
               className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500"
               placeholder="Digite seu email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
             />
           </div>
           <div className="mb-6">
@@ -26,7 +74,13 @@ const Login = () => {
               id="password"
               className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500"
               placeholder="Digite sua senha"
+              value={password}
+              onChange={handlePasswordChange}
+              required
             />
+            {errorMessage && (
+              <p className="mt-1 text-sm text-yellow-300">{errorMessage}</p>
+            )}
           </div>
           <button
             type="submit"
@@ -34,8 +88,6 @@ const Login = () => {
           >
             Login
           </button>
-
-
         </form>
       </div>
     </div>
