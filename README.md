@@ -6,9 +6,9 @@
 
 <br>
 
-# Nome do projeto
+# ESP-42
 
-## ESP-42
+## BiMu
 
 ## 👨‍🎓 Integrantes: 
 
