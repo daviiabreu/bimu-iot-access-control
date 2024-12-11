@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from "react";
+import genericService from "../services/genericoService";
 
 const Cadastro = () => {
-  const [nomeSelecionado, setNomeSelecionado] = useState(""); // Nome selecionado
+  const [nomeSelecionado, setNomeSelecionado] = useState({}); // Nome selecionado
+  const [nomes, setNomes] = useState([]); // Lista de nomes
   const [tipoPessoa, setTipoPessoa] = useState(""); // Tipo de pessoa
   const [senha, setSenha] = useState(""); // Senha
   const [confirmarSenha, setConfirmarSenha] = useState(""); // Confirmar senha
@@ -11,26 +13,45 @@ const Cadastro = () => {
     // Verificar se o JWT está salvo no localStorage
     const token = localStorage.getItem("jwt");
     if (token) {
-      // Redirecionar para a tela de login
       window.location.href = "/login";
     }
+
+    // Buscar nomes da API
+    const fetchNomes = async () => {
+      try {
+        const response = await genericService.getRequest("/Pessoas/GetAllNomes"); // Ajuste o endpoint
+        console.log(response) 
+        if (response.sucesso) {
+          setNomes(response.dados); // Assuma que a API retorna um array de objetos com "id" e "nome"
+        } else {
+          console.error("Erro ao buscar nomes:", response.mensagem);
+        }
+      } catch (error) {
+        console.error("Erro ao buscar nomes:", error.mensagem);
+      }
+    };
+
+    fetchNomes();
   }, []);
 
   const handleNomeChange = (e) => {
-    setNomeSelecionado(e.target.value); // Atualiza o nome selecionado
+    console.log(e.target);
+    const selectedOption = e.target.selectedOptions[0]; // Obter a opção selecionada
+    const id = selectedOption.dataset.id; // Obter o atributo data-id
+    const nome = selectedOption.value; // Obter o valor do option
+    setNomeSelecionado({ id: id, nome: nome }); // Atualizar o estado
   };
 
   const handleTipoChange = (e) => {
-    setTipoPessoa(e.target.value); // Atualiza o tipo de pessoa
+    setTipoPessoa(e.target.value);
   };
 
   const handleSenhaChange = (e) => {
     const novaSenha = e.target.value;
     setSenha(novaSenha);
 
-    // Validação de senha com regex
     const regex =
-      /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
+      /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
     if (!regex.test(novaSenha)) {
       setErroSenha(
         "A senha deve ter no mínimo 8 caracteres, incluindo letra maiúscula, letra minúscula, número e caractere especial."
@@ -41,26 +62,39 @@ const Cadastro = () => {
   };
 
   const handleConfirmarSenhaChange = (e) => {
-    setConfirmarSenha(e.target.value); // Atualiza confirmar senha
+    setConfirmarSenha(e.target.value);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
-    // Verificar se as senhas coincidem
-    if (senha !== confirmarSenha) {
-      alert("As senhas não coincidem!");
-      return;
-    }
+    // if (senha !== confirmarSenha) {
+    //   alert("As senhas não coincidem!");
+    //   return;
+    // }
 
-    // Validar antes de submeter
-    if (erroSenha) {
-      alert("Por favor, corrija os erros antes de continuar.");
-      return;
-    }
+    // if (erroSenha) {
+    //   alert("Por favor, corrija os erros antes de continuar.");
+    //   return;
+    // }
 
-    // Simulação de envio dos dados
-    alert("Cadastro realizado com sucesso!");
+    const payload = {
+      FuncId: nomeSelecionado.id, // Pega o ID do nome selecionado
+      Usuario: nomeSelecionado.nome, // Define o tipo de pessoa como usuário
+      Password: senha,
+    };
+
+    console.log(payload);
+    try {
+      const response = await genericService.postRequest("/Auth/Registrar", payload); // Ajuste o endpoint
+      if (response.sucesso) {
+        alert("Cadastro realizado com sucesso!");
+      } else {
+        alert(`Erro no cadastro: ${response.mensagem}`);
+      }
+    } catch (error) {
+      console.error("Erro ao realizar cadastro:", error.mensagem);
+    }
   };
 
   return (
@@ -81,10 +115,11 @@ const Cadastro = () => {
               onChange={handleNomeChange}
             >
               <option value="">Selecione um nome</option>
-              <option value="João">João</option>
-              <option value="Maria">Maria</option>
-              <option value="Ana">Ana</option>
-              <option value="Carlos">Carlos</option>
+              {nomes.map((nome) => (
+                <option data-id={nome.id} key={nome.id} value={nome.nome}>
+                  {nome.nome}
+                </option>
+              ))}
             </select>
           </div>
 

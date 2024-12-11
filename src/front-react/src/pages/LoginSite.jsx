@@ -1,13 +1,17 @@
 import React, { useState, useEffect } from 'react';
+import { logarUsuario } from "../services/authService"; // Importando os serviços
+import { Link, useNavigate } from "react-router-dom";
 
 const Login = () => {
   const [username, setUsername] = useState(''); // Estado para o usuário
   const [password, setPassword] = useState(''); // Estado para a senha
   const [errorMessage, setErrorMessage] = useState(''); // Mensagem de erro para validação
+  const navigate = useNavigate();
 
   useEffect(() => {
     // Verificar se o JWT está salvo no localStorage
     const token = localStorage.getItem('jwt');
+    console.log("token", token);
     if (token) {
       // Redirecionar para a página principal (ou outra página)
       window.location.href = '/';
@@ -18,19 +22,19 @@ const Login = () => {
     const newPassword = e.target.value;
     setPassword(newPassword);
 
-    // Validação de senha com regex
-    const regex =
-      /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
-    if (!regex.test(newPassword)) {
-      setErrorMessage(
-        'A senha deve ter no mínimo 6 caracteres, incluindo letra maiúscula, letra minúscula, número e caractere especial.'
-      );
-    } else {
-      setErrorMessage('');
-    }
+    // // Validação de senha com regex
+    // const regex =
+    //   /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
+    // if (!regex.test(newPassword)) {
+    //   setErrorMessage(
+    //     'A senha deve ter no mínimo 6 caracteres, incluindo letra maiúscula, letra minúscula, número e caractere especial.'
+    //   );
+    // } else {
+    //   setErrorMessage('');
+    // }
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
     // Verificar se há erros antes de submeter
@@ -39,11 +43,21 @@ const Login = () => {
       return;
     }
 
-    // Simulação de autenticação e salvamento do JWT
-    const mockToken = 'mock-jwt-token';
-    localStorage.setItem('jwt', mockToken);
-    alert('Login realizado com sucesso!');
-    window.location.href = '/';
+    try {
+      // Autentica o usuário com email e senha
+      const resultadoUsuario = await logarUsuario({ 'user': username,  'password': password });
+      console.log(resultadoUsuario.Dados)
+      localStorage.setItem('jwt', resultadoUsuario.Dados);
+      alert('Login realizado com sucesso!');
+      navigate("/");
+    } catch (error) {
+      // Verifica se é um erro de rede
+      if (error.name === "TypeError") {
+        console.log(error);
+      } else {
+        console.log(error);
+      }
+    }
   };
 
   return (
