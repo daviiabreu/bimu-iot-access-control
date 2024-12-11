@@ -2663,7 +2663,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 &nbsp;&nbsp;&nbsp;&nbsp; Nessa etapa do projeto, é de extrema importância o refinamento da solução e a testagem do produto final, levando em consideração os feedbacks obtidos nos testes de guerrilha e possíveis falhas encontradas na solução durante seu desenvolvimento. Vale destacar que, para o desenvolvimento do trabalho, a solução também foi testada e avaliada por professores, orientadores e alunos, e suas opiniões foram levadas em consideração no refinamento deste projeto.
 
 ### 3.4.5.1 Casos de uso
-&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção  e os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais)
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção [3.4.4.5](#3445-fluxos-de-funcionamento) e os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais) as situações de uso utilizadas na versão final do projeto são as listadas a seguir. 
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
