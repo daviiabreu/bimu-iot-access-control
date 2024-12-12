@@ -2663,7 +2663,75 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 &nbsp;&nbsp;&nbsp;&nbsp; Nessa etapa do projeto, é de extrema importância o refinamento da solução e a testagem do produto final, levando em consideração os feedbacks obtidos nos testes de guerrilha e possíveis falhas encontradas na solução durante seu desenvolvimento. Vale destacar que, para o desenvolvimento do trabalho, a solução também foi testada e avaliada por professores, orientadores e alunos, e suas opiniões foram levadas em consideração no refinamento deste projeto.
 
 ### 3.4.5.1 Casos de uso
-&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção [3.4.4.5](#3445-fluxos-de-funcionamento) e os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais) as situações de uso utilizadas na versão final do projeto são as listadas a seguir. 
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção [3.4.4.5](#3445-fluxos-de-funcionamento), as Personas, os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.2.1](#321-personas), [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais) as situações de uso utilizadas na versão final do projeto são as listadas a seguir. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Situação 1**
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário consegue utilizar a interface web para casdastrar uma nova digital. De acordo com os requisitos RF02, RF03, RF04, RNF02, RNF03, RNF04, RNF05 o sistema coleta as informações da digital cadastrada e retorna um feedback sonoro e visual para o usuário.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de cadastro de digital</sub>
+<br>
+<br>
+<img src="" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Situação 2**
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador e do professor, é capaz de realizar seu ponto. De acordo com o requisito R04, o sistema reconhece o funcionário e marca seu ponto automaticamente.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de ponto</sub>
+<br>
+<br>
+<img src="" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Situação 3**
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador, é capaz de gerar uma listagem da entrada e saidas dos alunos e funcionários. De acordo com o requisito R06 e R07, o sistema gera uma listagem dos horários de entrada e saída dos funcionários e alunos.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de registro</sub>
+<br>
+<br>
+<img src="" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Situação 4**
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do aluno, administrador e aluno, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Acesso da catraca</sub>
+<br>
+<br>
+<img src="" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
