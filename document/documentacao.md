@@ -2666,7 +2666,8 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 &nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção [3.4.4.5](#3445-fluxos-de-funcionamento), as Personas, os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.2.1](#321-personas), [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais) as situações de uso utilizadas na versão final do projeto são as listadas a seguir. 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 1**
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário consegue utilizar a interface web para casdastrar uma nova digital. De acordo com os requisitos RF02, RF03, RF04, RNF02, RNF03, RNF04, RNF05 o sistema coleta as informações da digital cadastrada e retorna um feedback sonoro e visual para o usuário.
+
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário consegue utilizar a interface web para casdastrar uma nova digital. De acordo com os requisitos RF02, RF03, RF04, RNF02, RNF03, RNF04, RNF05 o sistema coleta as informações da digital cadastrada, retorna um feedback sonoro e visual para o usuário, garante a confidencialidade dos dados coletados, permite o armazenamento de dados de até 10 mil alunos e é feito em um computador separado da catraca.
 
 <br>
 
@@ -2683,7 +2684,8 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 2**
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador e do professor, é capaz de realizar seu ponto. De acordo com o requisito R04, o sistema reconhece o funcionário e marca seu ponto automaticamente.
+
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador e do professor, é capaz de realizar seu ponto. De acordo com os requisitos R04 e R01, o sistema reconhece o funcionário e marca seu ponto automaticamente tendi um tempo de resposta máximo de 5 segundos.
 
 <br>
 
@@ -2700,6 +2702,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 3**
+
 &nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador, é capaz de gerar uma listagem da entrada e saidas dos alunos e funcionários. De acordo com o requisito R06 e R07, o sistema gera uma listagem dos horários de entrada e saída dos funcionários e alunos.
 
 <br>
@@ -2717,7 +2720,8 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 4**
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do aluno, administrador e aluno, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico.
+
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do aluno, administrador e aluno, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico em um tempo máximo de 5 segundos.
 
 <br>
 
@@ -2752,7 +2756,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <sub>Figura XX - Roteiro Testes</sub>
 <br>
 <br>
-<img src="assets\secao_3\prototipo_final\roteiroTestes.png" alt='X' width="100%">
+<img src="/assets/secao_3/prototipo_final/roteiroTestes.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2766,7 +2770,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <sub>Figura XX - Organização da Escala de Testes</sub>
 <br>
 <br>
-<img src="assets\secao_3\prototipo_final\roteiroTestes.png" alt='X' width="100%">
+<img src="/assets/secao_3/prototipo_final/organizacaoTestes.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2774,10 +2778,10 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Realizados os testes, foram obtidos resultados que podem ser conferidos parcialmente na imagem abaixo, para acessar a tabela com todos os resultados clique <a href="/assets/secao_3/prototipo_final/Tabulação Testes de usabilidade - T14 - G05 - Registro dos testes.csv">aqui</a>.
+&nbsp;&nbsp;&nbsp;&nbsp; Realizados os testes, foram obtidos resultados que podem ser conferidos parcialmente na imagem abaixo, para acessar a tabela com todos os resultados e roteiro clique <a href="/assets/secao_3/prototipo_final/Tabulação Testes de usabilidade - T14 - G05 - Registro dos testes.csv">aqui</a>.
 
 <div align="center">
-<sub>Figura XX - Organização da Escala de Testes</sub>
+<sub>Figura XX - Resultados parciais dos testes</sub>
 <br>
 <br>
 <img src="/assets/secao_3/prototipo_final/resultadosTestes.png" alt='X' width="100%">
@@ -2788,7 +2792,19 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Com os resultados obtidos registramos as falhas e dificuldades observadas pelos _testers_ para que pudessem ser avaliadas posteriormente com o objetivo de aprimorar a solução.
+&nbsp;&nbsp;&nbsp;&nbsp; Com os resultados obtidos registramos as falhas e dificuldades observadas pelos _testers_ para que pudessem ser avaliadas posteriormente com o objetivo de aprimorar a solução como podem ser vistas na imagem abaixo:
+
+<div align="center">
+<sub>Figura XX - Resultados parciais dos testes</sub>
+<br>
+<br>
+<img src="/assets/secao_3/prototipo_final/ocorrenciaTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, pode se concluir que os testes de guerrilha foram eficazes e exerceram bem sua função de indicar _insights_ de possíveis melhoras para o projeto, contribuindo, assim, com adição de valor a solução desenvolvida pelo grupo.
 
