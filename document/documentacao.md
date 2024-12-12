@@ -2738,13 +2738,59 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp; O funcinamento dos testes de guerrilha ocorrem da seguinte forma:
 1. **Planejamento do teste** 
-  * Nesta etapa inicial o grupo deve definir os objetivos que desejam alcançar com os testes 
+  * Nesta etapa inicial o grupo deve definir os objetivos que desejam alcançar com os testes.
 2. **Elaboração do Roteiro**
  * Após o planejamento, deve-se  desenvolver um roteiro de quais funcionalidades da solução serão testadas e quais serão seus parâmetros de sucesso.
 3. **Execução dos testes**
- * Com o roteiro finalizado, os testes estão prontos para serem executados 
+ * Com o roteiro finalizado, os testes estão prontos para serem executados com os convidados.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Portanto o grupo realizou testes de guerrilha com outros alunos da faculdade inteli que não estavam cientes da proposta da solução. Dessa forma os 
+&nbsp;&nbsp;&nbsp;&nbsp; Com base nisso, durante a instrução de Design UX, o grupo realizou testes de guerrilha com outros alunos da faculdade inteli que não estavam cientes da proposta da solução com objetivo de coletar opniões sobre a funcionalidade da solução. Para a execução dos testes foi desenvolvido um roteiro das funcionalidades que seriam testadas e uma divisão de trabalhos entre os membros do grupo como pode ser visto respectivamente abaixo:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Roteiro Testes</sub>
+<br>
+<br>
+<img src="assets\secao_3\prototipo_final\roteiroTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Organização da Escala de Testes</sub>
+<br>
+<br>
+<img src="assets\secao_3\prototipo_final\roteiroTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Realizados os testes, foram obtidos resultados que podem ser conferidos parcialmente na imagem abaixo, para acessar a tabela com todos os resultados clique <a href="/assets/secao_3/prototipo_final/Tabulação Testes de usabilidade - T14 - G05 - Registro dos testes.csv">aqui</a>.
+
+<div align="center">
+<sub>Figura XX - Organização da Escala de Testes</sub>
+<br>
+<br>
+<img src="/assets/secao_3/prototipo_final/resultadosTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Com os resultados obtidos registramos as falhas e dificuldades observadas pelos _testers_ para que pudessem ser avaliadas posteriormente com o objetivo de aprimorar a solução.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, pode se concluir que os testes de guerrilha foram eficazes e exerceram bem sua função de indicar _insights_ de possíveis melhoras para o projeto, contribuindo, assim, com adição de valor a solução desenvolvida pelo grupo.
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
