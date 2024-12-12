@@ -2733,6 +2733,19 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 
+### 3.4.5.2 Testes de guerrilha
+&nbsp;&nbsp;&nbsp;&nbsp; Para o desenvolvimento de produtos o teste de usabilidade é uma excelente maneira para validar soluções com usuários e conseguir um feedback qualitativo sobre o produto. Na execução desses testes pessoas que não representam necessariamente o público alvo da aplicação são convidados a testá-la.
+
+&nbsp;&nbsp;&nbsp;&nbsp; O funcinamento dos testes de guerrilha ocorrem da seguinte forma:
+1. **Planejamento do teste** 
+  * Nesta etapa inicial o grupo deve definir os objetivos que desejam alcançar com os testes 
+2. **Elaboração do Roteiro**
+ * Após o planejamento, deve-se  desenvolver um roteiro de quais funcionalidades da solução serão testadas e quais serão seus parâmetros de sucesso.
+3. **Execução dos testes**
+ * Com o roteiro finalizado, os testes estão prontos para serem executados 
+
+&nbsp;&nbsp;&nbsp;&nbsp; Portanto o grupo realizou testes de guerrilha com outros alunos da faculdade inteli que não estavam cientes da proposta da solução. Dessa forma os 
+
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
