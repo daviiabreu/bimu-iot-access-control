@@ -796,7 +796,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 | RNF02    | O sistema deve garantir a confidencialidade dos dados biométricos.                                 | Segurança                 | Este requisito atende à necessidade de proteger dados sensíveis dos usuários, conforme regulamentos de privacidade e segurança (LGPD).                                                          | Conduzir testes de autenticação e autorização, verificando o acesso a dados biométricos por usuários não autorizados. Realizar testes de invasão para simular possíveis ataques e avaliar a robustez das medidas de proteção de dados.           | Usuários não autorizados são bloqueados ao tentar acessar dados biométricos, e tentativas de invasão são identificadas e prevenidas.           | Usuários não autorizados conseguem acessar dados biométricos ou o sistema não identifica tentativas de invasão.                | Sim            |
 | RNF03    | O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados. | Confiabilidade            | Este requisito assegura a confiabilidade do sistema, evitando perda de dados durante interrupções de rede.                                                                                      | Conduzir testes de falha de rede, desconectando o sistema da rede e verificando se os dados são armazenados localmente. Após a restauração da rede, confirmar a sincronização correta dos dados armazenados localmente com o servidor principal. | O sistema armazena os dados localmente durante a falha de rede e sincroniza todos os dados com o servidor assim que a conexão é restabelecida. | Dados são perdidos durante a falha de rede, ou não sincronizam corretamente ao restaurar a conexão.                            | Sim            |
 | RNF04    | O sistema deve conseguir armazenar dados de 10.000 alunos.                                         | Manutenibilidade          | Este requisito proporciona escalabilidade, já que o instituto atualmente conta com menos de 1.000 alunos, permitindo o crescimento do volume de dados sem comprometer a performance do sistema. | Realizar testes de estresse para verificar se o sistema consegue armazenar e acessar dados com um volume 10 vezes maior do que o atual sem perda significativa de desempenho.                                                                    | O sistema armazena e acessa informações de até 10.000 alunos sem perda perceptível de desempenho ou erros de processamento.                    | O sistema apresenta lentidão significativa ou falhas ao acessar ou armazenar dados para volumes próximos de 10.000 alunos.     | Não            |
-| RNF05    | O sistema de cadastro de digital seja feita em um computador separado da catraca.                  | Usabilidade               | Este requisito permite maior flexibilidade no uso do sistema, pois o cadastro de digital pode ser realizado em qualquer ponto de acesso.                                                        | Testar o cadastro de digitais em computadores do instituto e verificar se o acesso é autenticado corretamente.                                                                                                                                   | A digital cadastrada em qualquer computador do instituto permite o acesso correto pelo sistema.                                                | A digital cadastrada em um computador não é reconhecida pelo sistema, ou o acesso não é autenticado corretamente nas catracas. | Não            |
+| RNF05    | O sistema de cadastro de digital seja feito em um computador separado da catraca.                  | Usabilidade               | Este requisito permite maior flexibilidade no uso do sistema, pois o cadastro de digital pode ser realizado em qualquer ponto de acesso.                                                        | Testar o cadastro de digitais em computadores do instituto e verificar se o acesso é autenticado corretamente.                                                                                                                                   | A digital cadastrada em qualquer computador do instituto permite o acesso correto pelo sistema.                                                | A digital cadastrada em um computador não é reconhecida pelo sistema, ou o acesso não é autenticado corretamente nas catracas. | Não            |
 
 <div align="center">
 <br>
@@ -2666,7 +2666,74 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
-_Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
+### 5.1. Resultados
+
+A criação de um dispositivo de leitor biométrico que identifica alunos e funcionários do Instituto Apontar e salva dados sobre o horário e data das pessoas que entraram em um banco de dados foi concluída com sucesso. Durante o desenvolvimento desse projeto, muitas coisas foram pensadas, prometidas, cumpridas, descartadas, melhoradas e, ao final, foi possível realizar a entrega com sucesso.
+
+O desenvolvimento do projeto começa nos requisitos funcionais, que englobam as características que o dispositivo deve ser capaz de fazer, são eles:
+
+* Cadastro de dados biométricos
+* Coleta de dados biométricos
+* Feedback visual
+* Feedback sonoro
+* Marcação de ponto
+* Acesso aos dados dos alunos
+* Acesso aos dados dos funcionários
+* Controle de catraca
+
+Os requisitos acima são explicados com detalhes na seção 3.3.1, de requisitos funcionais.
+
+Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para demonstração de como o projeto final contempla todas essas características:
+
+|  ID | Requisito Funcional | Como contempla                                                       |   |
+|:-------------------:|:----------:|---------------------------------------------------------------|:---:|
+| RF01                   | Cadastro de dados biométricos        | Através da plataforma web desenvolvida, uma página de cadastro permite que o administrador adicione novas digitais ou remova alguma existente. |   |
+| RF02                   | Coleta de dados biométricos          | Com o banco de dados, os dados de entradas e saídas são coletados e armazenados    |   |
+| RF03                   | Feedback visual         | No protótipo físico, existe uma _case_ que possui dois leds na frente, sendo um verde e um vermelho, que indicam casos de sucesso ou de falha para o usuário     |   |
+| RF04                   | Feedback sonoro          | No lado esquerdo da _case_, um buzzer está posicionado e emitirá sons diferentes para casos de sucessos ou falhas.     |   |
+| RF05                   | Marcação de ponto        | Através da plataforma WEB, um administrador consegue observar os dados de entradas e saídas dos funcionários, incluindo horários e datas, com isso, é possível realizar a validação do ponto.  |   |
+| RF06                   | Acesso aos dados dos alunos     |O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os alunos   |   |
+| RF07                   | Acesso aos dados dos funcionários     |O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os funcionários   |   |
+| RF08                   | Controle de catraca    |O dispositivo físico conta com um relê, que é responsável pelo controle do fluxo de energia na solução, dessa forma, através dos dados do leitor biométrico, o fluxo de energia muda, abrindo a catraca quando autorizado |   |
+
+
+Além dos requisitos funcionais, também foram desenvolvidos requisitos não funcionais, segue o quadro abaixo para mais detalhes:
+
+|  ID | Requisito Funcional | Como contempla                                                       |   |
+|:-------------------:|:----------:|---------------------------------------------------------------|:---:|
+| RNF01                   | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.        | Através da otimização dos códigos por meio de bibliotecas e POO, o reconhecimento do usuário é rápido e ocorre em menos de 5 segundos, |   |
+| RNF02                   | 	O sistema deve garantir a confidencialidade dos dados biométricos.          | O ESP32 criptografa os dados localmente, dessa forma, todos os registros já são protegidos.    |   |
+| RNF03                   | 	O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados.       | Todos os dados são armazenados localmente no ESP32 e transferidos posteriormente para a versão WEB, portanto, em casos de falha de conexão, os dados ainda permanecem armazenados.    |   |
+| RNF04                   | O sistema deve conseguir armazenar dados de 10.000 alunos.          | O sistema desenvolvido pelo grupo contém um banco de dados que é armazenado no render, tendo um limite de dados que ultrapassam os 10.000.   |   |
+| RNF05                   | O sistema de cadastro de digital seja feito em um computador separado da catraca.     | todo o projeto foi pensado para o administrador conseguir cadastrar novos usuários por meio de uma plataforma web, ele terá acesso à plataforma em seu computador e conseguirá cadastrar novas pessoas através dele, sem a necessidade de locomoção até a catraca.  |   |
+
+Com isso, todos os objetivos propostos no inicio do projeto foram cumpridos, dessa forma, o grupo Bimu conseguiu implementar tarefas extras. Por exemplo, o sensor biométrico possui algumas falhas, como a de atender um cliente que não possui os dedos, que poderia dificultar o processo, por isso, um sensor RFID foi implementado, buscando ajudar pessoas com limitações físicas. 
+
+Além disso, como citado anteriormente, algumas telas foram desenvolvidas, são elas:
+
+tela de login (Imagem)
+
+O objetivo dessa tela é para que apenas pessoas autorizadas consigam ter o acesso aos dados obtidos pelo sistema.
+
+tela de cadastro (Imagem)
+
+O objetivo dessa tela é para que o administrador possa cadastrar novos usuários ou removê-los, caso necessário.
+
+tela de entradas e saídas (Imagem)
+
+O objetivo dessa tela é para que seja clara a visualização dos dados de horários de entradas e saídas de alunos e funcionários, tal qual a data e porta de acesso.
+
+Por fim, o grupo realizou diversos testes para melhorar a usabilidade do sistema, primeiramente, os testes foram realizados no dispositivo físico e no Serial Monitor do arduíno IDE. Todos os testes foram realizados com sucesso por todos os usuários, tendo alguns problemas apenas com a duplicação de atividades (às vezes precisavam fazer a mesma coisa duas vezes), esse problema foi corrigido pela equipe, tornando a aplicação mais fácil de ser utilizada.
+
+### 5.2. Recomendações
+
+A partir da entrega final, os integrantes do grupo Bimu não trabalharão mais no desenvolvimento do projeto, por esse motivo, algumas recomendações futuras precisam ser feitas, para que o Instituto Apontar possa realizar as modificações necessárias e garantir o funcionamento da aplicação. 
+
+Durante o desenvolvimento do projeto foram criadas algumas telas para a visualização dos dados. Entretanto, outras novas ideias podem ser implementadas, dessa forma, o instituto pode criar novas visualizações, com telas que analisam e filtram os dados, facilitando ainda mais o processo de análise.
+Adicionalmente, o código foi estuturado com base nos conceitos de POO (Programação Orientada a Objetos), que deixam o código mais robusto e simples, sendo assim, é possível realizar alterações e melhorias com facilidade. É recomendado que o cliente, em caso de necessidade, visite a documentação e leia os comentários dos códigos, entendendo e aplicando essa aprendizagem para a adição de novas funcionalidades.
+Além disso, devido ao tempo de uso, os materiais precisam ser trocados ao longo do tempo, o tempo de duração de cada componente está especificado na página 46 do Manual de instruções, presente nesta mesma documentação. A partir disso, o Instituto Apontar deve se atentar a isso e realizar as trocas conforme necessário.
+
+Com isso, a documentação acima auxilia o parceiro para o entendimento total do projeto, passando por todo os aspectos de negócios, personas, jornada de usuários, requisitos funcionais e não funcionais, arquitetura, desenvolvimento do protótipo, desenvolvimento web, resultados e recomendações. Dessa forma, o Instituto Apontar tem todo o apoio necessário para utilizar o projeto em suas instalações.
 
 ## <a name="c6"></a>6. Referências
 
