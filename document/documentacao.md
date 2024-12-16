@@ -2736,11 +2736,37 @@ Com isso, todos os objetivos propostos no inicio do projeto foram cumpridos, des
 
 Além disso, como citado anteriormente, algumas telas foram desenvolvidas, são elas:
 
-tela de login (Imagem)
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de entradas e saídas</sub>
+<br>
+<br>
+<img src="./../assets/secao_5/login.PNG
+" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
 
 O objetivo dessa tela é para que apenas pessoas autorizadas consigam ter o acesso aos dados obtidos pelo sistema.
 
-tela de cadastro (Imagem)
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de entradas e saídas</sub>
+<br>
+<br>
+<img src="./../assets/secao_5/cadastro.PNG
+" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
 
 O objetivo dessa tela é para que o administrador possa cadastrar novos usuários ou removê-los, caso necessário.
 
