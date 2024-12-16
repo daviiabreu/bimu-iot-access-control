@@ -1063,9 +1063,21 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 #### Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
+
+&nbsp;&nbsp;&nbsp;&nbsp; Após desenvolver as arquiteturas da solução e do protótipo, o grupo recebeu feedbacks dos orientadores e professores sobre possíveis melhorias. Com base nessas sugestões e conhecimentos adquiridos durante o projeto, foi elaborada uma versão final refinada da arquitetura da solução.
+
+<div align="center">
+<sub>Figura X - Arquitetura da refinada da solução</sub>
+<img src="" width="100%">
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Para uma melhor vizualização da imagem, a mesma pode ser vizualida individualemente cliclando <a href="../assets/secao_3/arquitetura/">aqui</a>. Visando uma melhor explicação foi desenvolvido o seguinte vídeo para explicação da nossa arquitetura: 
+
 
 \_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
