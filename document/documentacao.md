@@ -2681,7 +2681,7 @@ O desenvolvimento do projeto começa nos requisitos funcionais, que englobam as 
 * Acesso aos dados dos funcionários
 * Controle de catraca
 
-Os requisitos acima são explicados com detalhes na seção 3.3.1, de requisitos funcionais.
+Os requisitos acima são explicados com detalhes na seção [Seção 3.3.1](#331-requisitos-funcionais), de requisitos funcionais.
 
 Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para demonstração de como o projeto final contempla todas essas características:
 
