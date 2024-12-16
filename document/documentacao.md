@@ -2685,6 +2685,12 @@ Os requisitos acima são explicados com detalhes na seção 3.3.1, de requisitos
 
 Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para demonstração de como o projeto final contempla todas essas características:
 
+<br>
+<div align="center">
+<sup>Quadro XX - Requisitos Funcionais: como contempla</sup>
+<br>
+<br>
+
 |  ID | Requisito Funcional | Como contempla                                                       |   |
 |:-------------------:|:----------:|---------------------------------------------------------------|:---:|
 | RF01                   | Cadastro de dados biométricos        | Através da plataforma web desenvolvida, uma página de cadastro permite que o administrador adicione novas digitais ou remova alguma existente. |   |
@@ -2696,16 +2702,35 @@ Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para de
 | RF07                   | Acesso aos dados dos funcionários     |O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os funcionários   |   |
 | RF08                   | Controle de catraca    |O dispositivo físico conta com um relê, que é responsável pelo controle do fluxo de energia na solução, dessa forma, através dos dados do leitor biométrico, o fluxo de energia muda, abrindo a catraca quando autorizado |   |
 
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
 
 Além dos requisitos funcionais, também foram desenvolvidos requisitos não funcionais, segue o quadro abaixo para mais detalhes:
 
-|  ID | Requisito Funcional | Como contempla                                                       |   |
+<br>
+<div align="center">
+<sup>Quadro XX - Requisitos Não Funcionais: como contempla</sup>
+<br>
+<br>
+
+|  ID | Requisito Não Funcional | Como contempla                                                       |   |
 |:-------------------:|:----------:|---------------------------------------------------------------|:---:|
 | RNF01                   | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.        | Através da otimização dos códigos por meio de bibliotecas e POO, o reconhecimento do usuário é rápido e ocorre em menos de 5 segundos, |   |
 | RNF02                   | 	O sistema deve garantir a confidencialidade dos dados biométricos.          | O ESP32 criptografa os dados localmente, dessa forma, todos os registros já são protegidos.    |   |
 | RNF03                   | 	O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados.       | Todos os dados são armazenados localmente no ESP32 e transferidos posteriormente para a versão WEB, portanto, em casos de falha de conexão, os dados ainda permanecem armazenados.    |   |
 | RNF04                   | O sistema deve conseguir armazenar dados de 10.000 alunos.          | O sistema desenvolvido pelo grupo contém um banco de dados que é armazenado no render, tendo um limite de dados que ultrapassam os 10.000.   |   |
 | RNF05                   | O sistema de cadastro de digital seja feito em um computador separado da catraca.     | todo o projeto foi pensado para o administrador conseguir cadastrar novos usuários por meio de uma plataforma web, ele terá acesso à plataforma em seu computador e conseguirá cadastrar novas pessoas através dele, sem a necessidade de locomoção até a catraca.  |   |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
 
 Com isso, todos os objetivos propostos no inicio do projeto foram cumpridos, dessa forma, o grupo Bimu conseguiu implementar tarefas extras. Por exemplo, o sensor biométrico possui algumas falhas, como a de atender um cliente que não possui os dedos, que poderia dificultar o processo, por isso, um sensor RFID foi implementado, buscando ajudar pessoas com limitações físicas. 
 
@@ -2719,7 +2744,20 @@ tela de cadastro (Imagem)
 
 O objetivo dessa tela é para que o administrador possa cadastrar novos usuários ou removê-los, caso necessário.
 
-tela de entradas e saídas (Imagem)
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de entradas e saídas</sub>
+<br>
+<br>
+<img src="./../assets/secao_5/entradas-saidas.PNG
+" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
 
 O objetivo dessa tela é para que seja clara a visualização dos dados de horários de entradas e saídas de alunos e funcionários, tal qual a data e porta de acesso.
 
@@ -2733,7 +2771,7 @@ Durante o desenvolvimento do projeto foram criadas algumas telas para a visualiz
 Adicionalmente, o código foi estuturado com base nos conceitos de POO (Programação Orientada a Objetos), que deixam o código mais robusto e simples, sendo assim, é possível realizar alterações e melhorias com facilidade. É recomendado que o cliente, em caso de necessidade, visite a documentação e leia os comentários dos códigos, entendendo e aplicando essa aprendizagem para a adição de novas funcionalidades.
 Além disso, devido ao tempo de uso, os materiais precisam ser trocados ao longo do tempo, o tempo de duração de cada componente está especificado na página 46 do Manual de instruções, presente nesta mesma documentação. A partir disso, o Instituto Apontar deve se atentar a isso e realizar as trocas conforme necessário.
 
-Com isso, a documentação acima auxilia o parceiro para o entendimento total do projeto, passando por todo os aspectos de negócios, personas, jornada de usuários, requisitos funcionais e não funcionais, arquitetura, desenvolvimento do protótipo, desenvolvimento web, resultados e recomendações. Dessa forma, o Instituto Apontar tem todo o apoio necessário para utilizar o projeto em suas instalações.
+Com isso, a documentação acima auxilia o parceiro para o entendimento total do projeto, passando por todo os aspectos de negócios, personas, jornada de usuários, requisitos funcionais e não funcionais, arquitetura, desenvolvimento do protótipo, desenvolvimento web, resultados e recomendações. Dessa forma, o Instituto pontar tem todo o apoio necessário para utilizar o projeto em suas instalações.
 
 ## <a name="c6"></a>6. Referências
 
