@@ -2657,7 +2657,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
   
 
-&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a realização dos testes contribuiu para o projeto através da validação das principais funcionalidades da solução e do fornecimento de informações relevantes sobre como podemos aprimorar o sistema de controle de fluxo de pessoas, visando uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)
 &nbsp;&nbsp;&nbsp;&nbsp; Nessa etapa do projeto, é de extrema importância o refinamento da solução e a testagem do produto final, levando em consideração os feedbacks obtidos nos testes de guerrilha e possíveis falhas encontradas na solução durante seu desenvolvimento. Vale destacar que, para o desenvolvimento do trabalho, a solução também foi testada e avaliada por professores, orientadores e alunos, e suas opiniões foram levadas em consideração no refinamento deste projeto.
