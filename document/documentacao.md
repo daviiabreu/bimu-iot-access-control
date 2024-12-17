@@ -1067,7 +1067,7 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 ### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
-&nbsp;&nbsp;&nbsp;&nbsp; Após desenvolver as arquiteturas da solução e do protótipo, o grupo recebeu feedbacks dos orientadores e professores sobre possíveis melhorias. Com base nessas sugestões e conhecimentos adquiridos durante o projeto, foi elaborada uma versão final refinada da arquitetura da solução.
+&nbsp;&nbsp;&nbsp;&nbsp; Após desenvolver as arquiteturas da solução e do protótipo, o grupo recebeu feedbacks dos orientadores e professores sobre possíveis melhorias. Com base nessas sugestões e conhecimentos adquiridos durante o projeto, foi elaborada uma versão final refinada da arquitetura da solução e da tabela de de componentes.
 
 <div align="center">
 <sub>Figura X - Arquitetura da refinada da solução</sub>
@@ -1076,9 +1076,37 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para uma melhor vizualização da imagem, a mesma pode ser vizualida individualemente cliclando <a href="../assets/secao_3/arquitetura/">aqui</a>. Visando uma melhor explicação foi desenvolvido o seguinte vídeo para explicação da nossa arquitetura: 
+<div align="center">
+<sub>Quadro 6 - Descrição dos componentes</sub>
+
+| **Componente**        | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
+|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| **LEDs**              | LED RGB de 5mm, fornece feedback visual ao usuário indicando status do reconhecimento (verde para sucesso, vermelho para erro). Possui brilho ajustável e alimentação de 2,0-3,3V.                                                                             | Atuador          |
+| **Relé**              | Relé de 5V para controle de corrente alternada, utilizado para ligar/desligar a alimentação da catraca, suportando corrente máxima de 10A                                                                                                                      | Atuador          |
+| **Sensor biométrico** | Sensor biométrico DY50 com capacidade de armazenamento de até 162 digitais é utilizado para captar as informações de alunos e funcionários e liberar a catraca em caso de aceite. Sua corrente de alimentação é de até 120mA                                   | Sensor           |
+| **RFID**              | RFID RC522 de 3.3V detecta o cartão do usuário e libera a abertura da catraca em caso de sucesso. O RFID trabalha em uma frequência de 13-26mA                                                                                                                 | Sensor           |
+| **LCD**               | LCD 1602 que trabalha em uma voltagem entre 4.5V e 5.5V e serve para fornecer feedback visual detalhado, mostrando o nome e o ID da pessoa identificada, além de alertas em caso de erro no reconhecimento. A sua corrente de trabalho varia entre 1mA a 1.5mA | Atuador          |
+| **Buzzer**            | Buzzer 5v ativo de 12mm, tem uma tensão que varia de 3.5V a 5.5V. Fornece feedback sonoro ao usuário, indicando o status do reconhecimento (validado ou negado). Sua corrente é de 25mA e tem uma frequência de Ressonância de 2300 a aproximadamente 500 Hz   | Atuador          |
+| **Antena Wifi**       | Antena com ganho de 3dBi, projetada para operar na frequência de 2.4GHz, ideal para aplicações de comunicação sem fio como WiFi, Bluetooth e outros dispositivos na banda de 2.4GHz.                                                                           | Atuador          |
+| **Microcontrolador**  | ESP-WROOM-32 com desempenho de até 600 DMIPS, memória flash de 32Mb. Serve para centralizar e processar os dados dos sensores e atuadores, conectando o dispositivo ao backend do sistema.                                                                     | Microcontrolador |
+| **Broker MQTT**       | Gerencia a comunicação entre dispositivos, transmitindo dados do microcontrolador para o backend. O MQTT é um protocolo de comunicação de máquina para máquina utilizado principalmente para o IoT.                                                            | Servidor         |
+| **HiveMQ**            | O HiveMQ é um uma plataforma de MQTT confiável planejada para conectar, comunicar e controlar dados IOT.                                                                                                                                                       | Servidor         |
+| **Banco de dados**    | Armazena os dados coletados e processados de maneira estruturada, permitindo consultas rápidas e análises posteriores.                                                                                                                                         | Software         |
+| **PostgreSQL**        | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar.                                                                                                                      | Software         |
+| **Frontend**          | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização.                                                                                                                                                       | Interface        |
+| **React**             | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB.                                                                                                                                                              | Framework        |
+| **Tailwind**          | O Tailwind é um framework CSS que oferece a possibilidade de você criar layouts usando uma estrutura de CSS pronta.                                                                                                                                            | Framework        |
 
 
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Para facilitar a visualização da imagem, ela pode ser acessada individualmente clicando <a href="../assets/secao_3/arquitetura/">aqui</a>. Além disso, visando uma explicação mais clara da arquitetura e da interação entre seus componentes, desenvolvemos o vídeo a seguir, que detalha cada aspecto da nossa solução.
+
+&nbsp;&nbsp;&nbsp;&nbsp; 
 \_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
 Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
