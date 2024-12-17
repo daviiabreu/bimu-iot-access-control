@@ -2721,7 +2721,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 4**
 
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nesta situação é representado pela persona do aluno, administrador e aluno, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico em um tempo máximo de 5 segundos, como pode ser visto na imagem a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nesta situação é representado pela persona do aluno, administrador e professor, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico em um tempo máximo de 5 segundos, como pode ser visto na imagem a seguir:
 
 <br>
 
@@ -2738,7 +2738,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 ### 3.4.5.2 Testes de guerrilha
-&nbsp;&nbsp;&nbsp;&nbsp; Para o desenvolvimento de produtos o teste de usabilidade é uma excelente maneira para validar soluções com usuários e conseguir um feedback qualitativo sobre o produto. Na execução desses testes pessoas que não representam necessariamente o público alvo da aplicação são convidados a testá-la.
+&nbsp;&nbsp;&nbsp;&nbsp; Para o desenvolvimento de produtos o teste de usabilidade é uma excelente maneira para validar soluções com usuários e conseguir um feedback qualitativo sobre o produto. Na execução desses testes pessoas que não representam necessariamente o público alvo da aplicação são convidados a testá-la, isto é feito para evitar o enviesamento dos testes e assim obter melhores cresultados.
 
 &nbsp;&nbsp;&nbsp;&nbsp; O funcinamento dos testes de guerrilha ocorrem da seguinte forma:
 1. **Planejamento do teste** 
@@ -2748,7 +2748,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 3. **Execução dos testes**
  * Com o roteiro finalizado, os testes estão prontos para serem executados com os convidados.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Com base nisso, durante a instrução de Design UX, o grupo realizou testes de guerrilha com outros alunos da faculdade inteli que não estavam cientes da proposta da solução com objetivo de coletar opniões sobre a funcionalidade da solução. Para a execução dos testes foi desenvolvido um roteiro das funcionalidades que seriam testadas e uma divisão de trabalhos entre os membros do grupo como pode ser visto respectivamente abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp; Com base nisso, durante a instrução de Design UX, o grupo realizou testes de guerrilha com outros alunos da faculdade Inteli que não estavam cientes da proposta da solução com objetivo de coletar opniões sobre a funcionalidade da solução. Para a execução dos testes foi desenvolvido um roteiro das funcionalidades que seriam testadas e uma divisão de trabalhos entre os membros do grupo como pode ser visto respectivamente abaixo:
 
 <br>
 
@@ -2806,7 +2806,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Por fim, pode se concluir que os testes de guerrilha foram eficazes e exerceram bem sua função de indicar _insights_ de possíveis melhoras para o projeto, contribuindo, assim, com adição de valor a solução desenvolvida pelo grupo.
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, pode se concluir que os testes de guerrilha foram eficazes e exerceram bem sua função de indicar _insights_ de possíveis melhoras para o projeto, contribuindo, assim, com adição de valor a solução desenvolvida pelo grupo, através da indicação de quais pontos poderiam ser melhorados para o aprimoramento do controle de fluxo de pessoas no instituto.
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
