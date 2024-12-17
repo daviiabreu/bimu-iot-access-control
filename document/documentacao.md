@@ -1062,6 +1062,28 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 ---
 
+#### 3.4.3.1. Tópicos MQTT
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os tópicos MQTT foram definidos para organizar a comunicação entre os dispositivos e o sistema central. Cada tópico representa uma ação ou evento específico no sistema, facilitando a categorização e a assinatura de mensagens por diferentes dispositivos. Os tópicos utilizados neste projeto são descritos a seguir. Mais detalhes podem ser encontrados na seção 3.4.4.
+
+<div align="center">
+<sub>Quadro XX - Tópicos MQTT</sub>
+
+| Tópico                            | Finalidade                                      | Exemplo de Uso                |
+| --------------------------------- | ----------------------------------------------- | ----------------------------- |
+| `instituto/cadastro/biometrico/#` | Cadastro de usuários por biometria.             | Registro de novos usuários.   |
+| `instituto/acesso/biométrico/#`   | Autenticação biométrica para acesso.            | Entrada autorizada ou negada. |
+| `instituto/acesso/rfid/#`         | Autenticação por cartões RFID.                  | Entrada autorizada ou negada. |
+| `instituto/cadastro/rfid/#`       | Registro de novos cartões RFID.                 | Cadastro de novos cartões.    |
+| `instituto/remocao/biometrico`    | Remoção de dados biométricos do banco de dados. | Exclusão de usuários.         |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
+---
+
 #### Conclusão
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
