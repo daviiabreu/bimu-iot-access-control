@@ -1140,6 +1140,25 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 </div>
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Não Funcionais:
+
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Componente**        | **Requisitos Não Funcionais Relacionados** | **Como atende os Requisitos Não Funcionais**                                                                                                                                                                                                                                                                                      |
+|-----------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sensor biométrico** | RNF02                                      | Criptografa os dados biométricos cadastrados para garantir a segurança dessas informações.                                                                                                                                                                                                                                        |
+| **Antena Wifi**       | RNF04, RNF05                               | Possibilita a transmissão de dados do microcontrolador para um outro sistema através de uma rede WiFi, assim possibilitando o armazenamento de até 10.000 alunos através do envio das informações para um banco de dados e por meio da conexão permite que o sistema de cadastro seja feito de um computador separado da catraca. |
+| **Microcontrolador**  | RNF01, RNF03, RNF05                        | Atua na recepção dos informações de todos os componentes, para liberar o acesso do usuário caso o dado biométrico seja reconhecido, cadastrar novas biometrias, enviar informações para os sinalizores de feedback e envio dos dados biométricos para o brokker.                                                                  |
+| **Broker MQTT**       | RNF04                                      | Atua na recepção das informações do microcontrolador, assim possibilitando seu envio para o banco de dados                                                                                                                                                                                                                        |
+| **HiveMQ**            | RNF04                                      | Permite a conexão MQTT entre o microcontrolador e o broker MQTT, possibilitando o envio das informações para o banco de dados.                                                                                                                                                                                                    |
+| **Banco de dados**    | RNF04, RNF05                               | Atua no armazenamento das informações biométricas, possibilitando o armazenamento de dados de até 10.000 alunos.                                                                                                                                                                                                                  |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
 ## 3.4. Resultados
 
 ### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
