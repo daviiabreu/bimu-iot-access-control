@@ -1159,6 +1159,8 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 </div>
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp; Após essa análise, torna-se evidente a importância da arquitetura da solução para o atendimento dos requisitos funcionais e não funcionais. Através dela, asseguramos que todas as funcionalidades do sistema operem de forma alinhada às expectativas, mas também garantimos o desenvolvimento de uma solução confiável e segura. Além disso, uma arquitetura bem estruturada facilita a manutenção, promove a integração contínua e minimiza riscos, possibilitando, assim, o desenvolvimento de um sistema confiável e de alta qualidade.
+
 ## 3.4. Resultados
 
 ### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
