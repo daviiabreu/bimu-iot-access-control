@@ -8,17 +8,78 @@
 
 ## Sumário
 
-[1. Introdução](#c1)
+### [1. Introdução](#c1)
+   - [1.1. Objetivos]()
+   - [1.2. Proposta da solução]()
+   - [1.3. Justificativa]()
 
-[2. Metodologia](#c2)
+### [2. Metodologia](#c2)
 
-[3. Desenvolvimento e Resultados](#c3)
+### [3. Desenvolvimento e Resultados](#c3)
+   - [3.1. Domínio de Fundamentos de Negócio]()
+      - [3.1.1. Contexto da Indústria]()
+         - [3.1.1.2 Forças de Porter]()
+      - [3.1.2. Análise SWOT]()
+      - [3.1.3. Descrição da Solução a ser Desenvolvida]()
+         - [3.1.3.1. Qual é o problema a ser resolvido]()
+         - [3.1.3.2. Qual a solução proposta (visão de negócios)]()
+         - [3.1.3.3. Como a solução proposta deverá ser utilizada]()
+         - [3.1.3.4. Quais os benefícios trazidos pela solução proposta]()
+         - [3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar]()
+      - [3.1.4. Value Proposition Canvas]()
+      - [3.1.5. Matriz de Riscos]()
+      - [3.1.6. Política de Privacidade de acordo com a LGPD]()
+         - [3.1.6.1 Informações gerais sobre a empresa / organização]()
+         - [3.1.6.2 Informações sobre o tratamento de dados]()
+         - [3.1.6.3 Quais são os dados coletados]()
+         - [3.1.6.4 Onde os dados são coletados]()
+         - [3.1.6.5 Para quais finalidades os dados serão utilizadas]()
+         - [3.1.6.6 Onde os dados ficam armazenados]()
+         - [3.1.6.7 Qual o período de armazenamento dos dados (retenção)]()
+         - [3.1.6.8 Uso de cookies e/ou tecnologias semelhantes]()
+         - [3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)]()
+         - [3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa]()
+         - [3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários]()
+         - [3.1.6.12. Informações sobre como o titular de dados pode solicitar e exercer os seus direitos]()
+         - [3.1.6.13. Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização]()
+      - [3.1.7. Bill of Material (BOM)]()
+   - [3.2. Domínio de Fundamentos de Experiência de Usuário]()
+      - [3.2.1. Personas]()
+      - [3.2.2. Jornada do Usuário e Storyboard]()
+         - [3.2.2.1. Jornada do Usuário]()
+         - [3.3.2.2. Storyboard]()
+   - [3.3. Solução Técnica]()
+      - [3.3.1. Requisitos Funcionais]()
+      - [3.3.2. Requisitos Não Funcionais]()
+      - [3.3.3. Arquitetura da Solução]()
+      - [3.3.4. Arquitetura do Protótipo]()
+      - [3.3.5. Arquitetura Refinada da Solução]()
+   - [3.4. Resultados]()
+      - [3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi]()
+      - [3.4.2. Protótipo Físico do Projeto (offline)]()
+         - [3.4.2.1 Introdução e componentes utilizados]()
+         - [3.4.2.2. Funcionamento do sistema]()
+         - [3.4.2.3. Casos de teste]()
+      - [3.4.3. Protótipo do Projeto com MQTT e I2C]()
+         - [3.4.3.1. Tópicos MQTT]()
+         - [3.4.3.2. Código para os métodos MQTT]()
+         - [3.4.3.3. Casos de Uso]()
+         - [3.4.3.4. Situações de uso]()
+      - [3.4.4. Protótipo Físico do Projeto (online)]()
+         - [3.4.4.1. Introdução e Objetivos]()
+         - [3.4.4.2. Arquitetura do Protótipo Online]()
+         - [3.4.4.3. Configuração do Ambiente]()
+         - [3.4.4.4. Front-End da Aplicação]()
+         - [3.4.4.5. Fluxos de Funcionamento]()
+         - [3.4.4.6. Casos de Teste]()
+         - [3.4.4.7. Testes de guerrilha]()
+      - [3.4.5. Protótipo Final do Projeto]()
 
-[4. Possibilidades de Descarte](#c4)
+### [4. Possibilidades de Descarte](#c4)
 
-[5. Conclusões e Recomendações](#c5)
+### [5. Conclusões e Recomendações](#c5)
 
-[6. Referências](#c6)
+### [6. Referências](#c6)
 
 <br>
 
@@ -28,7 +89,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro de projeto, o **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[[1]](#6-referências)
 
-## 1.1 Objetivos
+## 1.1. Objetivos
 
 &nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede que abriga os setores administrativos da organização e onde são realizadas atividades com estudantes, como aulas de reforço ou suplementação escolar, além de espaços para estudos. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, é realizado de maneira manual por colaboradores da instituição. Dessa maneira, o Instituto possui pouco controle sobre as pessoas que estão em suas instalações, o que acaba por afetar a qualidade na prestação de seus serviços de apoio aos estudantes.
 
@@ -36,13 +97,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o problema enfrentado pelo parceiro e sobre os objetivos do projeto estão disponíveis na [Seção 3.1.3.1.](#3131-qual-é-o-problema-a-ser-resolvido)
 
-## 1.2 Proposta da solução
+## 1.2. Proposta da solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.)>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
 
 Detalhes sobre a proposta de solução para a questão do parceiro estão disponíveis na [Seção 3.1.3.2.](#3132-qual-a-solução-proposta-visão-de-negócios).
 
-## 1.3 Justificativa
+## 1.3. Justificativa
 
 &nbsp;&nbsp;&nbsp;&nbsp;Compreendendo as necessidades do parceiro, a solução tem dois pontos centrais na superação da problemática apresentada, sendo eles o uso de dados biométricos e a geração de dados sobre o fluxo de pessoas no prédio.
 
@@ -95,7 +156,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;Em um mercado especializado, o Instituto Apontar se consolida como uma referência no desenvolvimento de jovens com altas habilidades, especialmente aqueles de baixa renda. Ao adotar um modelo de negócio flexível, sustentado por doações e parcerias, e ao incorporar tendências tecnológicas e educacionais emergentes, o instituto não só acompanha as demandas do setor, como também lidera iniciativas inovadoras que transformam a vida de seus alunos. Dessa forma, o Instituto Apontar reafirma seu compromisso com a inclusão e o desenvolvimento de jovens superdotados, oferecendo soluções que promovem tanto o desenvolvimento acadêmico quanto o pessoal.
 
-#### 3.1.1.2 Forças de Porter
+#### 3.1.1.2. Forças de Porter
 
 &nbsp;&nbsp;&nbsp;&nbsp;As 5 Forças de Porter é um framework criado por [Michael Porter](https://pt.wikipedia.org/wiki/Michael_Porter) de análise setorial que permite entender o nível de competitividade de um mercado. O modelo apresenta os atores envolvidos (concorrentes, fornecedores, compradores, novos entrantes e substitutos), como eles se relacionam e como influenciam o sucesso dos negócios. [[4]](#6-referências)
 
@@ -419,11 +480,11 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp; A Lei Geral de Proteção de Dados (LGPD), instituída no Brasil pela Lei nº 13.709/2018, estabelece diretrizes para o tratamento de dados pessoais, tanto em ambientes físicos quanto digitais, com o objetivo de proteger a privacidade e os direitos fundamentais dos cidadãos. A LGPD impõe regras para a coleta, armazenamento, compartilhamento e uso de informações pessoais, buscando garantir transparência, segurança e responsabilidade das empresas e instituições que tratam desses dados. A lei visa promover um equilíbrio entre o uso de dados para inovação e a preservação da liberdade e privacidade dos indivíduos.
 
-#### 3.1.6.1 Informações gerais sobre a empresa / organização
+#### 3.1.6.1. Informações gerais sobre a empresa / organização
 
 &nbsp;&nbsp;&nbsp; O INSTITUTO APONTAR, pessoa jurídica de direito privado, com sede na R. Morais e Vale, 111 - 1º andar - Lapa, Rio de Janeiro - RJ, inscrita no CNPJ/MF sob o nº 34050815000105 (“Instituto” ou “nós”) leva a sua privacidade a sério e zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários (“Usuários” ou “você”).
 
-#### 3.1.6.2 Informações sobre o tratamento de dados
+#### 3.1.6.2. Informações sobre o tratamento de dados
 
 &nbsp;&nbsp;&nbsp;Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos as informações coletadas por este projeto.
 
@@ -443,47 +504,47 @@ Para os fins desta Política de Privacidade:
 - “Tratamento de Dados Pessoais” significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a recolha, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
 - “Leis de Proteção de Dados” significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
 
-#### 3.1.6.3 Quais são os dados coletados
+#### 3.1.6.3. Quais são os dados coletados
 
 &nbsp;&nbsp;&nbsp; Os dados coletados contém informações sobre alunos, funcionários, convidados e colaboradores que entraram no instituto como horário de entrada, horário de saída, tempo de estadia e saídas pendentes.
 
-#### 3.1.6.4 Onde os dados são coletados
+#### 3.1.6.4. Onde os dados são coletados
 
 &nbsp;&nbsp;&nbsp; Os dados são coletados por meio do sensor presente no dispositivo.
 
-#### 3.1.6.5 Para quais finalidades os dados serão utilizadas
+#### 3.1.6.5. Para quais finalidades os dados serão utilizadas
 
 &nbsp;&nbsp;&nbsp; Os dados serão utilizados para criar um controle automatizado dos acessos e frequências dos atendidos.
 
-#### 3.1.6.6 Onde os dados ficam armazenados
+#### 3.1.6.6. Onde os dados ficam armazenados
 
 &nbsp;&nbsp;&nbsp; Os dados serão armazenado em uma planilha do Google Workspace.
 
-#### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
+#### 3.1.6.7. Qual o período de armazenamento dos dados (retenção)
 
 &nbsp;&nbsp;&nbsp; Os dados são armazenados durante 5 anos após a testagem do aluno.
 
-#### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+#### 3.1.6.8. Uso de cookies e/ou tecnologias semelhantes
 
 &nbsp;&nbsp;&nbsp; Não haverá a utilização de cookies ou tecnologias semelhantes.
 
-#### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+#### 3.1.6.9. Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
 
 &nbsp;&nbsp;&nbsp; Os dados serão compartilhados apenas com membros do time pedagógico do instituto.
 
-#### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+#### 3.1.6.10. Informações sobre medidas de segurança adotadas pela empresa
 
 &nbsp;&nbsp;&nbsp; O instituto adotará as medidas técnicas e organizacionais previstas pelas Leis de Proteção de Dados adequadas para proteção dos Dados Pessoais no instituto.
 
-#### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
+#### 3.1.6.11. Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
 &nbsp;&nbsp;&nbsp; Você pode, a qualquer momento, requerer: (i) confirmação de que seus Dados Pessoais estão sendo tratados; (ii) acesso aos seus Dados Pessoais; (iii) correções a dados incompletos, inexatos ou desatualizados; (iv) anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto em lei; (v) portabilidade de Dados Pessoais a outro prestador de serviços, contanto que isso não afete nossos segredos industriais e comerciais; (vi) eliminação de Dados Pessoais tratados com seu consentimento, na medida do permitido em lei; (vii) informações sobre as entidades às quais seus Dados Pessoais tenham sido compartilhados; (viii) informações sobre a possibilidade de não fornecer o consentimento e sobre as consequências da negativa; e (ix) revogação do consentimento. Os seus pedidos serão tratados com especial cuidado de forma a que possamos assegurar a eficácia dos seus direitos. Poderá lhe ser pedido que faça prova da sua identidade de modo a assegurar que a partilha dos Dados Pessoais é apenas feita com o seu titular.
 
-#### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+#### 3.1.6.12. Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
 
 &nbsp;&nbsp;&nbsp; Caso pretenda exercer qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Leis de Proteção de Dados, ou resolver quaisquer dúvidas relacionadas ao Tratamento de seus Dados Pessoais, favor contatar-nos através do e-mail contato@institutoapontar.org.br.
 
-#### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+#### 3.1.6.13. Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
 &nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido.
 
@@ -1066,7 +1127,7 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 ---
 
-#### 3.4.3.1. Tópicos MQTT
+#### Tópicos MQTT
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos MQTT foram definidos para organizar a comunicação entre os dispositivos e o sistema central. Cada tópico representa uma ação ou evento específico no sistema, facilitando a categorização e a assinatura de mensagens por diferentes dispositivos. Os tópicos utilizados neste projeto são descritos a seguir. Mais detalhes podem ser encontrados na seção 3.4.4.
 
@@ -1998,7 +2059,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos definidos acima organizam as operações do sistema, permitindo um fluxo eficiente e rastreável de informações entre os dispositivos e o broker MQTT. A implementação segue as melhores práticas para garantir confiabilidade, segurança e escalabilidade no sistema de controle de acesso do Instituto Apontar.
 
-#### 3.4.3.2. Casos de Uso
+#### 3.4.3.3. Casos de Uso
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os **casos de uso** descritos abrangem cenários práticos de interação do usuário com o sistema, incluindo autenticação biométrica, acesso via RFID e comandos administrativos. Cada caso foi validado com testes que simulam tanto condições ideais (cenários de sucesso) quanto situações adversas (cenários de falha). Esses testes fornecem uma base sólida para garantir que o sistema funcione conforme esperado, mesmo em situações de erro ou interrupções.
 
@@ -2118,7 +2179,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp; Acima é mostrado todas mensagens recebidas nos tópicos inscritos que foram realizados os testes, utilizando o [HiveMQ WebSocket](https://www.hivemq.com/demos/websocket-client/?).
 
-#### 3.4.3.2. Situações de uso
+#### 3.4.3.4. Situações de uso
 
 &nbsp;&nbsp;&nbsp;&nbsp;As **situações de uso** detalham a configuração do ambiente, a interação do usuário e as respostas esperadas do sistema em contextos operacionais. Elas expandem os casos de uso, abordando um espectro mais amplo de funcionalidades e cenários, incluindo problemas de conexão e integração com ferramentas externas, como Google Sheets. Essa conexão entre os dois tópicos reflete a robustez do sistema, que foi projetado para ser resiliente e fornecer feedback claro aos usuários.
 
@@ -2186,7 +2247,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
 
-#### **3.4.4.2. Arquitetura do Protótipo Online**
+#### 3.4.4.2. Arquitetura do Protótipo Online
 
 ##### **Visão Geral**
 
@@ -2257,7 +2318,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
   - Interface web para visualização e filtragem dos dados.  
   - Funcionalidades incluem filtros por data, cargos e status.
 
-#### **3.4.4.3. Configuração do Ambiente**
+#### 3.4.4.3. Configuração do Ambiente
 
 &nbsp;&nbsp;&nbsp;&nbsp;A configuração do ambiente foi projetada para suportar testes completos do protótipo, garantindo a integração funcional de hardware e software. A seguir, são descritas as etapas de configuração.
 
@@ -2316,7 +2377,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, esta arquitetura foi projetada para garantir **segurança**, **desempenho** e **escalabilidade** no controle de acesso. A integração entre hardware, software e interface web proporciona uma solução eficiente e de fácil uso. 
 
-##### **3.4.4.4. Front-End da Aplicação**
+##### 3.4.4.4. Front-End da Aplicação
 
 &nbsp;&nbsp;&nbsp;&nbsp;O front-end da aplicação do protótipo online foi desenvolvido com o objetivo de oferecer uma interface intuitiva e eficiente para monitorar e gerenciar os dados de entradas e saídas registrados pelo dispositivo físico. Neste estágio do protótipo, já é possível acessar o menu principal e visualizar os registros de acessos em tempo real, garantindo uma experiência de uso fluida e informativa.
 
@@ -2390,7 +2451,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 - **Exportação de Dados:** Relatórios em formatos como PDF ou Excel.
 - **Gestão de Usuários:** Cadastro e gerenciamento direto pela interface.
 
-##### **3.4.4.5. Fluxos de Funcionamento**
+##### 3.4.4.5. Fluxos de Funcionamento
 
 &nbsp;&nbsp;&nbsp;&nbsp;Fluxos de funcionamento representam os processos operacionais de um sistema, demonstrando como os componentes interagem entre si em diferentes cenários. Esses fluxos são essenciais para entender a dinâmica e a sequência de ações necessárias para que o sistema desempenhe suas funções corretamente. 
 
@@ -2468,7 +2529,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 7. O Frontend da aplicação envia ao Backend os dados já sintetizado com o ID.
 8. O Backend envia ao banco de dados os dados com o ID.
 
-##### **3.4.4.5. Casos de Teste**
+##### 3.4.4.6. Casos de Teste
 
 &nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
@@ -2649,7 +2710,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
-### 3.4.4.1 Testes de guerrilha
+### 3.4.4.7. Testes de guerrilha
 &nbsp;&nbsp;&nbsp;&nbsp;Ao desenvolver uma solução para um problema, é essencial avaliar se ela atende às necessidades do cliente e se o faz de maneira satisfatória. Muitas vezes, uma solução pode resolver o problema, mas apresentar uma usabilidade complexa, prejudicando a experiência do usuário.
 &nbsp;&nbsp;&nbsp;&nbsp;Para evitar falhas na solução e garantir uma boa usabilidade, realizamos os seguintes casos de teste:
 
@@ -2684,16 +2745,16 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)
+### 3.4.5. Protótipo Final do Projeto
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## <a name="c5"></a>5. Conclusões e Recomendações
+## <a name="c5"></a>4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## <a name="c6"></a>6. Referências
+## <a name="c6"></a>5. Referências
 
 [1] Instituto Apontar. Disponível em: [https://institutoapontar.org.br/](https://institutoapontar.org.br/). Acesso em: 16 out. 2024.
 
