@@ -2787,6 +2787,23 @@ O objetivo dessa tela é para que o administrador possa cadastrar novos usuário
 
 O objetivo dessa tela é para que seja clara a visualização dos dados de horários de entradas e saídas de alunos e funcionários, tal qual a data e porta de acesso.
 
+Além das telas de visualização, uma carcaça foi desenvolvida com o objetivo de facilitar a interação do usuário com o sistema. A partir disso, o cliente não visualiza todas as conexões com fios e componentes, o que poderia deixar o processo chato, por isso, ele tem contato apenas com o que importa, como o sensor RFID, biométrico e leds.
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Carcaça</sub>
+<br>
+<br>
+<img src="./../assets/secao_5/carcaca.jpg
+" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
 Por fim, o grupo realizou diversos testes para melhorar a usabilidade do sistema, primeiramente, os testes foram realizados no dispositivo físico e no Serial Monitor do arduíno IDE. Todos os testes foram realizados com sucesso por todos os usuários, tendo alguns problemas apenas com a duplicação de atividades (às vezes precisavam fazer a mesma coisa duas vezes), esse problema foi corrigido pela equipe, tornando a aplicação mais fácil de ser utilizada.
 
 ### 5.2. Recomendações
