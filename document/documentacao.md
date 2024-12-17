@@ -8,78 +8,83 @@
 
 ## Sumário
 
+Aqui está o índice completo continuando a numeração com `#c` de forma sequencial e consistente:
+
 ### [1. Introdução](#c1)
-   - [1.1. Objetivos]()
-   - [1.2. Proposta da solução]()
-   - [1.3. Justificativa]()
+   - [1.1. Objetivos](#c2)
+   - [1.2. Proposta da solução](#c3)
+   - [1.3. Justificativa](#c4)
 
-### [2. Metodologia](#c2)
+### [2. Metodologia](#c5)
 
-### [3. Desenvolvimento e Resultados](#c3)
-   - [3.1. Domínio de Fundamentos de Negócio]()
-      - [3.1.1. Contexto da Indústria]()
-         - [3.1.1.2 Forças de Porter]()
-      - [3.1.2. Análise SWOT]()
-      - [3.1.3. Descrição da Solução a ser Desenvolvida]()
-         - [3.1.3.1. Qual é o problema a ser resolvido]()
-         - [3.1.3.2. Qual a solução proposta (visão de negócios)]()
-         - [3.1.3.3. Como a solução proposta deverá ser utilizada]()
-         - [3.1.3.4. Quais os benefícios trazidos pela solução proposta]()
-         - [3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar]()
-      - [3.1.4. Value Proposition Canvas]()
-      - [3.1.5. Matriz de Riscos]()
-      - [3.1.6. Política de Privacidade de acordo com a LGPD]()
-         - [3.1.6.1 Informações gerais sobre a empresa / organização]()
-         - [3.1.6.2 Informações sobre o tratamento de dados]()
-         - [3.1.6.3 Quais são os dados coletados]()
-         - [3.1.6.4 Onde os dados são coletados]()
-         - [3.1.6.5 Para quais finalidades os dados serão utilizadas]()
-         - [3.1.6.6 Onde os dados ficam armazenados]()
-         - [3.1.6.7 Qual o período de armazenamento dos dados (retenção)]()
-         - [3.1.6.8 Uso de cookies e/ou tecnologias semelhantes]()
-         - [3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)]()
-         - [3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa]()
-         - [3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários]()
-         - [3.1.6.12. Informações sobre como o titular de dados pode solicitar e exercer os seus direitos]()
-         - [3.1.6.13. Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização]()
-      - [3.1.7. Bill of Material (BOM)]()
-   - [3.2. Domínio de Fundamentos de Experiência de Usuário]()
-      - [3.2.1. Personas]()
-      - [3.2.2. Jornada do Usuário e Storyboard]()
-         - [3.2.2.1. Jornada do Usuário]()
-         - [3.3.2.2. Storyboard]()
-   - [3.3. Solução Técnica]()
-      - [3.3.1. Requisitos Funcionais]()
-      - [3.3.2. Requisitos Não Funcionais]()
-      - [3.3.3. Arquitetura da Solução]()
-      - [3.3.4. Arquitetura do Protótipo]()
-      - [3.3.5. Arquitetura Refinada da Solução]()
-   - [3.4. Resultados]()
-      - [3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi]()
-      - [3.4.2. Protótipo Físico do Projeto (offline)]()
-         - [3.4.2.1 Introdução e componentes utilizados]()
-         - [3.4.2.2. Funcionamento do sistema]()
-         - [3.4.2.3. Casos de teste]()
-      - [3.4.3. Protótipo do Projeto com MQTT e I2C]()
-         - [3.4.3.1. Tópicos MQTT]()
-         - [3.4.3.2. Código para os métodos MQTT]()
-         - [3.4.3.3. Casos de Uso]()
-         - [3.4.3.4. Situações de uso]()
-      - [3.4.4. Protótipo Físico do Projeto (online)]()
-         - [3.4.4.1. Introdução e Objetivos]()
-         - [3.4.4.2. Arquitetura do Protótipo Online]()
-         - [3.4.4.3. Configuração do Ambiente]()
-         - [3.4.4.4. Front-End da Aplicação]()
-         - [3.4.4.5. Fluxos de Funcionamento]()
-         - [3.4.4.6. Casos de Teste]()
-         - [3.4.4.7. Testes de guerrilha]()
-      - [3.4.5. Protótipo Final do Projeto]()
+### [3. Desenvolvimento e Resultados](#c6)
+   - [3.1. Domínio de Fundamentos de Negócio](#c7)
+      - [3.1.1. Contexto da Indústria](#c8)
+         - [3.1.1.2. Forças de Porter](#c9)
+      - [3.1.2. Análise SWOT](#c10)
+      - [3.1.3. Descrição da Solução a ser Desenvolvida](#c11)
+         - [3.1.3.1. Qual é o problema a ser resolvido](#c12)
+         - [3.1.3.2. Qual a solução proposta (visão de negócios)](#c13)
+         - [3.1.3.3. Como a solução proposta deverá ser utilizada](#c14)
+         - [3.1.3.4. Quais os benefícios trazidos pela solução proposta](#c15)
+         - [3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar](#c16)
+      - [3.1.4. Value Proposition Canvas](#c17)
+      - [3.1.5. Matriz de Riscos](#c18)
+      - [3.1.6. Política de Privacidade de acordo com a LGPD](#c19)
+         - [3.1.6.1. Informações gerais sobre a empresa / organização](#c20)
+         - [3.1.6.2. Informações sobre o tratamento de dados](#c21)
+         - [3.1.6.3. Quais são os dados coletados](#c22)
+         - [3.1.6.4. Onde os dados são coletados](#c23)
+         - [3.1.6.5. Para quais finalidades os dados serão utilizados](#c24)
+         - [3.1.6.6. Onde os dados ficam armazenados](#c25)
+         - [3.1.6.7. Qual o período de armazenamento dos dados (retenção)](#c26)
+         - [3.1.6.8. Uso de cookies e/ou tecnologias semelhantes](#c27)
+         - [3.1.6.9. Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)](#c28)
+         - [3.1.6.10. Informações sobre medidas de segurança adotadas pela empresa](#c29)
+         - [3.1.6.11. Orientações sobre como a empresa/organização atende aos direitos dos usuários](#c30)
+         - [3.1.6.12. Informações sobre como o titular de dados pode solicitar e exercer os seus direitos](#c31)
+         - [3.1.6.13. Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização](#c32)
+      - [3.1.7. Bill of Material (BOM)](#c33)
 
-### [4. Possibilidades de Descarte](#c4)
+   - [3.2. Domínio de Fundamentos de Experiência de Usuário](#c34)
+      - [3.2.1. Personas](#c35)
+      - [3.2.2. Jornada do Usuário e Storyboard](#c36)
+         - [3.2.2.1. Jornada do Usuário](#c37)
+         - [3.2.2.2. Storyboard](#c38)
 
-### [5. Conclusões e Recomendações](#c5)
+   - [3.3. Solução Técnica](#c39)
+      - [3.3.1. Requisitos Funcionais](#c40)
+      - [3.3.2. Requisitos Não Funcionais](#c41)
+      - [3.3.3. Arquitetura da Solução](#c42)
+      - [3.3.4. Arquitetura do Protótipo](#c43)
+      - [3.3.5. Arquitetura Refinada da Solução](#c44)
 
-### [6. Referências](#c6)
+   - [3.4. Resultados](#c45)
+      - [3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi](#c46)
+      - [3.4.2. Protótipo Físico do Projeto (offline)](#c47)
+         - [3.4.2.1. Introdução e componentes utilizados](#c48)
+         - [3.4.2.2. Funcionamento do sistema](#c49)
+         - [3.4.2.3. Casos de teste](#c50)
+      - [3.4.3. Protótipo do Projeto com MQTT e I2C](#c51)
+         - [3.4.3.1. Tópicos MQTT](#c52)
+         - [3.4.3.2. Código para os métodos MQTT](#c53)
+         - [3.4.3.3. Casos de Uso](#c54)
+         - [3.4.3.4. Situações de uso](#c55)
+      - [3.4.4. Protótipo Físico do Projeto (online)](#c56)
+         - [3.4.4.1. Introdução e Objetivos](#c57)
+         - [3.4.4.2. Arquitetura do Protótipo Online](#c58)
+         - [3.4.4.3. Configuração do Ambiente](#c59)
+         - [3.4.4.4. Front-End da Aplicação](#c60)
+         - [3.4.4.5. Fluxos de Funcionamento](#c61)
+         - [3.4.4.6. Casos de Teste](#c62)
+         - [3.4.4.7. Testes de Guerrilha](#c63)
+      - [3.4.5. Protótipo Final do Projeto](#c64)
+
+### [4. Possibilidades de Descarte](#c65)
+
+### [5. Conclusões e Recomendações](#c66)
+
+### [6. Referências](#c67)
 
 <br>
 
@@ -89,7 +94,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro de projeto, o **Instituto Apontar** é uma organização não governamental focada no apoio a crianças e adolescentes de baixa renda com traços de [altas habilidades/ superdotação](https://cpa.ca/psychology-works-fact-sheet-giftedness-in-children-and-youth/). A ONG atua em escolas públicas da região metropolitana do Rio de Janeiro, tendo atendido mais de 670 estudantes por meio de ações para identificação de traços de altas habilidades, acompanhamento psicossocial, complementação e suplementação acadêmica, além de aprofundamento cultural para valorização e desenvolvimento das capacidades desses jovens.[[1]](#6-referências)
 
-## 1.1. Objetivos
+## <a name="c2"></a>1.1. Objetivos
 
 &nbsp;&nbsp;&nbsp;&nbsp;O parceiro de projeto possui uma sede que abriga os setores administrativos da organização e onde são realizadas atividades com estudantes, como aulas de reforço ou suplementação escolar, além de espaços para estudos. Atualmente, o acesso ao interior do edifício e controle de entrada, como registros de horários de entrada e saída, por exemplo, é realizado de maneira manual por colaboradores da instituição. Dessa maneira, o Instituto possui pouco controle sobre as pessoas que estão em suas instalações, o que acaba por afetar a qualidade na prestação de seus serviços de apoio aos estudantes.
 
@@ -97,13 +102,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre o problema enfrentado pelo parceiro e sobre os objetivos do projeto estão disponíveis na [Seção 3.1.3.1.](#3131-qual-é-o-problema-a-ser-resolvido)
 
-## 1.2. Proposta da solução
+## <a name="c3"></a>1.2. Proposta da solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista os objetivos do parceiro, propõem-se uma solução baseada em [IoT](<https://www.sap.com/brazil/products/artificial-intelligence/what-is-iot.html#:~:text=A%20Internet%20das%20Coisas%20(IoT,%C3%A9%20sin%C3%B4nimo%20da%20Ind%C3%BAstria%204.0.)>) que consiga coletar dados biométricos dos visitantes da sede da organização, permitindo melhor controle de entrada e geração de dados sobre permanência e frequência das pessoas no edifício do parceiro.
 
 Detalhes sobre a proposta de solução para a questão do parceiro estão disponíveis na [Seção 3.1.3.2.](#3132-qual-a-solução-proposta-visão-de-negócios).
 
-## 1.3. Justificativa
+## <a name="c4"></a>1.3. Justificativa
 
 &nbsp;&nbsp;&nbsp;&nbsp;Compreendendo as necessidades do parceiro, a solução tem dois pontos centrais na superação da problemática apresentada, sendo eles o uso de dados biométricos e a geração de dados sobre o fluxo de pessoas no prédio.
 
@@ -113,7 +118,7 @@ Detalhes sobre a proposta de solução para a questão do parceiro estão dispon
 
 &nbsp;&nbsp;&nbsp;&nbsp;Detalhes sobre justificativas das escolhas para projeto estão disponíveis ao longo da [Seção 3.1.3.](#313-descrição-da-solução-a-ser-desenvolvida)
 
-# <a name="c2"></a>2. Metodologia
+# <a name="c5"></a>2. Metodologia
 
 &nbsp;&nbsp;&nbsp;&nbsp;O desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar requer uma metodologia que permita organizar e compreender os diversos aspectos de um sistema distribuído. Para isso, adotou-se a metodologia RM-ODP (Reference Model for Open Distributed Processing), um modelo de referência amplamente utilizado para projetar sistemas complexos e distribuídos. Esse modelo organiza o processo de desenvolvimento em cinco perspectivas inter-relacionadas, cada uma abordando diferentes dimensões do sistema. Assim, a aplicação do RM-ODP facilita a definição de requisitos e o alinhamento entre as necessidades funcionais e as especificações técnicas do sistema, promovendo uma visão holística e estruturada.
 
@@ -140,11 +145,11 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a aplicação das cinco perspectivas do RM-ODP proporciona uma abordagem detalhada e abrangente para o desenvolvimento do sistema de controle de acesso e frequência do Instituto Apontar. Cada visão desempenha um papel específico e essencial na construção de uma solução robusta, desde a definição dos objetivos organizacionais até a seleção das tecnologias apropriadas. Ao adotar esta metodologia, garantimos que o sistema atende tanto às necessidades de segurança e gestão de acesso quanto aos requisitos técnicos de implementação, contribuindo para um controle eficiente e seguro dos fluxos de entrada e saída no instituto. [[28]](#6-referências)
 
-# <a name="c3"></a>3. Desenvolvimento e Resultados
+# <a name="c6"></a>3. Desenvolvimento e Resultados
 
-## 3.1. Domínio de Fundamentos de Negócio
+## <a name="c7"></a>3.1. Domínio de Fundamentos de Negócio
 
-### 3.1.1. Contexto da Indústria
+### <a name="c8"></a>3.1.1. Contexto da Indústria
 
 &nbsp;&nbsp;&nbsp;No cenário de educação especializada e apoio a jovens com altas habilidades e superdotação (AH/SD), o Instituto Apontar se destaca como uma organização sem fins lucrativos que tem impactado significativamente a vida de milhares de alunos de baixa renda na cidade do Rio de Janeiro. Especializado no desenvolvimento de habilidades acadêmicas e socioemocionais desses jovens, o instituto utiliza uma abordagem inovadora que combina educação personalizada, acompanhamento psicossocial e programas culturais. Um dos maiores desafios enfrentados atualmente pelo Instituto Apontar é a implementação de um sistema automatizado de controle de acesso baseado em reconhecimento facial, visando melhorar a gestão de presença e otimizar a segurança de suas instalações.
 
@@ -156,7 +161,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;Em um mercado especializado, o Instituto Apontar se consolida como uma referência no desenvolvimento de jovens com altas habilidades, especialmente aqueles de baixa renda. Ao adotar um modelo de negócio flexível, sustentado por doações e parcerias, e ao incorporar tendências tecnológicas e educacionais emergentes, o instituto não só acompanha as demandas do setor, como também lidera iniciativas inovadoras que transformam a vida de seus alunos. Dessa forma, o Instituto Apontar reafirma seu compromisso com a inclusão e o desenvolvimento de jovens superdotados, oferecendo soluções que promovem tanto o desenvolvimento acadêmico quanto o pessoal.
 
-#### 3.1.1.2. Forças de Porter
+#### <a name="c9"></a>3.1.1.2. Forças de Porter
 
 &nbsp;&nbsp;&nbsp;&nbsp;As 5 Forças de Porter é um framework criado por [Michael Porter](https://pt.wikipedia.org/wiki/Michael_Porter) de análise setorial que permite entender o nível de competitividade de um mercado. O modelo apresenta os atores envolvidos (concorrentes, fornecedores, compradores, novos entrantes e substitutos), como eles se relacionam e como influenciam o sucesso dos negócios. [[4]](#6-referências)
 
@@ -216,7 +221,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, nosso projeto entra como um grande diferencial, trazendo tecnologia para o terceiro setor para aprimorar os programas e processos atuais da organização, dessa forma permitindo otimizar a gestão e transparência, através dos dados dos alunos e funcionários sobre entrada, saída e permanência. Isso poderá gerar como resultado final uma melhor captação dos recursos e mais tempo para trabalho sobre a oferta educacional.
 
-### 3.1.2. Análise SWOT
+### <a name="c10"></a>3.1.2. Análise SWOT
 
 &nbsp;&nbsp;&nbsp;A **Matriz SWOT** (FOFA) é uma ferramenta de análise estratégica que permite a identificação dos pontos fortes ( _Strengths_ ), fraquezas (_Weaknesses_), oportunidades (_Opportunities_) e ameaças (_Threats_) de uma organização. Ao usar essa ferramenta, podemos obter uma visão ampla dos fatores internos e externos que influenciam o desempenho de uma instituição, auxiliando na formulação de estratégias eficazes. A seguir, realizaremos uma análise SWOT do **Instituto Apontar**, destacando seus principais aspectos (Figura 2):
 
@@ -256,9 +261,9 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 - **Concorrência por doações** : Com o aumento do número de ONGs e projetos sociais disputando recursos e atenção de doadores, o Instituto Apontar precisa constantemente justificar seu impacto e importância para se manter competitivo no setor de captação de recursos.
 - **Crises econômicas** : Em tempos de recessão econômica, as doações tendem a diminuir, o que pode impactar diretamente a capacidade de financiamento do Instituto. Empresas e indivíduos podem reduzir suas contribuições para projetos sociais durante crises financeiras, o que representa uma ameaça constante à saúde financeira da ONG.
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida
+### <a name="c11"></a>3.1.3. Descrição da Solução a ser Desenvolvida
 
-#### 3.1.3.1. Qual é o problema a ser resolvido
+#### <a name="c12"></a>3.1.3.1. Qual é o problema a ser resolvido
 
 &nbsp;&nbsp;&nbsp;&nbsp;Como introduzido na [Seção 1.1.](#11-objetivos), o Instituto Apontar, parceiro de projeto, apresenta dificuldades no controle de entrada na sua sede. Atualmente, o controle da entrada e permanência de pessoas ocorre de maneira manual, no qual, colaboradores do instituto registram apenas a presença dos alunos nas aulas do instituto, não havendo controle de entradas ou das pessoas presentes na sede.[[2]](#6-referências)
 
@@ -266,7 +271,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ademais, o controle de entrada pouco preciso acaba por afetar também colaboradores do Instituto. Nesse contexto, a equipe da organização não possui uma maneira automática de contabilizar suas horas de trabalho, com horários de saída e entrada, exigindo que a contagem desse tempo seja feita de maneira individual e sem métodos de comprovação universais.
 
-#### 3.1.3.2. Qual a solução proposta (visão de negócios)
+#### <a name="c13"></a>3.1.3.2. Qual a solução proposta (visão de negócios)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução consiste em uma solução em IoT para realização do registro de entradas no Instituto, bem como mapear a localização e permanência de pessoas no edifício.
 
@@ -274,7 +279,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a solução também será utilizada para a realização de validação cruzada sobre a presença de estudantes em aula e o cumprimento de atividades propostas. Nesse sentido, ao comparar os dados do sistema de IoT, o registro de presenças realizados pelos professores e o plano de aulas de cada aluno, será possível mensurar o quanto cada estudante está cumprindo desse planejamento. Por meio disso, o instituto poderá acompanhar a eficácia de seus métodos, além de propor alternativas mais eficientes para o desenvolvimento dos seus atendidos.
 
-#### 3.1.3.3. Como a solução proposta deverá ser utilizada
+#### <a name="c14"></a>3.1.3.3. Como a solução proposta deverá ser utilizada
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para o bom aproveitamento e extração das potencialidades do dispositivo IoT e softwares integrados propostos, é necessário que uma série de recomendações e passos sejam seguidos. Nesse sentido, estão destacados, a seguir, alguns deles:
 
@@ -285,7 +290,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ressalta-se que detalhes de uso da solução e do funcionamento de cada uma dessas etapas pode ser encontrados no [Manual de Uso](./outros/placeholder.md).
 
-#### 3.1.3.4. Quais os benefícios trazidos pela solução proposta
+#### <a name="c15"></a>3.1.3.4. Quais os benefícios trazidos pela solução proposta
 
 &nbsp;&nbsp;&nbsp;&nbsp;Com a implementação da solução IoT e do sistema integrado para armazenamento e análise dos dados, são esperados diversos benefícios, estando alguns destes listados a seguir:
 
@@ -293,7 +298,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 - **Acompanhamento das atividades dos alunos:** Os registros de horários de entrada e saída serão utilizados para traçar a frequência dos estudantes na sede do Instituto, permitindo que as atividades individuais em desenvolvimento pelos alunos sejam contabilizadas e assistidas; e
 - **Registro de horas dos colaboradores:** De maneira semelhante ao quê ocorre com os estudantes, os momentos de entrada e saída dos colaboradores do instituto também serão registrados, permitindo, desta vez, que seja realizado o controle de horas de trabalho para remuneração.
 
-#### 3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
+#### <a name="c16"></a>3.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 
 &nbsp;&nbsp;&nbsp;&nbsp;Ainda durante o processo de desenvolvimento, serão adotados critérios para avaliar a eficácia da solução em atender aos requisitos do parceiro, tanto quando se trata de experiência do usuário quanto quando pensamos em questões técnicas associadas (como efetividade no armazenamento de informações, segurança na transmissão de dados). Nesse sentido, no Quadro 1 estão dispostas alguns dos critérios de sucesso de trechos da solução e a forma como avaliaremos a eficiência desses componentes da solução em contribuir para a resolução da questão apresentada pelo parceiro. No quadro, a coluna "Componente da solução" diz respeito a um processo, componente físico ou conjunto de processos/componentes que cumprem uma função específica dentro do sistema como um todo. A coluna "Critério de sucesso" indica o critério adotado para que seja considerado um sucesso, enquanto a "Métrica de avaliação" indica métricas ou critérios extras para mensurar a efetividade da solução. Quanto mais métricas de avaliação forem alcançadas, de maneira qualitativa, mas efetiva a solução pode ser considerada. Sendo assim, a seguir, quadro com critérios de sucesso dos componentes da solução:
 
@@ -321,7 +326,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por meio desses critérios, a equipe de trabalho poderá desenvolver a solução objetivando a criação de uma produto que consegue atender aos requisitos do parceiro ao mesmo tempo que é capaz de averiguar seu progresso em termos de critérios atingidos.
 
-### 3.1.4. Value Proposition Canvas
+### <a name="c17"></a>3.1.4. Value Proposition Canvas
 
 &nbsp;&nbsp;&nbsp;A proposta de valor, segundo a STRATEGYZER [[15]](#6-referências) e a [[16]](#6-referências), consiste em uma análise do consumidor que visa compreender as dores, necessidades e desejos do cliente. Dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público-alvo. Nesse sentido, o canvas de proposta de valor (Figura 3) é a ferramenta visual para organização da análise feita.
 
@@ -391,7 +396,7 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp; Dessa forma, com a implementação do modelo de controle de acesso e frequência via biometria, o Instituto Apontar poderá melhorar seus processos internos, mantendo um controle geral sobre a entrada, permanência e saída de alunos na instituição, além de trazer uma nova forma de registro de pontos dos funcionários. Com essa solução, o parceiro terá um avanço nos métodos de coleta de dados, diminuindo a carga de trabalho humana e aumentando o nível de precisão das informações obtidas. Por fim, o instituto se tornará mais sustentável e terá a opção de aumentar o escopo do projeto, ampliando cada vez mais o nível de tecnologia dentro dos seus prédios.
 
-### 3.1.5. Matriz de Riscos
+### <a name="c18"></a>3.1.5. Matriz de Riscos
 
 &nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta usada no processo de desenvolvimento de projetos, que facilita a identificação, análise e priorização de riscos que podem impactar os resultados esperados. No contexto do projeto de controle de acesso e frequência do Instituto Apontar, essa metodologia tem como objetivo antecipar possíveis obstáculos, propondo estratégias que minimizem os impactos negativos e, ao mesmo tempo, explorem oportunidades que possam agregar valor ao projeto. Além disso, sua forte relação com os riscos torna a matriz de risco uma excelente ferramenta para ser utilizada em conjunto com outras análises de cenário, como a [Análise SWOT](https://asana.com/pt/resources/swot-analysis), possibilitando mensurar e explorar mais detalhadamente alguns dos tópicos abordados nessas outras análises [[17]](#6-referências).
 
@@ -476,15 +481,15 @@ Abaixo estão as cinco etapas da metodologia RM-ODP utilizadas neste projeto:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este formato estruturado facilita a identificação e o gerenciamento proativo dos riscos, assegurando que as medidas adequadas sejam tomadas para minimizar impactos negativos e maximizar a probabilidade de sucesso do projeto. A implementação bem-sucedida da Matriz de Risco ajuda a manter o projeto no caminho certo, contribuindo para a entrega dentro dos prazos e a satisfação das partes interessadas.
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD
+### <a name="c19"></a>3.1.6. Política de Privacidade de acordo com a LGPD
 
 &nbsp;&nbsp;&nbsp; A Lei Geral de Proteção de Dados (LGPD), instituída no Brasil pela Lei nº 13.709/2018, estabelece diretrizes para o tratamento de dados pessoais, tanto em ambientes físicos quanto digitais, com o objetivo de proteger a privacidade e os direitos fundamentais dos cidadãos. A LGPD impõe regras para a coleta, armazenamento, compartilhamento e uso de informações pessoais, buscando garantir transparência, segurança e responsabilidade das empresas e instituições que tratam desses dados. A lei visa promover um equilíbrio entre o uso de dados para inovação e a preservação da liberdade e privacidade dos indivíduos.
 
-#### 3.1.6.1. Informações gerais sobre a empresa / organização
+#### <a name="c20"></a>3.1.6.1. Informações gerais sobre a empresa / organização
 
 &nbsp;&nbsp;&nbsp; O INSTITUTO APONTAR, pessoa jurídica de direito privado, com sede na R. Morais e Vale, 111 - 1º andar - Lapa, Rio de Janeiro - RJ, inscrita no CNPJ/MF sob o nº 34050815000105 (“Instituto” ou “nós”) leva a sua privacidade a sério e zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários (“Usuários” ou “você”).
 
-#### 3.1.6.2. Informações sobre o tratamento de dados
+#### <a name="c21"></a>3.1.6.2. Informações sobre o tratamento de dados
 
 &nbsp;&nbsp;&nbsp;Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos as informações coletadas por este projeto.
 
@@ -504,51 +509,51 @@ Para os fins desta Política de Privacidade:
 - “Tratamento de Dados Pessoais” significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a recolha, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
 - “Leis de Proteção de Dados” significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
 
-#### 3.1.6.3. Quais são os dados coletados
+#### <a name="c22"></a>3.1.6.3. Quais são os dados coletados
 
 &nbsp;&nbsp;&nbsp; Os dados coletados contém informações sobre alunos, funcionários, convidados e colaboradores que entraram no instituto como horário de entrada, horário de saída, tempo de estadia e saídas pendentes.
 
-#### 3.1.6.4. Onde os dados são coletados
+#### <a name="c23"></a>3.1.6.4. Onde os dados são coletados
 
 &nbsp;&nbsp;&nbsp; Os dados são coletados por meio do sensor presente no dispositivo.
 
-#### 3.1.6.5. Para quais finalidades os dados serão utilizadas
+#### <a name="c24"></a>3.1.6.5. Para quais finalidades os dados serão utilizadas
 
 &nbsp;&nbsp;&nbsp; Os dados serão utilizados para criar um controle automatizado dos acessos e frequências dos atendidos.
 
-#### 3.1.6.6. Onde os dados ficam armazenados
+#### <a name="c25"></a>3.1.6.6. Onde os dados ficam armazenados
 
 &nbsp;&nbsp;&nbsp; Os dados serão armazenado em uma planilha do Google Workspace.
 
-#### 3.1.6.7. Qual o período de armazenamento dos dados (retenção)
+#### <a name="c26"></a>3.1.6.7. Qual o período de armazenamento dos dados (retenção)
 
 &nbsp;&nbsp;&nbsp; Os dados são armazenados durante 5 anos após a testagem do aluno.
 
-#### 3.1.6.8. Uso de cookies e/ou tecnologias semelhantes
+#### <a name="c27"></a>3.1.6.8. Uso de cookies e/ou tecnologias semelhantes
 
 &nbsp;&nbsp;&nbsp; Não haverá a utilização de cookies ou tecnologias semelhantes.
 
-#### 3.1.6.9. Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+#### <a name="c28"></a>3.1.6.9. Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
 
 &nbsp;&nbsp;&nbsp; Os dados serão compartilhados apenas com membros do time pedagógico do instituto.
 
-#### 3.1.6.10. Informações sobre medidas de segurança adotadas pela empresa
+#### <a name="c29"></a>3.1.6.10. Informações sobre medidas de segurança adotadas pela empresa
 
 &nbsp;&nbsp;&nbsp; O instituto adotará as medidas técnicas e organizacionais previstas pelas Leis de Proteção de Dados adequadas para proteção dos Dados Pessoais no instituto.
 
-#### 3.1.6.11. Orientações sobre como a empresa/organização atende aos direitos dos usuários
+#### <a name="c30"></a>3.1.6.11. Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
 &nbsp;&nbsp;&nbsp; Você pode, a qualquer momento, requerer: (i) confirmação de que seus Dados Pessoais estão sendo tratados; (ii) acesso aos seus Dados Pessoais; (iii) correções a dados incompletos, inexatos ou desatualizados; (iv) anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto em lei; (v) portabilidade de Dados Pessoais a outro prestador de serviços, contanto que isso não afete nossos segredos industriais e comerciais; (vi) eliminação de Dados Pessoais tratados com seu consentimento, na medida do permitido em lei; (vii) informações sobre as entidades às quais seus Dados Pessoais tenham sido compartilhados; (viii) informações sobre a possibilidade de não fornecer o consentimento e sobre as consequências da negativa; e (ix) revogação do consentimento. Os seus pedidos serão tratados com especial cuidado de forma a que possamos assegurar a eficácia dos seus direitos. Poderá lhe ser pedido que faça prova da sua identidade de modo a assegurar que a partilha dos Dados Pessoais é apenas feita com o seu titular.
 
-#### 3.1.6.12. Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+#### <a name="c31"></a>3.1.6.12. Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
 
 &nbsp;&nbsp;&nbsp; Caso pretenda exercer qualquer um dos direitos previstos nesta Política de Privacidade e/ou nas Leis de Proteção de Dados, ou resolver quaisquer dúvidas relacionadas ao Tratamento de seus Dados Pessoais, favor contatar-nos através do e-mail contato@institutoapontar.org.br.
 
-#### 3.1.6.13. Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+#### <a name="c32"></a>3.1.6.13. Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
 &nbsp;&nbsp;&nbsp; Caso o titular necessite entrar em contato com o DPO da organização, favor contatar-los através do e-mail contato@institutoapontar.org.br. No contato deve ser esclarecido o motivo fornecendo as informações necessárias para que o problema seja atendido.
 
-### 3.1.7. Bill of Material (BOM)
+### <a name="c33"></a>3.1.7. Bill of Material (BOM)
 
 &nbsp;&nbsp;&nbsp;O Bill of Materials (BOM) ou Lista de Materiais é um método utilizado para listar detalhadamente todos os componentes e materiais necessários para o desenvolvimento do protótipo do projeto. Isso visa garantir uma gestão eficaz e o controle dos recursos, facilitando a estimativa de custos, a organização do desenvolvimento e a execução do projeto. O BOM é uma representação detalhada de todos os componentes, peças, subconjuntos e materiais necessários para a produção de um produto. Ele inclui informações sobre a quantidade de cada item, suas descrições, números de peça, fornecedores e outras informações relevantes. Além disso, o BOM pode ser utilizado em diferentes fases do ciclo de vida do produto, desde o planejamento inicial até a produção em série e manutenção.
 
@@ -600,9 +605,9 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Com esse Bill Of Material desenvolvido para este projeto detalha todos os componentes necessários para a construção e implementação do sistema de controle de acesso e frequência utilizando tecnologia IoT. A escolha dos materiais e a análise de custos são essenciais para garantir que o protótipo seja viável, eficiente e seguro. Com um planejamento cuidadoso e uma gestão eficiente dos recursos, o projeto tem grandes chances de ser bem-sucedido na execução e no cumprimento de seus objetivos. A transparência na identificação dos itens e seus custos permite um controle rigoroso do orçamento, além de assegurar a disponibilidade dos materiais necessários, minimizando possíveis atrasos na produção e implementação do sistema.
 
-## 3.2. Domínio de Fundamentos de Experiência de Usuário
+## <a name="c34"></a>3.2. Domínio de Fundamentos de Experiência de Usuário
 
-### 3.2.1. Personas
+### <a name="c35"></a>3.2.1. Personas
 
 &nbsp;&nbsp;&nbsp;&nbsp;O Instituto Apontar é uma organização não governamental que oferece apoio educacional e desenvolvimento a jovens de baixa renda com altas habilidades/superdotação. Atualmente, o instituto enfrenta desafios no controle de acesso, que é feito manualmente, além de ter poucas informações sobre a frequência e a permanência de alunos e funcionários em sua sede. Isso gera problemas, como a segurança dos alunos, que tem que esperar algum professor ir até a porta para permitir sua entrada, e uma gestão menos eficiente, já que existem menos dados para auxiliar na tomada de decisões.
 
@@ -682,9 +687,9 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;A partir da criação das 3 personas e da conclusão do impacto da solução, é possível entender como as pessoas que serão afetadas com o produto final se comportam, quais problemas enfrentam hoje e qual seria o melhor jeito de resolvê-los. Com isso, começa-se a pensar na aplicação final e relacioná-las com esses usuários fictícios. Primeiro, o Antonio (Figura 5), administrador, foi definido como a persona principal, ou seja, é quem a solução final mais vai impactar. Em seguida, a Mariana (Figura 6) é escolhida como secundária e a Laura (Figura 7) como terciária. Através dessa análise, o processo de desenvolvimento se torna muito mais fácil e objetivo.
 
-### 3.2.2. Jornada do Usuário e Storyboard
+### <a name="c36"></a>3.2.2. Jornada do Usuário e Storyboard
 
-#### 3.2.2.1. Jornada do Usuário
+#### <a name="c37"></a>3.2.2.1. Jornada do Usuário
 
 &nbsp;&nbsp;&nbsp;A jornada de usuário é um mapa visual da trajetória de um usuário desde o primeiro contato com o produto até o final de sua utilização, levando em conta o ponto de vista do cliente e os seus sentimentos durante cada etapa dessa trilha [[24]](#6-referências). Através dessa análise, é possível entender todo o caminho de interação com a solução e, a partir disso, otimizar processos e corrigir potenciais falhas.
 
@@ -740,7 +745,7 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;Por fim, conclui-se que através da jornada do usuário é possível identificar várias possíveis melhorias em relação a usabilidade e acessibiidade, baseando-se no sentimento do usuário ao interagir com a solução proposta. Como mencionado acima, foi possível extrair ao menos um insight por jornada criada, de modo a melhorar o produto e a sua futura implementação real, ajudando principalmente na mitigação de possíveis problemas e frustrações que poderia causar no usuário.
 
-#### 3.3.2.2. Storyboard
+#### <a name="c38"></a>3.3.2.2. Storyboard
 
 &nbsp;&nbsp;&nbsp;Um storyboard é uma representação visual de uma história ou narrativa. Inicialmente essa técnica era aplicada majoritariamente em áres artisticas como produções de filmes, comerciais e programas de TV, porém, nos últimos anos storyboarding tem se tornado cada vez mais comum no mundo dos negócios[[21]](#6-referências).
 
@@ -806,11 +811,11 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;Em conclusão, o uso de storyboards e jornadas de usuários é de extrema importância, pois fornecem uma visão detalhada da experiência do usuário mapeando suas emoções, interações com a solução e pontos críticos de cada uma dessas etapas. Com o uso dessas ferramentas, a equipe torna-se capaz de adaptar a solução de forma mais eficaz garantindo assim um produto final alinhado com as expectativas e necessidades do cliente.
 
-## 3.3. Solução Técnica
+## <a name="c39"></a>3.3. Solução Técnica
 
 _Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
-### 3.3.1. Requisitos Funcionais
+### <a name="c40"></a>3.3.1. Requisitos Funcionais
 
 &nbsp;&nbsp;&nbsp;Requisitos funcionais são funcionalidades específicas que um sistema precisa ter. Em resumo, segundo a Revista Quero [[19]](#6-referências), deve-se tratar individualmente de todas as ações que o software deve ser capaz de fazer para atender às necessidades e expectativas do usuário. Dessa forma, a primeira etapa é separar todas as funcionalidades desejadas e em ordem cronológica. Com isso, é importante detalhá-las, isso é feito na aba de "Descrição". Por fim, são expostas as regras de negócios, que explicam como o sistema deve fazer o que foi planejado no requisito (Quadro 4).
 
@@ -838,13 +843,14 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
-   A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha.
+
+&nbsp;&nbsp;&nbsp;A partir dessa análise, o time de desenvolvimento entende todas as ações que precisam ser realizadas e, a partir disso, consegue gerir o projeto visando cumprir cada uma delas. Neste caso, existem 7 passos a serem desenvolvidos, que são o cadastro e a coleta de dados, o feedback, que auxilia o usuário a entender que a aplicação está funcionando, a marcação do ponto dos funcionários e, por fim, o acesso a esses dados por meio de alguma planilha.
 
 &nbsp;&nbsp;&nbsp;Esses requisitos beneficiam diretamente todas as personas. O Antonio precisa ter e analisar os dados de alunos e funcionários, por isso, o cadastro (RF01), a coleta (RF02) e o acesso aos dados (RF06 e RF07) é de grande beneficio para ele. A Mariana, que é a aluna, precisará compreender se a solução está funcionando corretamente, por isso, os feedbacks sonoros (RF04) e visuais (RF03) é de grande importâcia para ela. Por fim, a Laura, que é a professora, terá uma nova maneira de bater ponto no instituto, por isso, esse requisito (RF05) é importante para ela.
 
 &nbsp;&nbsp;&nbsp;Além de entender as ações, é necessário estabelecer algumas regras de negócio para a implementação das ações, como o cadastro e a coleta de dados precisam ser feitos de forma voluntária e apenas dentro da propriedade privada da instituição, ou outras mais simples, como a cor dos leds no feedback visual. Dessa maneira, com o planejamento de funcionalidades concluído, o time de desenvolvimento sabe por onde começar o projeto final e quais requisitos precisará cumprir.
 
-### 3.3.2. Requisitos Não Funcionais
+### <a name="c41"></a>3.3.2. Requisitos Não Funcionais
 
 &nbsp;&nbsp;&nbsp;A seção de Requisitos Não Funcionais apresenta os aspectos fundamentais que vão além da funcionalidade do sistema de controle de acesso e frequência para o Instituto Apontar. Esses requisitos são essenciais para garantir que o sistema funcione de forma eficiente, segura e intuitiva, atendendo às necessidades de desempenho e de escalabilidade exigidas pelo Instituto. Além disso, eles abordam a integridade dos dados, a proteção das informações pessoais dos usuários, e a compatibilidade com a infraestrutura tecnológica existente. A implementação adequada desses requisitos contribuirá para uma experiência de usuário fluida, confiável e adaptada ao ambiente educacional da instituição.
 
@@ -876,7 +882,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp;&nbsp;&nbsp;Com a análise dos requisitos funcionais e não funcionais finalizada, o desenvolvimento da solução é repartido em diversas _tasks_, que serão realizadas individualmente na elaboração da aplicação. Sendo assim, é possível organizar o processo de criação do item final, fazendo tarefas, testando-as e aprovando-as uma a uma, evitando quaisquer tipos de dependências entre elas. Com isso, a solução é facilitada, melhorando a qualidade do produto final.
 
-### 3.3.3. Arquitetura da Solução
+### <a name="c42"></a>3.3.3. Arquitetura da Solução
 
 [Video da arquitetura detalhada](https://drive.google.com/file/d/1jZT9YmWAXIJg7Yxcw60IxuEw6bRpUa9K/view?usp=sharing)
 
@@ -962,7 +968,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 &nbsp;&nbsp;&nbsp;Dessa forma, a arquitetura da solução é totalmente finalizada, englobando todos os requisitos não funcionais e funcionais desenvolvidos anteriormente, além de contar com o planejamento geral do software, detalhando pontos especificos como a utilização do HiveMQ para o MQTT, a utilização da MariaDB para o banco de dados ou o React para o desenvolvimento do frontend.
 
-### 3.3.4. Arquitetura do Protótipo
+### <a name="c43"></a>3.3.4. Arquitetura do Protótipo
 
 [Video da arquitetura detalhada](https://drive.google.com/file/d/13kfvuA35JwizDxdHeIlZHTzS462vWKi6/view?usp=sharing)
 
@@ -1153,7 +1159,7 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
 
-### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
+### <a name="c44"></a>3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
 \_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
@@ -1161,9 +1167,9 @@ Justifique como a arquitetura suporta os requisitos funcionais e não funcionais
 
 A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada.\_
 
-## 3.4. Resultados
+## <a name="c45"></a>3.4. Resultados
 
-### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
+### <a name="c46"></a>3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, será apresentado o protótipo inicial do projeto, desenvolvido e simulado no ambiente Wokwi. O objetivo deste protótipo é testar e validar as funcionalidades principais do sistema, utilizando componentes virtuais como botões, _LEDs_ e sensores, integrados a uma placa de desenvolvimento _ESP32_.
 
@@ -1322,9 +1328,9 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os casos de teste realizados no protótipo simulado no Wokwi confirmaram o correto funcionamento do sistema de registro de ponto, biometria e _RFID_, com respostas adequadas tanto para cenários de sucesso quanto de falha. O sistema demonstrou ser capaz de registrar pontos corretamente, validar e sinalizar o sucesso ou a falha da biometria, bem como processar a leitura de cartões _RFID_, oferecendo feedback visual claro por meio dos _LEDs_. O comportamento esperado em cada cenário foi alcançado, garantindo que o protótipo esteja bem alinhado com os requisitos funcionais e preparado para ser implementado fisicamente.
 
-### 3.4.2. Protótipo Físico do Projeto (offline)
+### <a name="c47"></a>3.4.2. Protótipo Físico do Projeto (offline)
 
-#### 3.4.2.1 Introdução e componentes utilizados
+#### <a name="c48"></a>3.4.2.1 Introdução e componentes utilizados
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um protótipo é um modelo preliminar de um produto, projetado somente para validar uma ideia e/ou hipótese, com foco principalmente na usabilidade. Embora não exija qualidade técnica final, o protótipo deve permitir a realização de testes e/ou experimentos para a identificação de possíveis problemas, alinhando-o com as necessidades dos usuários finais. Esse processo de prototipagem ajuda a reduzir custos, pois permite validar o conceito antes da construção do produto final. [[23]](#6-referências)
 
@@ -1352,7 +1358,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 </div>
 </br>
 
-#### 3.4.2.2. Funcionamento do sistema
+#### <a name="c49"></a>3.4.2.2. Funcionamento do sistema
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os componentes citados anteriormente integram diferentes aspectos do funcionamento do protótipo, como sistemas de feedback ao usuário ou mecanismos para interação com a solução. A disposição dos componentes no circuito físico pode ser vista a seguir, na Figura 24:
 
@@ -1601,7 +1607,7 @@ switch (comando) {
 
 <br>
 
-#### 3.4.2.3. Casos de teste
+#### <a name="c50"></a>3.4.2.3. Casos de teste
 
 &nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
@@ -1635,7 +1641,7 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir dos casos de teste, foi possível observar pontos de atenção no projeto da equipe. Em especial, destacam-se as leituras duplas, nas quais é realizada a validação por cartão RFID enquanto está sendo feita a leitura biométrica. Felizmente, a partir dos testes, observou-se que o comando dominante é aquele vindo das digitais, o que aumenta a segurança do sistema a falhas relacionadas a tentativas de burlar uma das validações utilizando-se da outra. Entretanto, mais testes serão necessários para averiguar outras fragilidades no sistema. A identificação dessas potenciais vulnerabilidades serão analisadas e permitirão, assim, o desenvolvimento de novas camadas de segurança e contenção de erros para a solução em desenvolvimento.
 
-### <a name="c7"></a>3.4.3. Protótipo do Projeto com MQTT e I2C
+### <a name="c51"></a>3.4.3. Protótipo do Projeto com MQTT e I2C
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, é apresentado os cenários de uso do sistema de controle de acesso e frequência, baseando-se no protótipo implementado com ESP32, sensor biométrico, RFID e comunicação via MQTT e I2C, exposto na seção [3.4.2](#342-protótipo-físico-do-projeto-offline). A proposta inclui casos de sucesso e falha, ilustrando o comportamento do sistema em diferentes condições operacionais. A descrição detalha como configurar o ambiente para testar os cenários propostos, alinhando-se às necessidades do Instituto Apontar.
 
@@ -1683,7 +1689,7 @@ switch (comando) {
 - **Broker:** HiveMQ configurado com autenticação.
 - **Requisitos:** Conexão Wi-Fi estável, alimentação elétrica adequada e dispositivos previamente registrados no banco de dados.
 
-#### 3.4.3.1. Tópicos MQTT
+#### <a name="c52"></a>3.4.3.1. Tópicos MQTT
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos MQTT foram definidos para organizar a comunicação entre os dispositivos e o sistema central. Cada tópico representa uma ação ou evento específico no sistema, facilitando a categorização e a assinatura de mensagens por diferentes dispositivos. Os tópicos utilizados neste projeto são descritos a seguir:
 
@@ -1936,7 +1942,7 @@ B. **Erro na Remoção**
 
 <br>
 
-#### 3.4.3.2. Código para os métodos MQTT
+#### <a name="c53"></a>3.4.3.2. Código para os métodos MQTT
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os códigos apresentados implementam métodos para publicação de mensagens em um sistema de controle de acesso e frequência utilizando o protocolo MQTT. Os métodos estão inseridos em uma classe chamada `MQTTManager` e cada um deles desempenha uma função específica relacionada à publicação de mensagens para diferentes tópicos. Para acessar todo o código fonte referente aos métodos MQTT, [clique aqui](../src/firmware/conexao_mqtt/biblioteca_mqtt/MqttManager.cpp). Abaixo segue a descrição detalhada de cada função:
 
@@ -2059,7 +2065,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos definidos acima organizam as operações do sistema, permitindo um fluxo eficiente e rastreável de informações entre os dispositivos e o broker MQTT. A implementação segue as melhores práticas para garantir confiabilidade, segurança e escalabilidade no sistema de controle de acesso do Instituto Apontar.
 
-#### 3.4.3.3. Casos de Uso
+#### <a name="c54"></a>3.4.3.3. Casos de Uso
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os **casos de uso** descritos abrangem cenários práticos de interação do usuário com o sistema, incluindo autenticação biométrica, acesso via RFID e comandos administrativos. Cada caso foi validado com testes que simulam tanto condições ideais (cenários de sucesso) quanto situações adversas (cenários de falha). Esses testes fornecem uma base sólida para garantir que o sistema funcione conforme esperado, mesmo em situações de erro ou interrupções.
 
@@ -2179,7 +2185,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp; Acima é mostrado todas mensagens recebidas nos tópicos inscritos que foram realizados os testes, utilizando o [HiveMQ WebSocket](https://www.hivemq.com/demos/websocket-client/?).
 
-#### 3.4.3.4. Situações de uso
+#### <a name="c55"></a>3.4.3.4. Situações de uso
 
 &nbsp;&nbsp;&nbsp;&nbsp;As **situações de uso** detalham a configuração do ambiente, a interação do usuário e as respostas esperadas do sistema em contextos operacionais. Elas expandem os casos de uso, abordando um espectro mais amplo de funcionalidades e cenários, incluindo problemas de conexão e integração com ferramentas externas, como Google Sheets. Essa conexão entre os dois tópicos reflete a robustez do sistema, que foi projetado para ser resiliente e fornecer feedback claro aos usuários.
 
@@ -2208,9 +2214,9 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Apesar dessas questões, a arquitetura modular, a confiabilidade da comunicação e os feedbacks em tempo real garantiram uma experiência de uso satisfatória. Com os ajustes sugeridos, o sistema estará ainda mais robusto e eficiente, atendendo às necessidades de controle de acesso em ambientes conectados.
 
-### 3.4.4. Protótipo Físico do Projeto (online)
+### <a name="c56"></a>3.4.4. Protótipo Físico do Projeto (online)
 
-#### 3.4.4.1. Introdução e Objetivos
+#### <a name="c57"></a>3.4.4.1. Introdução e Objetivos
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico apresentado nesta seção é uma evolução do projeto offline descrito anteriormente na [seção 3.4.3.](#c4), agora integrado à conectividade online via Wi-Fi e comunicação MQTT. O objetivo deste protótipo é validar a funcionalidade completa do sistema em um ambiente conectado, permitindo o registro e monitoramento remoto de eventos como autenticações biométricas e de RFID, além de feedbacks visuais e sonoros locais em tempo real.
 
@@ -2247,7 +2253,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esta seção também detalha os fluxos de funcionamento do sistema, incluindo diagramas de sequência UML, casos de teste, configuração do ambiente e validação de cenários de uso. Além disso, fotos do protótipo e capturas de tela do broker MQTT são apresentadas para ilustrar os testes realizados.
 
-#### 3.4.4.2. Arquitetura do Protótipo Online
+#### <a name="c58"></a>3.4.4.2. Arquitetura do Protótipo Online
 
 ##### **Visão Geral**
 
@@ -2318,7 +2324,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
   - Interface web para visualização e filtragem dos dados.  
   - Funcionalidades incluem filtros por data, cargos e status.
 
-#### 3.4.4.3. Configuração do Ambiente
+#### <a name="c59"></a>3.4.4.3. Configuração do Ambiente
 
 &nbsp;&nbsp;&nbsp;&nbsp;A configuração do ambiente foi projetada para suportar testes completos do protótipo, garantindo a integração funcional de hardware e software. A seguir, são descritas as etapas de configuração.
 
@@ -2377,7 +2383,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, esta arquitetura foi projetada para garantir **segurança**, **desempenho** e **escalabilidade** no controle de acesso. A integração entre hardware, software e interface web proporciona uma solução eficiente e de fácil uso. 
 
-##### 3.4.4.4. Front-End da Aplicação
+##### <a name="c60"></a>3.4.4.4. Front-End da Aplicação
 
 &nbsp;&nbsp;&nbsp;&nbsp;O front-end da aplicação do protótipo online foi desenvolvido com o objetivo de oferecer uma interface intuitiva e eficiente para monitorar e gerenciar os dados de entradas e saídas registrados pelo dispositivo físico. Neste estágio do protótipo, já é possível acessar o menu principal e visualizar os registros de acessos em tempo real, garantindo uma experiência de uso fluida e informativa.
 
@@ -2451,7 +2457,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 - **Exportação de Dados:** Relatórios em formatos como PDF ou Excel.
 - **Gestão de Usuários:** Cadastro e gerenciamento direto pela interface.
 
-##### 3.4.4.5. Fluxos de Funcionamento
+##### <a name="c61"></a>3.4.4.5. Fluxos de Funcionamento
 
 &nbsp;&nbsp;&nbsp;&nbsp;Fluxos de funcionamento representam os processos operacionais de um sistema, demonstrando como os componentes interagem entre si em diferentes cenários. Esses fluxos são essenciais para entender a dinâmica e a sequência de ações necessárias para que o sistema desempenhe suas funções corretamente. 
 
@@ -2529,7 +2535,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 7. O Frontend da aplicação envia ao Backend os dados já sintetizado com o ID.
 8. O Backend envia ao banco de dados os dados com o ID.
 
-##### 3.4.4.6. Casos de Teste
+##### <a name="c62"></a>3.4.4.6. Casos de Teste
 
 &nbsp;&nbsp;&nbsp;&nbsp;Casos de teste, como indicado anteriormente, são uma organização formal que visa descrever formas de uso da solução e os resultados esperados a partir desses usos. Eles têm como objetivo, tal qual o nome sugere, testar as diversas funções dentro de um sistema, permitindo que sejam identificadas falhas, validas as regras de negócio e que métodos para contornar situações não previstas sejam implementados no código.[[25]](#a-namec6a6-referências)
 
@@ -2710,7 +2716,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp;O protótipo físico online foi validado com sucesso em diferentes cenários, demonstrando sua robustez e confiabilidade. A integração MQTT permite monitoramento remoto em tempo real, enquanto os feedbacks locais asseguram uma experiência de uso amigável. Este protótipo está preparado para implementação em ambientes reais e futuros ajustes com base nos feedbacks dos testes.
 
-### 3.4.4.7. Testes de guerrilha
+### <a name="c63"></a>3.4.4.7. Testes de guerrilha
 &nbsp;&nbsp;&nbsp;&nbsp;Ao desenvolver uma solução para um problema, é essencial avaliar se ela atende às necessidades do cliente e se o faz de maneira satisfatória. Muitas vezes, uma solução pode resolver o problema, mas apresentar uma usabilidade complexa, prejudicando a experiência do usuário.
 &nbsp;&nbsp;&nbsp;&nbsp;Para evitar falhas na solução e garantir uma boa usabilidade, realizamos os seguintes casos de teste:
 
@@ -2745,16 +2751,16 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
-### 3.4.5. Protótipo Final do Projeto
+### <a name="c64"></a>3.4.5. Protótipo Final do Projeto
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## <a name="c5"></a>4. Conclusões e Recomendações
+## <a name="c65"></a>4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## <a name="c6"></a>5. Referências
+## <a name="c66"></a>5. Referências
 
 [1] Instituto Apontar. Disponível em: [https://institutoapontar.org.br/](https://institutoapontar.org.br/). Acesso em: 16 out. 2024.
 
