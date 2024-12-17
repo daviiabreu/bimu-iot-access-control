@@ -2685,7 +2685,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 2**
 
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador e do professor, é capaz de realizar seu ponto. De acordo com os requisitos R04 e R01, o sistema reconhece o funcionário e marca seu ponto automaticamente tendi um tempo de resposta máximo de 5 segundos, como pode ser visto na imagem a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nesta situação é representado pela persona do administrador e do professor, é capaz de realizar seu ponto. De acordo com os requisitos R04 e R01, o sistema reconhece o funcionário e marca seu ponto automaticamente tendo um tempo de resposta máximo de 5 segundos, como pode ser visto na imagem a seguir:
 
 <br>
 
@@ -2703,7 +2703,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 3**
 
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do administrador, é capaz de gerar uma listagem da entrada e saidas dos alunos e funcionários. De acordo com o requisito R06 e R07, o sistema gera uma listagem dos horários de entrada e saída dos funcionários e alunos, como pode ser visto na imagem a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nesta situação é representado pela persona do administrador, é capaz de gerar uma listagem da entrada e saídas dos alunos e funcionários como exigido nos requisitos R06 e R07, essa listagem pode ser observada na imagem a seguir:
 
 <br>
 
@@ -2721,7 +2721,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Situação 4**
 
-&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nessa situação é representado pela persona do aluno, administrador e aluno, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico em um tempo máximo de 5 segundos, como pode ser visto na imagem a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nesta situação é representado pela persona do aluno, administrador e aluno, é capaz de liberar a catraca após a sua identificação pelo leitor biométrico. De acordo com os requisitos R08, RNF01, o sistema abre a catraca automaticamente ao identificar um aluno pelo leitor biométrico em um tempo máximo de 5 segundos, como pode ser visto na imagem a seguir:
 
 <br>
 
