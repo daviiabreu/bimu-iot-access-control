@@ -930,6 +930,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 | **PostgreSQL**        | Sistema de gestão de base de dados. Será utilizado no projeto para armazenamento dos dados de alunos e funcionários do Instituto Apontar.                                                                                                                      | Software         |
 | **Frontend**          | O frontend exibe os dados coletados em uma interface gráfica para facilitar a compreensão e organização.                                                                                                                                                       | Interface        |
 | **React**             | O React é um framework JavaScript utilizado para criar interfaces de usuário para aplicações WEB.                                                                                                                                                              | Framework        |
+| **Fechadura**             | Atuador acionado por solenoide ou motor elétrico, capaz de realizar a abertura e o fechamento automatizados. Recebe comandos do microcontrolador ESP32, permitindo o controle remoto.                                                                                                                                                               | Atuador        |
 
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 
