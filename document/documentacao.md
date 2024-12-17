@@ -1114,6 +1114,32 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Funcionais:
 
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Componente**        | **Requisitos Funcionais Relacionados** | **Como atende os Requisitos Funcionais**                                                                                                                                                                                                                         |
+|-----------------------|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **LEDs**              | RF03                                   | Fornece o feedback visual para o usuário após o reconhecimento da biometria.                                                                                                                                                                                     |
+| **Relé**              | RF08                                   | Atua na liberação da porta após o reconhecimento da biometria.                                                                                                                                                                                                   |
+| **Sensor biométrico** | RF01, RF02                             | Torna possível a coleta, reconhecimento e salvamento de dados biométricos.                                                                                                                                                                                       |
+| **RFID**              | RF08                                   | Atua na liberação da catraca através de um sistema de cartões eletromagnéticos.                                                                                                                                                                                  |
+| **LCD**               | RF03                                   | Fornece o feedback visual para o usuário após o reconhecimento da biometria.                                                                                                                                                                                     |
+| **Buzzer**            | RF04                                   | Fornece o feedback sonoro após o reconhecimento da biometria.                                                                                                                                                                                                    |
+| **Antena Wifi**       | RF06, RF07                             | Possibilita a transmissão de dados do microcontrolador para um outro sistema através de uma rede WiFi.                                                                                                                                                           |
+| **Microcontrolador**  | RF01, RF02, RF05, RF06, RF07, RF08     | Atua na recepção dos informações de todos os componentes, para liberar o acesso do usuário caso o dado biométrico seja reconhecido, cadastrar novas biometrias, enviar informações para os sinalizores de feedback e envio dos dados biométricos para o brokker. |
+| **Broker MQTT**       | RF06, RF07                             | Atua na recepção das informações do microcontrolador                                                                                                                                                                                                             |
+| **HiveMQ**            | RF06, RF07                             | Plataforma que permite a conexão MQTT entre o microcontrolador e o broker MQTT                                                                                                                                                                                   |
+| **Banco de dados**    | RF06, RF07                             | Atua no armazenamento das informações biométricas                                                                                                                                                                                                                |
+| **PostgreSQL**        | RF06, RF07                             | Sistema que permite o gerenciamento de dados relacionais                                                                                                                                                                                                         |
+| **Frontend**          | RF06, RF07                             | Permite a visualização dos dados coletados pelo microcontrolador e armazenados no back end de forma simplificada para o usuário                                                                                                                                  |
+| **React**             | RF06, RF07                             | Atua na construção de interfaces visuais na aplicação                                                                                                                                                                                                            |
+| **Tailwind**          | RF06, RF07                             | Atua na estilização das interfaces visuais da aplicação                                                                                                                                                                                                          |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
 ## 3.4. Resultados
 
 ### 3.4.1. Protótipo Inicial do Projeto usando o Simulador Wokwi
