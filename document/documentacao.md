@@ -80,11 +80,9 @@ Aqui está o índice completo continuando a numeração com `#c` de forma sequen
          - [3.4.4.7. Testes de Guerrilha](#c63)
       - [3.4.5. Protótipo Final do Projeto](#c64)
 
-### [4. Possibilidades de Descarte](#c65)
+### [5. Conclusões e Recomendações](#c65)
 
-### [5. Conclusões e Recomendações](#c66)
-
-### [6. Referências](#c67)
+### [6. Referências](#c66)
 
 <br>
 
