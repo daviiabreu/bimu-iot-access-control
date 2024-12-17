@@ -1071,13 +1071,13 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 <div align="center">
 <sub>Figura X - Arquitetura da refinada da solução</sub>
-<img src="" width="100%">
+<img src="../assets/secao_3/arquitetura/arquiteturaRefinada.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
 <div align="center">
-<sub>Quadro 6 - Descrição dos componentes</sub>
+<sub>Quadro X - Descrição dos componentes</sub>
 
 | **Componente**        | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -1104,7 +1104,7 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para facilitar a visualização da imagem, ela pode ser acessada individualmente clicando <a href="../assets/secao_3/arquitetura/">aqui</a>. Além disso, visando uma explicação mais clara da arquitetura e da interação entre seus componentes, desenvolvemos o vídeo a seguir, que detalha cada aspecto da nossa solução.
+&nbsp;&nbsp;&nbsp;&nbsp; Para facilitar a visualização da imagem, ela pode ser acessada individualmente clicando <a href="../assets/secao_3/arquitetura/arquiteturaRefinada.png">aqui</a>. Além disso, visando uma explicação mais clara da arquitetura e da interação entre seus componentes, desenvolvemos o vídeo a seguir, que detalha cada aspecto da nossa solução.
 
 &nbsp;&nbsp;&nbsp;&nbsp; 
 \_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
