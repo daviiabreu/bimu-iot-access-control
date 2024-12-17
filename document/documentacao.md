@@ -1065,9 +1065,11 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 &nbsp;&nbsp;&nbsp;&nbsp; A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
 
-### 3.3.5. Arquitetura Refinada da Solução (sprint 5)
+### 3.3.5. Arquitetura Refinada da Solução
 
 &nbsp;&nbsp;&nbsp;&nbsp; Após desenvolver as arquiteturas da solução e do protótipo, o grupo recebeu feedbacks dos orientadores e professores sobre possíveis melhorias. Com base nessas sugestões e conhecimentos adquiridos durante o projeto, foi elaborada uma versão final refinada da arquitetura da solução e da tabela de de componentes.
+
+### 3.3.5.1. Arquitetura Refinada da Solução e seus componentes
 
 <div align="center">
 <sub>Figura X - Arquitetura da refinada da solução</sub>
@@ -1106,12 +1108,11 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Para facilitar a visualização da imagem, ela pode ser acessada individualmente clicando <a href="../assets/secao_3/arquitetura/arquiteturaRefinada.png">aqui</a>. Além disso, visando uma explicação mais clara da arquitetura e da interação entre seus componentes, desenvolvemos o vídeo a seguir, que detalha cada aspecto da nossa solução.
 
-&nbsp;&nbsp;&nbsp;&nbsp; 
-\_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
+### 3.3.5.2. Arquitetura Refinada da Solução e sua relação com os requisitos funcionais e não funcionais
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura da solução desempenha um importante papel no cumprimento dos requisitos funcionais e não funcionais. Nessa seção será explorada essa relação através da explicação de como cada um dos elementos da arquitetura contribui para o atendimentos desses requisitos, visando, assim, uma visão aprofundada do projeto detalhando como cada componente adiciona valor a solução desenvolvida.
 
-A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada.\_
+&nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Funcionais:
 
 ## 3.4. Resultados
 
