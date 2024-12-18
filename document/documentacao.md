@@ -81,11 +81,9 @@
          - [3.4.4.8. Conclusão](c#67)
       - [3.4.5. Protótipo Final do Projeto](#c64)
 
-### [4. Possibilidades de Descarte](#c65)
+### [5. Conclusões e Recomendações](#c65)
 
-### [5. Conclusões e Recomendações](#c66)
-
-### [6. Referências](#c67)
+### [6. Referências](#c66)
 
 <br>
 
