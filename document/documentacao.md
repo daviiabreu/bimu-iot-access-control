@@ -78,6 +78,7 @@
          - [3.4.4.5. Fluxos de Funcionamento](#c61)
          - [3.4.4.6. Casos de Teste](#c62)
          - [3.4.4.7. Testes de Guerrilha](#c63)
+         - [3.4.4.8. Conclusão](c#67)
       - [3.4.5. Protótipo Final do Projeto](#c64)
 
 ### [4. Possibilidades de Descarte](#c65)
@@ -2748,6 +2749,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 3                   | 3          | Desenvolver menu mais intuitivo para o usuário                  |   |
 | 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
   
+### <a name="c67"></a>3.4.4.8. Conclusão
 
 Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
