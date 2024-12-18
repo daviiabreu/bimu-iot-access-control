@@ -1,14 +1,14 @@
 # Documentação IoTDoc - Módulo 4 - Inteli
 
-## BiMu
+## grupo: BiMu
 
-#### Davi Abreu, Davi Basã, Filipe Zillo, Leonardo Ogata, Marco Ruas, Rafael Barbosa, Wildisley Filho.
+### projeto: ESP-42
+
+#### Componentes do grupo: [Davi Abreu](https://www.linkedin.com/in/davi-abreu-da-silveira/), [Davi Basã](https://www.linkedin.com/in/davi-basa/), [Filipe Zillo](https://www.linkedin.com/in/felipe-zillo-72b367247/), [Leonardo Ogata](https://www.linkedin.com/in/leonardo-ogata-983b032b5/), [Marco Ruas](https://www.linkedin.com/in/marcoruas/), [Rafael Barbosa](https://www.linkedin.com/in/rafael-barbosa-b4386b293/), [Wildisley Filho](https://www.linkedin.com/in/wildis-filho/).
 
 <img src="../assets/inteli.png">
 
 ## Sumário
-
-Aqui está o índice completo continuando a numeração com `#c` de forma sequencial e consistente:
 
 ### [1. Introdução](#c1)
    - [1.1. Objetivos](#c2)
