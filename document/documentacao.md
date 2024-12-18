@@ -1108,6 +1108,8 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Para facilitar a visualização da imagem, ela pode ser acessada individualmente clicando <a href="../assets/secao_3/arquitetura/arquiteturaRefinada.png">aqui</a>. Além disso, visando uma explicação mais clara da arquitetura e da interação entre seus componentes, desenvolvemos o vídeo a seguir, que detalha cada aspecto da nossa solução.
 
+Acesse o vídeo aqui: https://youtu.be/4QoflajZ90s
+
 ### 3.3.5.2. Arquitetura Refinada da Solução e sua relação com os requisitos funcionais e não funcionais
 
 &nbsp;&nbsp;&nbsp;&nbsp; A arquitetura da solução desempenha um importante papel no cumprimento dos requisitos funcionais e não funcionais. Nessa seção será explorada essa relação através da explicação de como cada um dos elementos da arquitetura contribui para o atendimentos desses requisitos, visando, assim, uma visão aprofundada do projeto detalhando como cada componente adiciona valor a solução desenvolvida.
