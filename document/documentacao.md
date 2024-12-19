@@ -2668,9 +2668,9 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ### 5.1. Resultados
 
-A criação de um dispositivo de leitor biométrico que identifica alunos e funcionários do Instituto Apontar e salva dados sobre o horário e data das pessoas que entraram em um banco de dados foi concluída com sucesso. Durante o desenvolvimento desse projeto, muitas coisas foram pensadas, prometidas, cumpridas, descartadas, melhoradas e, ao final, foi possível realizar a entrega com sucesso.
+&nbsp;&nbsp;&nbsp;&nbsp;A criação de um dispositivo de leitor biométrico que identifica alunos e funcionários do Instituto Apontar e salva dados sobre o horário e data das pessoas que entraram em um banco de dados foi concluída com sucesso. Durante o desenvolvimento desse projeto, muitas coisas foram pensadas, prometidas, cumpridas, descartadas, melhoradas e, ao final, foi possível realizar a entrega com sucesso.
 
-O desenvolvimento do projeto começa nos requisitos funcionais, que englobam as características que o dispositivo deve ser capaz de fazer, são eles:
+&nbsp;&nbsp;&nbsp;&nbsp;O desenvolvimento do projeto começa nos requisitos funcionais, que englobam as características que o dispositivo deve ser capaz de fazer. São eles:
 
 * Cadastro de dados biométricos
 * Coleta de dados biométricos
@@ -2681,9 +2681,9 @@ O desenvolvimento do projeto começa nos requisitos funcionais, que englobam as 
 * Acesso aos dados dos funcionários
 * Controle de catraca
 
-Os requisitos acima são explicados com detalhes na seção [Seção 3.3.1](#331-requisitos-funcionais), de requisitos funcionais.
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos acima são explicados com detalhes na seção [Seção 3.3.1](#331-requisitos-funcionais), de requisitos funcionais.
 
-Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para demonstração de como o projeto final contempla todas essas características:
+&nbsp;&nbsp;&nbsp;&nbsp;Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para demonstração de como o projeto final contempla todas essas características:
 
 <br>
 <div align="center">
@@ -2709,7 +2709,7 @@ Todos os requisitos foram concluídos com sucesso, segue o quadro abaixo para de
 
 </div>
 
-Além dos requisitos funcionais, também foram desenvolvidos requisitos não funcionais, segue o quadro abaixo para mais detalhes:
+&nbsp;&nbsp;&nbsp;&nbsp;Além dos requisitos funcionais, também foram desenvolvidos requisitos não funcionais. Segue o quadro abaixo para mais detalhes:
 
 <br>
 <div align="center">
@@ -2719,7 +2719,7 @@ Além dos requisitos funcionais, também foram desenvolvidos requisitos não fun
 
 |  ID | Requisito Não Funcional | Como contempla                                                       |   |
 |:-------------------:|:----------:|---------------------------------------------------------------|:---:|
-| RNF01                   | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.        | Através da otimização dos códigos por meio de bibliotecas e POO, o reconhecimento do usuário é rápido e ocorre em menos de 5 segundos, |   |
+| RNF01                   | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.        | Através da otimização dos códigos por meio de bibliotecas e POO, o reconhecimento do usuário é rápido e ocorre em menos de 5 segundos. |   |
 | RNF02                   | 	O sistema deve garantir a confidencialidade dos dados biométricos.          | O ESP32 criptografa os dados localmente, dessa forma, todos os registros já são protegidos.    |   |
 | RNF03                   | 	O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados.       | Todos os dados são armazenados localmente no ESP32 e transferidos posteriormente para a versão WEB, portanto, em casos de falha de conexão, os dados ainda permanecem armazenados.    |   |
 | RNF04                   | O sistema deve conseguir armazenar dados de 10.000 alunos.          | O sistema desenvolvido pelo grupo contém um banco de dados que é armazenado no render, tendo um limite de dados que ultrapassam os 10.000.   |   |
@@ -2732,26 +2732,9 @@ Além dos requisitos funcionais, também foram desenvolvidos requisitos não fun
 
 </div>
 
-Com isso, todos os objetivos propostos no inicio do projeto foram cumpridos, dessa forma, o grupo Bimu conseguiu implementar tarefas extras. Por exemplo, o sensor biométrico possui algumas falhas, como a de atender um cliente que não possui os dedos, que poderia dificultar o processo, por isso, um sensor RFID foi implementado, buscando ajudar pessoas com limitações físicas. 
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, todos os objetivos propostos no inicio do projeto foram cumpridos. Dessa forma, o grupo Bimu conseguiu implementar tarefas extras. Por exemplo, o sensor biométrico possui algumas falhas, como a de atender um cliente que não possui os dedos, que poderia dificultar o processo, por isso, um sensor RFID foi implementado, buscando ajudar pessoas com limitações físicas. 
 
-Além disso, como citado anteriormente, algumas telas foram desenvolvidas, são elas:
-
-<br>
-
-<div align="center">
-<sub>Figura XX - Tela de entradas e saídas</sub>
-<br>
-<br>
-<img src="./../assets/secao_5/login.PNG
-" alt='X' width="100%">
-<br>
-<br>
-<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
-</div>
-
-<br>
-
-O objetivo dessa tela é para que apenas pessoas autorizadas consigam ter o acesso aos dados obtidos pelo sistema.
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, como citado anteriormente, algumas telas foram desenvolvidas, são elas:
 
 <br>
 
@@ -2759,8 +2742,7 @@ O objetivo dessa tela é para que apenas pessoas autorizadas consigam ter o aces
 <sub>Figura XX - Tela de entradas e saídas</sub>
 <br>
 <br>
-<img src="./../assets/secao_5/cadastro.PNG
-" alt='X' width="100%">
+<img src="./../assets/secao_5/login.PNG"alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2768,7 +2750,7 @@ O objetivo dessa tela é para que apenas pessoas autorizadas consigam ter o aces
 
 <br>
 
-O objetivo dessa tela é para que o administrador possa cadastrar novos usuários ou removê-los, caso necessário.
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo dessa tela é para que apenas pessoas autorizadas consigam ter o acesso aos dados obtidos pelo sistema.
 
 <br>
 
@@ -2776,8 +2758,7 @@ O objetivo dessa tela é para que o administrador possa cadastrar novos usuário
 <sub>Figura XX - Tela de entradas e saídas</sub>
 <br>
 <br>
-<img src="./../assets/secao_5/entradas-saidas.PNG
-" alt='X' width="100%">
+<img src="./../assets/secao_5/cadastro.PNG" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2785,9 +2766,25 @@ O objetivo dessa tela é para que o administrador possa cadastrar novos usuário
 
 <br>
 
-O objetivo dessa tela é para que seja clara a visualização dos dados de horários de entradas e saídas de alunos e funcionários, tal qual a data e porta de acesso.
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo dessa tela é para que o administrador possa cadastrar novos usuários ou removê-los, caso necessário.
 
-Além das telas de visualização, uma carcaça foi desenvolvida com o objetivo de facilitar a interação do usuário com o sistema. A partir disso, o cliente não visualiza todas as conexões com fios e componentes, o que poderia deixar o processo chato, por isso, ele tem contato apenas com o que importa, como o sensor RFID, biométrico e leds.
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de entradas e saídas</sub>
+<br>
+<br>
+<img src="./../assets/secao_5/entradas-saidas.PNG" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo dessa tela é para que seja clara a visualização dos dados de horários de entradas e saídas de alunos e funcionários, tal qual a data e porta de acesso.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além das telas de visualização, uma carcaça foi desenvolvida com o objetivo de facilitar a interação do usuário com o sistema. A partir disso, o cliente não visualiza todas as conexões com fios e componentes, o que poderia deixar o processo chato, por isso, ele tem contato apenas com o que importa, como o sensor RFID, biométrico e leds.
 
 <br>
 
@@ -2795,8 +2792,7 @@ Além das telas de visualização, uma carcaça foi desenvolvida com o objetivo 
 <sub>Figura XX - Carcaça</sub>
 <br>
 <br>
-<img src="./../assets/secao_5/carcaca.jpg
-" alt='X' width="100%">
+<img src="./../assets/secao_5/carcaca.jpg" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2804,17 +2800,17 @@ Além das telas de visualização, uma carcaça foi desenvolvida com o objetivo 
 
 <br>
 
-Por fim, o grupo realizou diversos testes para melhorar a usabilidade do sistema, primeiramente, os testes foram realizados no dispositivo físico e no Serial Monitor do arduíno IDE. Todos os testes foram realizados com sucesso por todos os usuários, tendo alguns problemas apenas com a duplicação de atividades (às vezes precisavam fazer a mesma coisa duas vezes), esse problema foi corrigido pela equipe, tornando a aplicação mais fácil de ser utilizada.
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, o grupo realizou diversos testes para melhorar a usabilidade do sistema, primeiramente, os testes foram realizados no dispositivo físico e no Serial Monitor do arduíno IDE. Todos os testes foram realizados com sucesso por todos os usuários, tendo alguns problemas apenas com a duplicação de atividades (às vezes precisavam fazer a mesma coisa duas vezes), esse problema foi corrigido pela equipe, tornando a aplicação mais fácil de ser utilizada.
 
 ### 5.2. Recomendações
 
-A partir da entrega final, os integrantes do grupo Bimu não trabalharão mais no desenvolvimento do projeto, por esse motivo, algumas recomendações futuras precisam ser feitas, para que o Instituto Apontar possa realizar as modificações necessárias e garantir o funcionamento da aplicação. 
+&nbsp;&nbsp;&nbsp;&nbsp;A partir da entrega final, os integrantes do grupo Bimu não trabalharão mais no desenvolvimento do projeto, por esse motivo, algumas recomendações futuras precisam ser feitas, para que o Instituto Apontar possa realizar as modificações que garantam a melhoria da aplicação.
 
-Durante o desenvolvimento do projeto foram criadas algumas telas para a visualização dos dados. Entretanto, outras novas ideias podem ser implementadas, dessa forma, o instituto pode criar novas visualizações, com telas que analisam e filtram os dados, facilitando ainda mais o processo de análise.
-Adicionalmente, o código foi estuturado com base nos conceitos de POO (Programação Orientada a Objetos), que deixam o código mais robusto e simples, sendo assim, é possível realizar alterações e melhorias com facilidade. É recomendado que o cliente, em caso de necessidade, visite a documentação e leia os comentários dos códigos, entendendo e aplicando essa aprendizagem para a adição de novas funcionalidades.
-Além disso, devido ao tempo de uso, os materiais precisam ser trocados ao longo do tempo, o tempo de duração de cada componente está especificado na página 46 do Manual de instruções, presente nesta mesma documentação. A partir disso, o Instituto Apontar deve se atentar a isso e realizar as trocas conforme necessário.
+&nbsp;&nbsp;&nbsp;&nbsp;Durante o desenvolvimento do projeto foram criadas algumas telas para a visualização dos dados. Entretanto, outras novas ideias podem ser implementadas, dessa forma, o instituto pode criar novas visualizações, com telas que analisam e filtram os dados, facilitando ainda mais o processo de análise.
+&nbsp;&nbsp;&nbsp;&nbsp;Adicionalmente, o código foi estuturado com base nos conceitos de POO (Programação Orientada a Objetos), que deixam o código mais robusto e simples, sendo assim, é possível realizar alterações e melhorias com facilidade. É recomendado que o cliente, em caso de necessidade, visite a documentação e leia os comentários dos códigos, entendendo e aplicando essa aprendizagem para a adição de novas funcionalidades.
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, devido ao tempo de uso, os materiais precisam ser trocados ao longo do tempo, o tempo de duração de cada componente está especificado na página 46 do Manual de instruções, presente nesta mesma documentação. A partir disso, o Instituto Apontar deve se atentar a isso e realizar as trocas conforme necessário.
 
-Com isso, a documentação acima auxilia o parceiro para o entendimento total do projeto, passando por todo os aspectos de negócios, personas, jornada de usuários, requisitos funcionais e não funcionais, arquitetura, desenvolvimento do protótipo, desenvolvimento web, resultados e recomendações. Dessa forma, o Instituto pontar tem todo o apoio necessário para utilizar o projeto em suas instalações.
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, a documentação acima auxilia o parceiro para o entendimento total do projeto, passando por todo os aspectos de negócios, personas, jornada de usuários, requisitos funcionais e não funcionais, arquitetura, desenvolvimento do protótipo, desenvolvimento web, resultados e recomendações. Dessa forma, o Instituto pontar tem todo o apoio necessário para utilizar o projeto em suas instalações.
 
 ## <a name="c6"></a>6. Referências
 
