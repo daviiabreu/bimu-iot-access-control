@@ -81,9 +81,11 @@
          - [3.4.4.8. Conclusão](c#67)
       - [3.4.5. Protótipo Final do Projeto](#c64)
 
-### [5. Conclusões e Recomendações](#c65)
+### [4. Conclusões e Recomendações](#c65)
+   - [4.1. Conclusões](#c66)
+   - [3.1. Recomendações](#c67)
 
-### [6. Referências](#c66)
+### [5. Referências](#c68)
 
 <br>
 
@@ -2873,7 +2875,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 ## <a name="c65"></a>4. Conclusões e Recomendações
 
-### 5.1. Resultados
+### 4.1. Resultados
 
 &nbsp;&nbsp;&nbsp;&nbsp;A criação de um dispositivo de leitor biométrico que identifica alunos e funcionários do Instituto Apontar e salva dados sobre o horário e data das pessoas que entraram em um banco de dados foi concluída com sucesso. Durante o desenvolvimento desse projeto, muitas coisas foram pensadas, prometidas, cumpridas, descartadas, melhoradas e, ao final, foi possível realizar a entrega com sucesso.
 
@@ -3009,7 +3011,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, o grupo realizou diversos testes para melhorar a usabilidade do sistema, primeiramente, os testes foram realizados no dispositivo físico e no Serial Monitor do arduíno IDE. Todos os testes foram realizados com sucesso por todos os usuários, tendo alguns problemas apenas com a duplicação de atividades (às vezes precisavam fazer a mesma coisa duas vezes), esse problema foi corrigido pela equipe, tornando a aplicação mais fácil de ser utilizada.
 
-### 5.2. Recomendações
+### 4.2. Recomendações
 
 &nbsp;&nbsp;&nbsp;&nbsp;A partir da entrega final, os integrantes do grupo Bimu não trabalharão mais no desenvolvimento do projeto, por esse motivo, algumas recomendações futuras precisam ser feitas, para que o Instituto Apontar possa realizar as modificações que garantam a melhoria da aplicação.
 
