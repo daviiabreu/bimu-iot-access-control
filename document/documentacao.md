@@ -1156,15 +1156,130 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 
 #### Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura apresentada foi projetada para atender a todos os requisitos funcionais e não funcionais, garantindo escalabilidade, segurança e desempenho. A integração entre hardware, software e interface web proporciona uma solução completa e otimizada, com potencial para expansão e adaptação a novas necessidades. Este protótipo demonstra a viabilidade do sistema e sua capacidade de atender aos objetivos do projeto.
+
+
+### 3.3.5. Arquitetura Refinada da Solução
 
 ### <a name="c44"></a>3.3.5. Arquitetura Refinada da Solução (sprint 5)
 
-\_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Após desenvolver as arquiteturas da solução e do protótipo, o grupo recebeu feedbacks dos orientadores e professores sobre possíveis melhorias. Com base nessas sugestões e conhecimentos adquiridos durante o projeto, foi elaborada uma versão final refinada da arquitetura da solução e da tabela de de componentes.
 
-A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada.\_
+### 3.3.5.1. Arquitetura Refinada da Solução e seus componentes
+
+<div align="center">
+<sub>Figura X - Arquitetura da refinada da solução</sub>
+<img src="../assets/secao_3/arquitetura/arquiteturaRefinada.png" width="100%">
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+<br>
+
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Componente**           | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
+|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| **LEDs**                 | LED RGB De 5mm, Fornece Feedback Visual Ao Usuário Indicando Status Do Reconhecimento (verde Para Sucesso, Vermelho Para Erro). Possui Brilho Ajustável E Alimentação De 2,0-3,3V.                                                                             | Atuador          |
+| **Relé**                 | Relé De 5V Para Controle De Corrente Alternada, Utilizado Para Ligar/desligar A Alimentação Da Catraca, Suportando Corrente Máxima De 10A                                                                                                                      | Atuador          |
+| **Sensor Biométrico**    | Sensor Biométrico DY50 Com Capacidade De Armazenamento De Até 162 Digitais É Utilizado Para Captar As Informações De Alunos E Funcionários E Liberar A Catraca Em Caso De Aceite. Sua Corrente De Alimentação É De Até 120mA                                   | Sensor           |
+| **RFID**                 | RFID RC522 De 3.3V Detecta O Cartão Do Usuário E Libera A Abertura Da Catraca Em Caso De Sucesso. O RFID Trabalha Em Uma Frequência De 13-26mA                                                                                                                 | Sensor           |
+| **LCD**                  | LCD 1602 Que Trabalha Em Uma Voltagem Entre 4.5V E 5.5V E Serve Para Fornecer Feedback Visual Detalhado, Mostrando O Nome E O ID Da Pessoa Identificada, Além De Alertas Em Caso De Erro No Reconhecimento. A Sua Corrente De Trabalho Varia Entre 1mA A 1.5mA | Atuador          |
+| **Buzzer**               | Buzzer 5v Ativo De 12mm, Tem Uma Tensão Que Varia De 3.5V A 5.5V. Fornece Feedback Sonoro Ao Usuário, Indicando O Status Do Reconhecimento (validado Ou Negado). Sua Corrente É De 25mA E Tem Uma Frequência De Ressonância De 2300 A Aproximadamente 500 Hz   | Atuador          |
+| **Botão PushButton**     | O botão pushdown atua como um mecanismo de reinicialização do microcontrolador quando pressionado.                                                                                                                                                             | Atuador          |
+| **Fechadura Eletrônica** | A Fechadura Eletrônica 12V é responsável pelo controle de acesso na solução proposta, fornecendo um mecanismo seguro e eficiente para bloqueio e desbloqueio.                                                                                                  | Atuador          |
+| **Microcontrolador**     | ESP-WROOM-32 Com Desempenho De Até 600 DMIPS, Memória Flash De 32Mb. Serve Para Centralizar E Processar Os Dados Dos Sensores E Atuadores, Conectando O Dispositivo Ao Backend Do Sistema.                                                                     | Microcontrolador |
+| **Broker MQTT**          | Gerencia A Comunicação Entre Dispositivos, Transmitindo Dados Do Microcontrolador Para O Backend. O MQTT É Um Protocolo De Comunicação De Máquina Para Máquina Utilizado Principalmente Para O IoT.                                                            | Servidor         |
+| **HiveMQ**               | O HiveMQ É Um Uma Plataforma De MQTT Confiável Planejada Para Conectar, Comunicar E Controlar Dados IOT.                                                                                                                                                       | Servidor         |
+| **Banco De Dados**       | Armazena Os Dados Coletados E Processados De Maneira Estruturada, Permitindo Consultas Rápidas E Análises Posteriores.                                                                                                                                         | Software         |
+| **PostgreSQL**           | Sistema De Gestão De Base De Dados. Será Utilizado No Projeto Para Armazenamento Dos Dados De Alunos E Funcionários Do Instituto Apontar.                                                                                                                      | Software         |
+| **Frontend**             | O Frontend Exibe Os Dados Coletados Em Uma Interface Gráfica Para Facilitar A Compreensão E Organização.                                                                                                                                                       | Interface        |
+| **React**                | O React É Um Framework JavaScript Utilizado Para Criar Interfaces De Usuário Para Aplicações WEB.                                                                                                                                                              | Framework        |
+| **Tailwind**             | O Tailwind É Um Framework CSS Que Oferece A Possibilidade De Você Criar Layouts Usando Uma Estrutura De CSS Pronta.                                                                                                                                            | Framework        |
+
+
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Para facilitar a visualização da imagem, ela pode ser acessada individualmente clicando <a href="../assets/secao_3/arquitetura/arquiteturaRefinada.png">aqui</a>. Além disso, visando uma explicação mais clara da arquitetura e da interação entre seus componentes, desenvolvemos o vídeo a seguir, que detalha cada aspecto da nossa solução.
+
+Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
+
+### 3.3.5.2. Arquitetura Refinada da Solução e sua relação com os requisitos funcionais e não funcionais
+
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura da solução desempenha um importante papel no cumprimento dos requisitos funcionais e não funcionais. Nessa seção será explorada essa relação através da explicação de como cada um dos elementos da arquitetura contribui para o atendimentos desses requisitos, visando, assim, uma visão aprofundada do projeto detalhando como cada componente adiciona valor a solução desenvolvida.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Funcionais:
+
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Componente**           | **Requisitos Funcionais Relacionados** | **Como atende os Requisitos Funcionais**                                                                                                                                                                                                                         |
+|--------------------------|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **LEDs**                 | RF03                                   | Fornece o feedback visual para o usuário após o reconhecimento da biometria.                                                                                                                                                                                     |
+| **Fechadura eletrônica** | RF08                                   | Atua na liberação da porta após o reconhecimento da biometria.                                                                                                                                                                                                   |
+| **Sensor biométrico**    | RF01, RF02                             | Torna possível a coleta, reconhecimento e salvamento de dados biométricos.                                                                                                                                                                                       |
+| **RFID**                 | RF08                                   | Atua na liberação da catraca através de um sistema de cartões eletromagnéticos.                                                                                                                                                                                  |
+| **LCD**                  | RF03                                   | Fornece o feedback visual para o usuário após o reconhecimento da biometria.                                                                                                                                                                                     |
+| **Buzzer**               | RF04                                   | Fornece o feedback sonoro após o reconhecimento da biometria.                                                                                                                                                                                                    |
+| **Antena Wifi**          | RF06, RF07                             | Possibilita a transmissão de dados do microcontrolador para um outro sistema através de uma rede WiFi.                                                                                                                                                           |
+| **Microcontrolador**     | RF01, RF02, RF05, RF06, RF07, RF08     | Atua na recepção dos informações de todos os componentes, para liberar o acesso do usuário caso o dado biométrico seja reconhecido, cadastrar novas biometrias, enviar informações para os sinalizores de feedback e envio dos dados biométricos para o brokker. |
+| **Broker MQTT**          | RF06, RF07                             | Atua na recepção das informações do microcontrolador                                                                                                                                                                                                             |
+| **HiveMQ**               | RF06, RF07                             | Plataforma que permite a conexão MQTT entre o microcontrolador e o broker MQTT                                                                                                                                                                                   |
+| **Banco de dados**       | RF06, RF07                             | Atua no armazenamento das informações biométricas                                                                                                                                                                                                                |
+| **PostgreSQL**           | RF06, RF07                             | Sistema que permite o gerenciamento de dados relacionais                                                                                                                                                                                                         |
+| **Frontend**             | RF06, RF07                             | Permite a visualização dos dados coletados pelo microcontrolador e armazenados no back end de forma simplificada para o usuário                                                                                                                                  |
+| **React**                | RF06, RF07                             | Atua na construção de interfaces visuais na aplicação                                                                                                                                                                                                            |
+| **Tailwind**             | RF06, RF07                             | Atua na estilização das interfaces visuais da aplicação                                                                                                                                                                                                          |
+
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Não Funcionais:
+
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Componente**        | **Requisitos Não Funcionais Relacionados** | **Como atende os Requisitos Não Funcionais**                                                                                                                                                                                                                                                                                      |
+|-----------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sensor biométrico** | RNF02                                      | Criptografa os dados biométricos cadastrados para garantir a segurança dessas informações.                                                                                                                                                                                                                                        |
+| **Antena Wifi**       | RNF04, RNF05                               | Possibilita a transmissão de dados do microcontrolador para um outro sistema através de uma rede WiFi, assim possibilitando o armazenamento de até 10.000 alunos através do envio das informações para um banco de dados e por meio da conexão permite que o sistema de cadastro seja feito de um computador separado da catraca. |
+| **Microcontrolador**  | RNF01, RNF03, RNF05                        | Atua na recepção dos informações de todos os componentes, para liberar o acesso do usuário caso o dado biométrico seja reconhecido, cadastrar novas biometrias, enviar informações para os sinalizores de feedback e envio dos dados biométricos para o brokker.                                                                  |
+| **Broker MQTT**       | RNF04                                      | Atua na recepção das informações do microcontrolador, assim possibilitando seu envio para o banco de dados                                                                                                                                                                                                                        |
+| **HiveMQ**            | RNF04                                      | Permite a conexão MQTT entre o microcontrolador e o broker MQTT, possibilitando o envio das informações para o banco de dados.                                                                                                                                                                                                    |
+| **Banco de dados**    | RNF04, RNF05                               | Atua no armazenamento das informações biométricas, possibilitando o armazenamento de dados de até 10.000 alunos.                                                                                                                                                                                                                  |
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Tópicos MQTT:
+
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Tópicos MQTT**                    | **Requisitos Não Funcionais Relacionados** | **Como atende os Requisitos Não Funcionais**                                                                                     |
+|-------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| **instituto/cadastro/biometrico/#** | RNF03, RNF05                               | Garante que os dados coletados durante o cadastro são armazenados localmente em caso de falha de rede, evitando perda de informações. Além disso, permite que o cadastro biométrico seja realizado em qualquer computador separado das catracas, aumentando a flexibilidade operacional. |
+| **instituto/acesso/biométrico/#**   | RNF03, RNF05                               | Garante armazenamento local dos dados durante falhas de rede, mantendo a confiabilidade do sistema. A autenticação biométrica é independente do local onde a biometria foi cadastrada, atendendo requisitos de usabilidade. |
+| **instituto/acesso/rfid/#**         | RNF05                                      | Permite que a autenticação por cartões RFID funcione independentemente do local onde os cartões foram cadastrados, oferecendo flexibilidade no acesso. |
+| **instituto/cadastro/rfid/#**       | RNF05                                      | O cadastro de novos cartões RFID é realizado em um sistema separado das catracas, garantindo maior flexibilidade e usabilidade. |
+| **instituto/remocao/biometrico**    | RNF02                                      | Garante a confidencialidade e segurança dos dados biométricos ao remover informações sensíveis do banco de dados de forma segura e autorizada.     |
+
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Após essa análise, torna-se evidente a importância da arquitetura da solução para o atendimento dos requisitos funcionais e não funcionais. Através dela, asseguramos que todas as funcionalidades do sistema operem de forma alinhada às expectativas, mas também garantimos o desenvolvimento de uma solução confiável e segura. Além disso, uma arquitetura bem estruturada facilita a manutenção, promove a integração contínua e minimiza riscos, possibilitando, assim, o desenvolvimento de um sistema confiável e de alta qualidade.
 
 ## <a name="c45"></a>3.4. Resultados
 
