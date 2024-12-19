@@ -1261,6 +1261,25 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 </div>
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Tópicos MQTT:
+
+<div align="center">
+<sub>Quadro X - Descrição dos componentes</sub>
+
+| **Tópicos MQTT**                    | **Requisitos Não Funcionais Relacionados** | **Como atende os Requisitos Não Funcionais**                                                                                     |
+|-------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| **instituto/cadastro/biometrico/#** | RNF03, RNF05                               | Garante que os dados coletados durante o cadastro são armazenados localmente em caso de falha de rede, evitando perda de informações. Além disso, permite que o cadastro biométrico seja realizado em qualquer computador separado das catracas, aumentando a flexibilidade operacional. |
+| **instituto/acesso/biométrico/#**   | RNF03, RNF05                               | Garante armazenamento local dos dados durante falhas de rede, mantendo a confiabilidade do sistema. A autenticação biométrica é independente do local onde a biometria foi cadastrada, atendendo requisitos de usabilidade. |
+| **instituto/acesso/rfid/#**         | RNF05                                      | Permite que a autenticação por cartões RFID funcione independentemente do local onde os cartões foram cadastrados, oferecendo flexibilidade no acesso. |
+| **instituto/cadastro/rfid/#**       | RNF05                                      | O cadastro de novos cartões RFID é realizado em um sistema separado das catracas, garantindo maior flexibilidade e usabilidade. |
+| **instituto/remocao/biometrico**    | RNF02                                      | Garante a confidencialidade e segurança dos dados biométricos ao remover informações sensíveis do banco de dados de forma segura e autorizada.     |
+
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
 &nbsp;&nbsp;&nbsp;&nbsp; Após essa análise, torna-se evidente a importância da arquitetura da solução para o atendimento dos requisitos funcionais e não funcionais. Através dela, asseguramos que todas as funcionalidades do sistema operem de forma alinhada às expectativas, mas também garantimos o desenvolvimento de uma solução confiável e segura. Além disso, uma arquitetura bem estruturada facilita a manutenção, promove a integração contínua e minimiza riscos, possibilitando, assim, o desenvolvimento de um sistema confiável e de alta qualidade.
 
 ## <a name="c45"></a>3.4. Resultados
