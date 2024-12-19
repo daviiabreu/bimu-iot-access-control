@@ -2807,7 +2807,9 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 &nbsp;&nbsp;&nbsp;&nbsp;A partir da entrega final, os integrantes do grupo Bimu não trabalharão mais no desenvolvimento do projeto, por esse motivo, algumas recomendações futuras precisam ser feitas, para que o Instituto Apontar possa realizar as modificações que garantam a melhoria da aplicação.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Durante o desenvolvimento do projeto foram criadas algumas telas para a visualização dos dados. Entretanto, outras novas ideias podem ser implementadas, dessa forma, o instituto pode criar novas visualizações, com telas que analisam e filtram os dados, facilitando ainda mais o processo de análise.
+
 &nbsp;&nbsp;&nbsp;&nbsp;Adicionalmente, o código foi estuturado com base nos conceitos de POO (Programação Orientada a Objetos), que deixam o código mais robusto e simples, sendo assim, é possível realizar alterações e melhorias com facilidade. É recomendado que o cliente, em caso de necessidade, visite a documentação e leia os comentários dos códigos, entendendo e aplicando essa aprendizagem para a adição de novas funcionalidades.
+
 &nbsp;&nbsp;&nbsp;&nbsp;Além disso, devido ao tempo de uso, os materiais precisam ser trocados ao longo do tempo, o tempo de duração de cada componente está especificado na página 46 do Manual de instruções, presente nesta mesma documentação. A partir disso, o Instituto Apontar deve se atentar a isso e realizar as trocas conforme necessário.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Com isso, a documentação acima auxilia o parceiro para o entendimento total do projeto, passando por todo os aspectos de negócios, personas, jornada de usuários, requisitos funcionais e não funcionais, arquitetura, desenvolvimento do protótipo, desenvolvimento web, resultados e recomendações. Dessa forma, o Instituto pontar tem todo o apoio necessário para utilizar o projeto em suas instalações.
