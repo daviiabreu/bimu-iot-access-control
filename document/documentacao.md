@@ -2898,16 +2898,16 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 <br>
 <br>
 
-|  ID | Requisito Funcional | Como contempla                                                       |   |
-|:-------------------:|:----------:|---------------------------------------------------------------|:---:|
-| RF01                   | Cadastro de dados biométricos        | Através da plataforma web desenvolvida, uma página de cadastro permite que o administrador adicione novas digitais ou remova alguma existente. |   |
-| RF02                   | Coleta de dados biométricos          | Com o banco de dados, os dados de entradas e saídas são coletados e armazenados    |   |
-| RF03                   | Feedback visual         | No protótipo físico, existe uma _case_ que possui dois leds na frente, sendo um verde e um vermelho, que indicam casos de sucesso ou de falha para o usuário     |   |
-| RF04                   | Feedback sonoro          | No lado esquerdo da _case_, um buzzer está posicionado e emitirá sons diferentes para casos de sucessos ou falhas.     |   |
-| RF05                   | Marcação de ponto        | Através da plataforma WEB, um administrador consegue observar os dados de entradas e saídas dos funcionários, incluindo horários e datas, com isso, é possível realizar a validação do ponto.  |   |
-| RF06                   | Acesso aos dados dos alunos     |O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os alunos   |   |
-| RF07                   | Acesso aos dados dos funcionários     |O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os funcionários   |   |
-| RF08                   | Controle de catraca    |O dispositivo físico conta com um relê, que é responsável pelo controle do fluxo de energia na solução, dessa forma, através dos dados do leitor biométrico, o fluxo de energia muda, abrindo a catraca quando autorizado |   |
+|  ID   | Requisito Funcional                                | Como contempla                                                                                                                                       |
+|:-----:|:--------------------------------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RF01  | Cadastro de dados biométricos                     | Através da plataforma web desenvolvida, uma página de cadastro permite que o administrador adicione novas digitais ou remova alguma existente.       |
+| RF02  | Coleta de dados biométricos                       | Com o banco de dados, os dados de entradas e saídas são coletados e armazenados.                                                                     |
+| RF03  | Feedback visual                                   | No protótipo físico, existe uma _case_ que possui dois LEDs na frente, sendo um verde e um vermelho, que indicam casos de sucesso ou de falha para o usuário. |
+| RF04  | Feedback sonoro                                   | No lado esquerdo da _case_, um buzzer está posicionado e emitirá sons diferentes para casos de sucessos ou falhas.                                   |
+| RF05  | Marcação de ponto                                 | Através da plataforma web, um administrador consegue observar os dados de entradas e saídas dos funcionários, incluindo horários e datas, com isso, é possível realizar a validação do ponto. |
+| RF06  | Acesso aos dados dos alunos                      | O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os alunos.                                            |
+| RF07  | Acesso aos dados dos funcionários                | O sistema tem uma tela chamada "entradas e saídas" que mostra todos os dados necessários sobre os funcionários.                                      |
+| RF08  | Controle de catraca                               | O dispositivo físico conta com um relê, que é responsável pelo controle do fluxo de energia na solução, dessa forma, através dos dados do leitor biométrico, o fluxo de energia muda, abrindo a catraca quando autorizado. |
 
 <br>
 <br>
@@ -2924,13 +2924,13 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 <br>
 <br>
 
-|  ID | Requisito Não Funcional | Como contempla                                                       |   |
-|:-------------------:|:----------:|---------------------------------------------------------------|:---:|
-| RNF01                   | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.        | Através da otimização dos códigos por meio de bibliotecas e POO, o reconhecimento do usuário é rápido e ocorre em menos de 5 segundos. |   |
-| RNF02                   | 	O sistema deve garantir a confidencialidade dos dados biométricos.          | O ESP32 criptografa os dados localmente, dessa forma, todos os registros já são protegidos.    |   |
-| RNF03                   | 	O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados.       | Todos os dados são armazenados localmente no ESP32 e transferidos posteriormente para a versão WEB, portanto, em casos de falha de conexão, os dados ainda permanecem armazenados.    |   |
-| RNF04                   | O sistema deve conseguir armazenar dados de 10.000 alunos.          | O sistema desenvolvido pelo grupo contém um banco de dados que é armazenado no render, tendo um limite de dados que ultrapassam os 10.000.   |   |
-| RNF05                   | O sistema de cadastro de digital seja feito em um computador separado da catraca.     | todo o projeto foi pensado para o administrador conseguir cadastrar novos usuários por meio de uma plataforma web, ele terá acesso à plataforma em seu computador e conseguirá cadastrar novas pessoas através dele, sem a necessidade de locomoção até a catraca.  |   |
+|  ID   | Requisito Não Funcional                                                                    | Como contempla                                                                                                                                         |
+|:-----:|:------------------------------------------------------------------------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RNF01 | O tempo máximo de resposta para identificação biométrica deve ser de 5 segundos.           | Através da otimização dos códigos por meio de bibliotecas e POO, o reconhecimento do usuário é rápido e ocorre em menos de 5 segundos.                 |
+| RNF02 | O sistema deve garantir a confidencialidade dos dados biométricos.                        | O ESP32 criptografa os dados localmente, dessa forma, todos os registros já são protegidos.                                                           |
+| RNF03 | O sistema deve garantir que, em caso de falha de rede, os dados coletados ainda sejam armazenados. | Todos os dados são armazenados localmente no ESP32 e transferidos posteriormente para a versão WEB, portanto, em casos de falha de conexão, os dados ainda permanecem armazenados. |
+| RNF04 | O sistema deve conseguir armazenar dados de 10.000 alunos.                                 | O sistema desenvolvido pelo grupo contém um banco de dados que é armazenado no render, tendo um limite de dados que ultrapassam os 10.000.            |
+| RNF05 | O sistema de cadastro de digital seja feito em um computador separado da catraca.          | Todo o projeto foi pensado para o administrador conseguir cadastrar novos usuários por meio de uma plataforma web, ele terá acesso à plataforma em seu computador e conseguirá cadastrar novas pessoas através dele, sem a necessidade de locomoção até a catraca. |
 
 <br>
 <br>
