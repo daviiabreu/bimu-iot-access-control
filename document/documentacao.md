@@ -1,14 +1,14 @@
 # Documentação IoTDoc - Módulo 4 - Inteli
 
-## BiMu
+## grupo: BiMu
 
-#### Davi Abreu, Davi Basã, Filipe Zillo, Leonardo Ogata, Marco Ruas, Rafael Barbosa, Wildisley Filho.
+### projeto: ESP-42
+
+#### Componentes do grupo: [Davi Abreu](https://www.linkedin.com/in/davi-abreu-da-silveira/), [Davi Basã](https://www.linkedin.com/in/davi-basa/), [Filipe Zillo](https://www.linkedin.com/in/felipe-zillo-72b367247/), [Leonardo Ogata](https://www.linkedin.com/in/leonardo-ogata-983b032b5/), [Marco Ruas](https://www.linkedin.com/in/marcoruas/), [Rafael Barbosa](https://www.linkedin.com/in/rafael-barbosa-b4386b293/), [Wildisley Filho](https://www.linkedin.com/in/wildis-filho/).
 
 <img src="../assets/inteli.png">
 
 ## Sumário
-
-Aqui está o índice completo continuando a numeração com `#c` de forma sequencial e consistente:
 
 ### [1. Introdução](#c1)
    - [1.1. Objetivos](#c2)
@@ -78,6 +78,7 @@ Aqui está o índice completo continuando a numeração com `#c` de forma sequen
          - [3.4.4.5. Fluxos de Funcionamento](#c61)
          - [3.4.4.6. Casos de Teste](#c62)
          - [3.4.4.7. Testes de Guerrilha](#c63)
+         - [3.4.4.8. Conclusão](c#67)
       - [3.4.5. Protótipo Final do Projeto](#c64)
 
 ### [5. Conclusões e Recomendações](#c65)
@@ -2746,6 +2747,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 3                   | 3          | Desenvolver menu mais intuitivo para o usuário                  |   |
 | 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
   
+### <a name="c67"></a>3.4.4.8. Conclusão
 
 Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
 
