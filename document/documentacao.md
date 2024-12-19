@@ -82,10 +82,8 @@
       - [3.4.5. Protótipo Final do Projeto](#c64)
 
 ### [4. Conclusões e Recomendações](#c65)
-   - [4.1. Conclusões](#c66)
-   - [3.1. Recomendações](#c67)
 
-### [5. Referências](#c68)
+### [5. Referências](#c66)
 
 <br>
 
