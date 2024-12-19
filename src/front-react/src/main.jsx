@@ -1,3 +1,18 @@
+<<<<<<< HEAD
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import './index.css'
+import App from './App.jsx'
+import Login from './pages/LoginSite.jsx'
+import Cadastro from './pages/Cadastro.jsx'
+import Error from './pages/ErrorPage.jsx'
+import EntradasESaidas from './pages/entradas-e-saidas.jsx'
+
+
+const isAuthenticated = !!localStorage.getItem("jwt");
+
+=======
 // Importa `StrictMode` para destacar possíveis problemas e boas práticas no código React.
 import { StrictMode } from 'react';
 
@@ -20,6 +35,7 @@ import Nav from './pages/Nav.jsx';
 import EntradasESaidas from './pages/entradas-e-saidas.jsx';
 
 // Cria a raiz da aplicação e renderiza os componentes dentro dela.
+>>>>>>> e26be83c50963d5026d4cae9913cf511e6c03716
 createRoot(document.getElementById('root')).render(
   // Envolve a aplicação em `StrictMode` para alertar sobre possíveis problemas durante o desenvolvimento.
   <StrictMode>
@@ -27,6 +43,19 @@ createRoot(document.getElementById('root')).render(
     <BrowserRouter>
       {/* Define as rotas da aplicação usando o componente `Routes`. */}
       <Routes>
+<<<<<<< HEAD
+        <Route path='/' element={<App />} />
+        <Route path='/entradas-e-saidas' element={< EntradasESaidas />} />
+        <Route path='/login' element={<Login />} />
+        <Route path='/cadastro' element={<Cadastro />} />
+        <Route path='*' element={<Error />} />
+
+        {isAuthenticated ? (
+          <Route path="/" element={<App />} />
+        ) : (
+          <Route path="/login" element={<Login />} />
+        )}
+=======
         {/* Rota para a página inicial que renderiza o componente `App`. */}
         <Route path='/' element={<App />} />
 
@@ -41,6 +70,7 @@ createRoot(document.getElementById('root')).render(
 
         {/* Repetição da mesma rota '/nav' que renderiza o componente `Nav`. Pode ser removida ou corrigida. */}
         <Route path='/nav' element={<Nav />} />
+>>>>>>> e26be83c50963d5026d4cae9913cf511e6c03716
       </Routes>
     </BrowserRouter>
   </StrictMode>
