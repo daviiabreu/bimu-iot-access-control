@@ -562,12 +562,12 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;Para este projeto, será necessário prever todos os componentes de hardware e software que integrarão o sistema de controle de acesso e frequência através de leitura biométrica. Um exemplo de componente que faz parte desta lista é a PCB [(Placa de Circuito Impresso)](https://www.kmabrasil.com.br/blog/o-que-e-um-pcb-e-por-que-precisamos-deles?srsltid=AfmBOopvE3m4b4QqdCniiWg_urknSmyZdMCI1S_PB4RMA4iTdJfaauBz). A PCB é útil para fazer a integração dos diversos componentes eletrônicos, como sensores biométricos e microcontroladores. Ela serve como a base para a montagem dos circuitos eletrônicos, sendo um item importante na definição dos custos e da complexidade da montagem do protótipo.
 
-&nbsp;&nbsp;&nbsp;A inclusão detalhada de todos os componentes no BOM, como a PCB, oferece uma visão clara dos recursos necessários, permitindo melhor controle de custos, planejamento de aquisições e otimização da produção. Isso garante que todos os itens estejam disponíveis e integrados conforme o planejado, minimizando riscos e atrasos. Abaixo, encontra-se a imagem do BOM desenvolvido para o projeto **IoT** de acordo com a [solução proposta](#12-proposta-da-solução) (figura x). 
+&nbsp;&nbsp;&nbsp;A inclusão detalhada de todos os componentes no BOM, como a PCB, oferece uma visão clara dos recursos necessários, permitindo melhor controle de custos, planejamento de aquisições e otimização da produção. Isso garante que todos os itens estejam disponíveis e integrados conforme o planejado, minimizando riscos e atrasos. Abaixo, encontra-se a imagem do BOM desenvolvido para o projeto **IoT** de acordo com a [solução proposta](#12-proposta-da-solução) (figura 5). 
 
 <br>
 
 <div align="center">
-<sub>Figura X - Bill of Material</sub>
+<sub>Figura 5 - Bill of Material</sub>
 <img src="../assets/secao_3/bom/bom.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BIMU (2024)</sup>
 </div>
@@ -616,14 +616,14 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a criação de personas, que, segundo a RD Station [[18]](#6-referências), são uma representação fictícia de usuários e/ou clientes ideais baseada em características reais, se torna importante para entender quem são os principais usuários da solução e quais são suas necessidades específicas, orientando a criação de soluções e estratégias para atender a esses perfis específicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Assim, foram mapeados os principais perfis utilizadores da solução, como o administrador (Figura 5), a aluna (Figura 6) e a professora (Figura 7). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
+&nbsp;&nbsp;&nbsp;&nbsp;Assim, foram mapeados os principais perfis utilizadores da solução, como o administrador (Figura 6), a aluna (Figura 7) e a professora (Figura 8). Dessa forma, a solução passa a ser desenvolvida pensando nas dores e necessidades de cada um deles, finalizando em um resultado próximo a realidade das pessoas reais que estão dentro do Instituto Apontar.
 
 &nbsp;&nbsp;&nbsp;Para atingir tal resultado verossimilhante à realidade, foram realizadas pesquisas qualitativas com professores, estudantes e administradores por meio de entrevistas. Buscou-se entender melhor sobre cada um deles, que utilizarão a solução, de forma a fazer um produto compatível com suas necessidades, dores e interesses. A partir das informações coletadas foram produzidas as personas abaixo:
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 5 - Persona Antônio - administrador.</sub>
+<sub>Figura 6 - Persona Antônio - administrador.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona1.png">
@@ -637,7 +637,7 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 5 - Persona Mariana - estudante.</sub>
+<sub>Figura 7 - Persona Mariana - estudante.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona2.png">
@@ -652,7 +652,7 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 7 - Persona Laura - professora.</sub>
+<sub>Figura 8 - Persona Laura - professora.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/persona3.png">
@@ -668,12 +668,12 @@ Para os fins desta Política de Privacidade:
 
 &nbsp;&nbsp;&nbsp;A solução final busca aumentar a quantidade de dados sobre a frequência dos alunos, e como uma meta secundária, a marcação do ponto do funcionário. Dessa forma, a Laura faz parte da solução, mas ela não é englobada no objetivo principal, por esse motivo, ela é uma persona terceária.
 
-&nbsp;&nbsp;&nbsp;A imagem abaixo (Figura 8) demonstra como a solução impacta as personas do projeto.
+&nbsp;&nbsp;&nbsp;A imagem abaixo (Figura 9) demonstra como a solução impacta as personas do projeto.
 
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 8 - Impacto da solução.</sub>
+<sub>Figura 9 - Impacto da solução.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/negocios/personasESP.png">
@@ -699,7 +699,7 @@ Para os fins desta Política de Privacidade:
 - Entrada e saída do aluno: A jornada a seguir descreve as interações da persona Mariana, aluna, ao entrar e sair do Instituto:
 
 <div align="center">
-<sub>Figura 8 - Jornada do Usuário de Entrada de Aluno</sub>
+<sub>Figura 10 - Jornada do Usuário de Entrada de Aluno</sub>
 <img src="../assets/secao_3/ux/jornada_1.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
@@ -712,7 +712,7 @@ Para os fins desta Política de Privacidade:
 - Relatórios: A jornada a seguir descreve as interações da persona Antonio, analista de dados, ao gerar um relatório para os pais dos alunos:
 
 <div align="center">
-<sub>Figura 9 - Jornada do Usuário de Geração de Relatórios</sub>
+<sub>Figura 11 - Jornada do Usuário de Geração de Relatórios</sub>
 <img src="../assets/secao_3/ux/jornada_2.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
@@ -724,7 +724,7 @@ Para os fins desta Política de Privacidade:
 - Entrada e saída do funcionário: A jornada a seguir descreve as interações da persona Laura, professora, ao entrar e sair do Instituto:
 
 <div align="center">
-<sub>Figura 10 - Jornada do Usuário de Entrada de Funcionários</sub>
+<sub>Figura 12 - Jornada do Usuário de Entrada de Funcionários</sub>
 <img src="../assets/secao_3/ux/jornada_3.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
@@ -736,7 +736,7 @@ Para os fins desta Política de Privacidade:
 - Cadastro: A jornada a seguir descreve as interações necessárias para cadastrar novos alunos ou funcionários
 
 <div align="center">
-<sub>Figura 11 - Jornada do Usuário de Cadastro</sub>
+<sub>Figura 13 - Jornada do Usuário de Cadastro</sub>
 <img src="../assets/secao_3/ux/jornada_4.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
@@ -755,7 +755,7 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 12 - Storyboard Mariana.</sub>
+<sub>Figura 14 - Storyboard Mariana.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/UX/Storyboard_1.png">
@@ -773,7 +773,7 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 13 - Storyboard Professora Laura.</sub>
+<sub>Figura 15 - Storyboard Professora Laura.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/UX/Storyboard_2.png">
@@ -791,7 +791,7 @@ Para os fins desta Política de Privacidade:
 <br>
 <div align="center" width="100%">
 
-<sub>Figura 14 - Storyboard Antônio.</sub>
+<sub>Figura 16 - Storyboard Antônio.</sub>
 <br>
 <br>
 <img src="../assets/secao_3/UX/Storyboard_3.png">
@@ -813,8 +813,6 @@ Para os fins desta Política de Privacidade:
 &nbsp;&nbsp;&nbsp;Em conclusão, o uso de storyboards e jornadas de usuários é de extrema importância, pois fornecem uma visão detalhada da experiência do usuário mapeando suas emoções, interações com a solução e pontos críticos de cada uma dessas etapas. Com o uso dessas ferramentas, a equipe torna-se capaz de adaptar a solução de forma mais eficaz garantindo assim um produto final alinhado com as expectativas e necessidades do cliente.
 
 ## <a name="c39"></a>3.3. Solução Técnica
-
-_Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
 
 ### <a name="c40"></a>3.3.1. Requisitos Funcionais
 
@@ -890,13 +888,13 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp;&nbsp;&nbsp;De acordo com a Gaea ‌[[26]](#6-referências), empresa de consultoria brasileira, uma arquitetura de solução é a criação de uma estrutura que traçará um caminho para o sucesso após levar os problemas em consideração. Dessa forma, através de análises internas, o grupo BiMu desenhou a ideia geral da solução, destacando a integração do modelo físico (leds, relé, sensores, lcd, buzzer e microcontrolador) com a parte do software (conexão MQTT, backend, banco de dados, sistema Web e etc). Segue abaixo o diagrama da arquitetura:
 
 <div align="center">
-<sub>Figura 15 - Arquitetura da solução</sub>
+<sub>Figura 17 - Arquitetura da solução</sub>
 <img src="../assets/secao_3/arquitetura/ArquiteturaDaSolucao.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura 15) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro abaixo:
+&nbsp;&nbsp;&nbsp;Através deste diagrama (Figura 17) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro abaixo:
 
 <div align="center">
 <sub>Quadro 6 - Descrição dos componentes</sub>
@@ -985,7 +983,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 &nbsp;&nbsp;&nbsp;Através deste diagrama (Figura 15) é possível entender como cada componente interage com o outro, mas, para detalhar melhor a função de cada um, segue o quadro abaixo:
 
 <div align="center">
-<sub>Quadro 6 - Descrição dos componentes</sub>
+<sub>Quadro 8 - Descrição dos componentes</sub>
 
 | **Componente**        | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
 | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
@@ -1079,6 +1077,9 @@ O sistema utiliza o banco de dados relacional PostgreSQL, que fornece estrutura 
 
 Os requisitos funcionais garantem que o sistema atenda aos objetivos principais de operação e interação. A tabela abaixo apresenta os requisitos e suas respectivas implementações:
 
+<div align="center">
+<sub>Quadro 9 - Requisitos Funcionais</sub>
+
 | **ID** | **Requisito Funcional**           | **Implementação**                                                   |
 | ------ | --------------------------------- | ------------------------------------------------------------------- |
 | RF01   | Cadastro de dados biométricos     | Utilização do sensor biométrico e RFID para registro.               |
@@ -1090,9 +1091,17 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 | RF07   | Acesso aos dados dos funcionários | Organização e consulta eficiente dos dados.                         |
 | RF08   | Abertura da catraca               | Controle automático do relé para liberação.                         |
 
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
+
 ##### Não Funcionais
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais garantem a eficiência, segurança e escalabilidade do sistema. A tabela abaixo descreve como esses requisitos foram implementados:
+
+<div align="center">
+<sub>Quadro 10 - Requisitos não funcionais</sub>
 
 | **ID** | **Requisito Não Funcional**               | **Implementação**                                                                            |
 | ------ | ----------------------------------------- | -------------------------------------------------------------------------------------------- |
@@ -1102,6 +1111,10 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 | RNF04  | Suporte para 10.000 alunos                | Arquitetura escalável para grandes volumes de dados.                                         |
 | RNF05  | Cadastro restrito a local autorizado      | Controle de hardware e software para garantir exclusividade de cadastro no local autorizado. |
 
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+<br>
 ---
 
 #### Fluxo de Comunicação
@@ -1139,7 +1152,7 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos MQTT foram definidos para organizar a comunicação entre os dispositivos e o sistema central. Cada tópico representa uma ação ou evento específico no sistema, facilitando a categorização e a assinatura de mensagens por diferentes dispositivos. Os tópicos utilizados neste projeto são descritos a seguir. Mais detalhes podem ser encontrados na seção 3.4.4.
 
 <div align="center">
-<sub>Quadro XX - Tópicos MQTT</sub>
+<sub>Quadro 11 - Tópicos MQTT</sub>
 
 | Tópico                            | Finalidade                                      | Exemplo de Uso                |
 | --------------------------------- | ----------------------------------------------- | ----------------------------- |
@@ -1171,14 +1184,14 @@ Os requisitos funcionais garantem que o sistema atenda aos objetivos principais 
 ### 3.3.5.1. Arquitetura Refinada da Solução e seus componentes
 
 <div align="center">
-<sub>Figura X - Arquitetura da refinada da solução</sub>
+<sub>Figura 18 - Arquitetura da refinada da solução</sub>
 <img src="../assets/secao_3/arquitetura/arquiteturaRefinada.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
 </div>
 <br>
 
 <div align="center">
-<sub>Quadro X - Descrição dos componentes</sub>
+<sub>Quadro 12 - Descrição dos componentes</sub>
 
 | **Componente**           | **Descrição**                                                                                                                                                                                                                                                  | **Tipo**         |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -1217,7 +1230,7 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 &nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Funcionais:
 
 <div align="center">
-<sub>Quadro X - Descrição dos componentes</sub>
+<sub>Quadro 13 - Descrição dos componentes</sub>
 
 | **Componente**           | **Requisitos Funcionais Relacionados** | **Como atende os Requisitos Funcionais**                                                                                                                                                                                                                         |
 |--------------------------|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1246,7 +1259,7 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 &nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Requisitos Não Funcionais:
 
 <div align="center">
-<sub>Quadro X - Descrição dos componentes</sub>
+<sub>Quadro 14 - Descrição dos componentes</sub>
 
 | **Componente**        | **Requisitos Não Funcionais Relacionados** | **Como atende os Requisitos Não Funcionais**                                                                                                                                                                                                                                                                                      |
 |-----------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1265,7 +1278,7 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 &nbsp;&nbsp;&nbsp;&nbsp; Relacionando a Arquitetura da Solução aos Tópicos MQTT:
 
 <div align="center">
-<sub>Quadro X - Descrição dos componentes</sub>
+<sub>Quadro 15 - Descrição dos componentes</sub>
 
 | **Tópicos MQTT**                    | **Requisitos Não Funcionais Relacionados** | **Como atende os Requisitos Não Funcionais**                                                                                     |
 |-------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------|
@@ -1303,7 +1316,7 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 <br>
 <div align="center">
-<sub>Quadro 10 - Requisitos Funcionais em forma de quadro</sub>
+<sub>Quadro 16 - Requisitos Funcionais em forma de quadro</sub>
 </div>
 <br>
 <br>
@@ -1322,11 +1335,11 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O circuíto abaixo foi desenvolvido com o objetivo de simular todas as interações com o usuário e entender como o sistema pode funcionar positivamente ou negativamente. A partir disso, correções e melhorias são apliacadas (Figura 17).
+&nbsp;&nbsp;&nbsp;&nbsp;O circuíto abaixo foi desenvolvido com o objetivo de simular todas as interações com o usuário e entender como o sistema pode funcionar positivamente ou negativamente. A partir disso, correções e melhorias são apliacadas (Figura 19).
 
 <br>
 <div align="center">
-<sub>Figura 17 - Circuíto</sub>
+<sub>Figura 19 - Circuíto</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/circuito.png" width="100%">
@@ -1336,11 +1349,11 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 1**: Seu objetivo principal é registrar o ponto dos funcionários a partir da leitura biométrica e identificação do usuário. Dessa forma, quando um funcionário insere seu dedo no leitor biométrico, o sistema deve verificar o dado recebido e validar no sistema de pontos. Na simulação, o pressionamento do botão azul simula o dedo no leitor digital e o led azul aceso simula o sucesso no salvamento dos dados de ponto do funcionário (Figura 18).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 1**: Seu objetivo principal é registrar o ponto dos funcionários a partir da leitura biométrica e identificação do usuário. Dessa forma, quando um funcionário insere seu dedo no leitor biométrico, o sistema deve verificar o dado recebido e validar no sistema de pontos. Na simulação, o pressionamento do botão azul simula o dedo no leitor digital e o led azul aceso simula o sucesso no salvamento dos dados de ponto do funcionário (Figura 20).
 
 <br>
 <div align="center">
-<sub>Figura 18 - Caso de teste 1</sub>
+<sub>Figura 20 - Caso de teste 1</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/casodeTeste1.png" width="100%">
@@ -1350,12 +1363,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 </div>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 2**: O objetivo deste teste é entender se a validação da biometria está ocorrendo da maneira correta. Sendo assim, o botão verde simula o leitor digital, que quando é pressionado acende um led verde, indicando o sucesso da validação (Figura 19).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 2**: O objetivo deste teste é entender se a validação da biometria está ocorrendo da maneira correta. Sendo assim, o botão verde simula o leitor digital, que quando é pressionado acende um led verde, indicando o sucesso da validação (Figura 21).
 
 <br>
 
 <div align="center">
-<sub>Figura 19 - Caso de teste 2</sub>
+<sub>Figura 21 - Caso de teste 2</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/casodeTeste2.png" width="100%">
@@ -1366,12 +1379,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 3**: Este teste replica o teste acima. Entretanto, simula um erro de leitura biométrica. Dessa forma, o botão vermelho representa o leitor biométrico e o led vermelho aceso demonstra uma falha ao realizar a leitura (Figura 20).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 3**: Este teste replica o teste acima. Entretanto, simula um erro de leitura biométrica. Dessa forma, o botão vermelho representa o leitor biométrico e o led vermelho aceso demonstra uma falha ao realizar a leitura (Figura 22).
 
 <br>
 
 <div align="center">
-<sub>Figura 20 - Caso de teste 3</sub>
+<sub>Figura 22 - Caso de teste 3</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/casodeTeste3.PNG" width="100%">
@@ -1382,12 +1395,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 4**: O led amarelo aceso indica que o sistema está processando algum tipo de informação, seja de _RFID_, sensor biométrico ou similares (Figura 21).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 4**: O led amarelo aceso indica que o sistema está processando algum tipo de informação, seja de _RFID_, sensor biométrico ou similares (Figura 23).
 
 <br>
 
 <div align="center">
-<sub>Figura 21 - Caso de teste 4</sub>
+<sub>Figura 23 - Caso de teste 4</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/casoDeTeste4.PNG" width="100%">
@@ -1398,12 +1411,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 5**: O aluno impossibilitado de utilizar o acesso por meio de leitura biométrica receberá um cartão com _RFID_. O botão amarelo simula a passagem do cartão e, ao acender o LED verde, indica que o processo ocorreu exatamente como o planejado, ou seja, o sistema conseguiu ler o cartão _RFID_ (Figura 22).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 5**: O aluno impossibilitado de utilizar o acesso por meio de leitura biométrica receberá um cartão com _RFID_. O botão amarelo simula a passagem do cartão e, ao acender o LED verde, indica que o processo ocorreu exatamente como o planejado, ou seja, o sistema conseguiu ler o cartão _RFID_ (Figura 24).
 
 <br>
 
 <div align="center">
-<sub>Figura 22 - Caso de teste 5</sub>
+<sub>Figura 24 - Caso de teste 5</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/casoTeste5.png" width="100%">
@@ -1414,12 +1427,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 6**: Este teste replica o teste acima. Entretanto, simula um erro na leitura do cartão. Dessa forma, o botão vermelho representa o leitor _RFID_ e o led vermelho aceso indica uma falha na leitura (Figura 23).
+&nbsp;&nbsp;&nbsp;&nbsp;**Caso de teste 6**: Este teste replica o teste acima. Entretanto, simula um erro na leitura do cartão. Dessa forma, o botão vermelho representa o leitor _RFID_ e o led vermelho aceso indica uma falha na leitura (Figura 25).
 
 <br>
 
 <div align="center">
-<sub>Figura 23 - Caso de teste 6</sub>
+<sub>Figura 25 - Caso de teste 6</sub>
 <br>
 <br>
 <img src="../assets/secao_3/wokwi/casodeTeste6.png" width="100%">
@@ -1454,7 +1467,7 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 <br>
 <div align='center'>
-<sup>Quadro 11 - Componentes principais da primeira versão do protótipo com suas funcionalidades</sup>
+<sup>Quadro 17 - Componentes principais da primeira versão do protótipo com suas funcionalidades</sup>
 </br>
 </br>
 
@@ -1476,12 +1489,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 #### <a name="c49"></a>3.4.2.2. Funcionamento do sistema
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os componentes citados anteriormente integram diferentes aspectos do funcionamento do protótipo, como sistemas de feedback ao usuário ou mecanismos para interação com a solução. A disposição dos componentes no circuito físico pode ser vista a seguir, na Figura 24:
+&nbsp;&nbsp;&nbsp;&nbsp;Os componentes citados anteriormente integram diferentes aspectos do funcionamento do protótipo, como sistemas de feedback ao usuário ou mecanismos para interação com a solução. A disposição dos componentes no circuito físico pode ser vista a seguir, na Figura 26:
 
 <br>
 
 <div align="center">
-<sub>Figura 24 - Primeiro protótipo físico: visão superior do circuito</sub>
+<sub>Figura 26 - Primeiro protótipo físico: visão superior do circuito</sub>
 <br>
 <br>
 
@@ -1499,7 +1512,7 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 <br>
 
 <div align="center">
-<sub>Quadro 12 - Relação de pino da placa ESP32 e componente</sub>
+<sub>Quadro 18 - Relação de pino da placa ESP32 e componente</sub>
 <br>
 <br>
 
@@ -1530,12 +1543,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 **Identificação por sensor biométrico**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Como primeiro fluxo de interesse, tem-se o processo de identificação de usuários através do uso de biometria das impressões digitais. Nesse processo, o usuário interage com o dispositivo IoT colocando um dedo que possua impressão digital cadastrada sobre o sensor de leitura biométrica, como indica a Figura 25:
+&nbsp;&nbsp;&nbsp;&nbsp;Como primeiro fluxo de interesse, tem-se o processo de identificação de usuários através do uso de biometria das impressões digitais. Nesse processo, o usuário interage com o dispositivo IoT colocando um dedo que possua impressão digital cadastrada sobre o sensor de leitura biométrica, como indica a Figura 27:
 
 <br>
 
 <div align="center">
-<sub>Figura 25 - Utilização de identificação por dado biométrico</sub>
+<sub>Figura 27 - Utilização de identificação por dado biométrico</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/protipo_offline/biometricoUso.jpeg" alt='Imagem de utilização da identificação por impressões digitais' width="100%">
@@ -1552,12 +1565,12 @@ Acesse o vídeo aqui: https://youtu.be/DgmKotRgr_E
 
 &nbsp;&nbsp;&nbsp;&nbsp;Entretanto, caso a digital inserida não esteja nos registros do dispositivo, ocorrerá a emissão de um sinal sonoro, um LED vermelho acenderá e a tela LCD apresentará uma mensagem informando sobre a falha e solicitando que o usuário tente realizar a leitura novamente.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A fim de contribuir para o entendimento desse processo, construiu-se o diagrama disponível na Figura 26, o qual apresenta as possíveis saídas do sistema dependendo do resultado das medições:
+&nbsp;&nbsp;&nbsp;&nbsp;A fim de contribuir para o entendimento desse processo, construiu-se o diagrama disponível na Figura 28, o qual apresenta as possíveis saídas do sistema dependendo do resultado das medições:
 
 <br>
 
 <div align="center">
-<sub>Figura 26 - Fluxo de saídas: Sensor biométrico</sub>
+<sub>Figura 28 - Fluxo de saídas: Sensor biométrico</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/protipo_offline/diagramaBiometrico.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do sensor biométrico' width="100%">
@@ -1615,7 +1628,7 @@ A seguir, no Quadro 13, estão descritos os casos de teste relativos à identifi
 <br>
 
 <div align="center">
-<sub>Quadro 13 - Casos de teste identificação por biometria</sub>
+<sub>Quadro 19 - Casos de teste identificação por biometria</sub>
 <br>
 <br>
 
@@ -1643,7 +1656,7 @@ A seguir, no Quadro 13, estão descritos os casos de teste relativos à identifi
 <br>
 
 <div align="center">
-<sub>Figura 27 - Utilização de identificação por cartão RFID</sub>
+<sub>Figura 29 - Utilização de identificação por cartão RFID</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/protipo_offline/RFIDUso.jpeg" alt='Imagem de utilização da identificação por cartão RFID' width="100%">
@@ -1661,7 +1674,7 @@ A seguir, no Quadro 13, estão descritos os casos de teste relativos à identifi
 <br>
 
 <div align="center">
-<sub>Figura 28 - Fluxo de saídas: Leitor RFID</sub>
+<sub>Figura 30 - Fluxo de saídas: Leitor RFID</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/protipo_offline/diagramaRFID.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
@@ -1707,7 +1720,7 @@ switch (comando) {
 <br>
 
 <div align="center">
-<sub>Quadro 14 - Casos de teste identificação por RFID</sub>
+<sub>Quadro 20 - Casos de teste identificação por RFID</sub>
 <br>
 <br>
 
@@ -1732,7 +1745,7 @@ switch (comando) {
 <br>
 
 <div align="center">
-<sub>Quadro 15 - Casos de teste</sub>
+<sub>Quadro 21 - Casos de teste</sub>
 <br>
 <br>
 
@@ -1773,12 +1786,12 @@ switch (comando) {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além disso, o MQTT possui recursos como **retenção de mensagens**, permitindo que tópicos mantenham a última mensagem publicada para que novos assinantes recebam a mensagem mais recente ao se conectarem. O protocolo também gerencia bem desconexões intermitentes, possibilitando que dispositivos se reconectem automaticamente ao broker MQTT.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html). A configuração pode ser vista na figura 29 abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp;Em termos de segurança, o MQTT pode ser implementado com camadas de proteção, como **TLS/SSL**, garantindo uma comunicação segura entre os dispositivos e o broker, que é o agente MQTT do sistema backend que coordena mensagens entre os diferentes clientes. No protótipo, o ESP32 utiliza MQTT para enviar logs de autenticação (via biometria ou RFID) a um broker, centralizando os dados para registro e monitoramento. O broker utilizado é o **HiveMQ**, configurado em um broker privado no [HiveMQ Cloud](https://docs.hivemq.com/hivemq-cloud/index.html). A configuração pode ser vista na figura 31 abaixo:
 
 <br>
 
 <div align="center">
-<sub>Figura 29 - HiveMQ</sub>
+<sub>Figura 31 - HiveMQ</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/hivemq.png" alt='Diagrama sobre fluxo de saídas conforme resultado da validação do leitor RFID' width="100%">
@@ -1810,7 +1823,7 @@ switch (comando) {
 &nbsp;&nbsp;&nbsp;&nbsp;Os tópicos MQTT foram definidos para organizar a comunicação entre os dispositivos e o sistema central. Cada tópico representa uma ação ou evento específico no sistema, facilitando a categorização e a assinatura de mensagens por diferentes dispositivos. Os tópicos utilizados neste projeto são descritos a seguir:
 
 <div align="center">
-<sub>Quadro 16 - Tópicos MQTT</sub>
+<sub>Quadro 22 - Tópicos MQTT</sub>
 
 | Tópico                            | Finalidade                                      | Exemplo de Uso                |
 | --------------------------------- | ----------------------------------------------- | ----------------------------- |
@@ -1840,7 +1853,7 @@ A. **Cadastro de Aluno ou Colaborador**
    <br>
 
 <div align="center">
-<sub>Figura 30 - Acesso Permitido</sub>
+<sub>Figura 32 - Acesso Permitido</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/cadastro_sucesso.png" alt='X' width="100%">
@@ -1859,7 +1872,7 @@ B. **Falha no Cadastro Biométrico**
 <br>
 
 <div align="center">
-<sub>Figura 31 - Acesso Negado</sub>
+<sub>Figura 33 - Acesso Negado</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/cadastro_erro.png" alt='X' width="100%">
@@ -1887,7 +1900,7 @@ A. **Acesso Permitido**
 <br>
 
 <div align="center">
-<sub>Figura 32 - Acesso Permitido</sub>
+<sub>Figura 34 - Acesso Permitido</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/acesso_permitido.png" alt='X' width="100%">
@@ -1906,7 +1919,7 @@ B. **Acesso Negado**
 <br>
 
 <div align="center">
-<sub>Figura 33 - Acesso Negado</sub>
+<sub>Figura 35 - Acesso Negado</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/digital_nao.png" alt='x' width="100%">
@@ -1934,7 +1947,7 @@ A. **Acesso por RFID**
 <br>
 
 <div align="center">
-<sub>Figura 34 - Acesso Permitido</sub>
+<sub>Figura 36 - Acesso Permitido</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/rfid/acesso_permitido.png" alt='X' width="100%">
@@ -1953,7 +1966,7 @@ B. **Cartão Inválido**
 <br>
 
 <div align="center">
-<sub>Figura 35 - Acesso Negado</sub>
+<sub>Figura 37 - Acesso Negado</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/rfid/acesso_negado.png" alt='X' width="100%">
@@ -1981,7 +1994,7 @@ A. **Cadastro de Novo Cartão RFID**
 <br>
 
 <div align="center">
-<sub>Figura 36 - Acesso Permitido</sub>
+<sub>Figura 38 - Acesso Permitido</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/rfid/cadastro_sucesso.png" alt='X' width="100%">
@@ -2000,7 +2013,7 @@ B. **Falha no Registro do Cartão**
 <br>
 
 <div align="center">
-<sub>Figura 37 - Acesso Negado</sub>
+<sub>Figura 39 - Acesso Negado</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/rfid/cadastro_erro.png" alt='X' width="100%">
@@ -2028,7 +2041,7 @@ A. **Remoção de Usuário**
 <br>
 
 <div align="center">
-<sub>Figura 38 - Acesso Permitido</sub>
+<sub>Figura 40 - Acesso Permitido</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/remocao_sucesso.png" alt='X' width="100%">
@@ -2047,7 +2060,7 @@ B. **Erro na Remoção**
 <br>
 
 <div align="center">
-<sub>Figura 39 - Acesso Negado</sub>
+<sub>Figura 41 - Acesso Negado</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/remocao_sucesso.png" alt='X' width="100%">
@@ -2188,7 +2201,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 &nbsp;&nbsp;&nbsp;&nbsp;Os testes dos casos de uso abrangeram cenários de sucesso e falha descritos acima. Cada teste foi validado com logs publicados no broker MQTT e exibição de mensagens em tempo real no LCD.
 
 <div align="center">
-<sub>Quadro 17 - Casos de uso</sub>
+<sub>Quadro 23 - Casos de uso</sub>
 
 | **#** | **Título**                   | **Cenário de Sucesso**                                                                                                  | **Cenário de Falha**                                                                                                      |
 | ----- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -2208,7 +2221,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura 40 - Aguardando digital uso do LCD</sub>
+<sub>Figura 41 - Aguardando digital uso do LCD</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/aguardando.jpeg" alt='X' width="100%">
@@ -2224,7 +2237,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura 41 - Cadastrando a digital</sub>
+<sub>Figura 42 - Cadastrando a digital</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/cadastro_encontrada.jpeg" alt='X' width="100%">
@@ -2240,7 +2253,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura 42 - Digital Encontrada</sub>
+<sub>Figura 43 - Digital Encontrada</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/encontrada.jpeg" alt='X' width="100%">
@@ -2256,7 +2269,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura 43 - Digital não encontrada</sub>
+<sub>Figura 44 - Digital não encontrada</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/nao_encontrada.jpeg" alt='X' width="100%">
@@ -2272,7 +2285,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura 44 - Rfid entrada</sub>
+<sub>Figura 45 - Rfid entrada</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/rfid_encontrada.jpeg" alt='X' width="100%">
@@ -2288,7 +2301,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura 45 - Mensagens no Broker HiveMQ WebSocket</sub>
+<sub>Figura 46 - Mensagens no Broker HiveMQ WebSocket</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/mqtt/biometria/mqtt.png" alt='X' width="100%">
@@ -2306,7 +2319,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 &nbsp;&nbsp;&nbsp;&nbsp;As **situações de uso** detalham a configuração do ambiente, a interação do usuário e as respostas esperadas do sistema em contextos operacionais. Elas expandem os casos de uso, abordando um espectro mais amplo de funcionalidades e cenários, incluindo problemas de conexão e integração com ferramentas externas, como Google Sheets. Essa conexão entre os dois tópicos reflete a robustez do sistema, que foi projetado para ser resiliente e fornecer feedback claro aos usuários.
 
 <div align="center">
-<sub>Quadro 18 - Situações de uso</sub>
+<sub>Quadro 24 - Situações de uso</sub>
 
 | **#** | **Configuração do ambiente**                                                                     | **Ação do usuário**                                                         | **Resposta esperada do sistema**                                                                                                                               |
 | ----- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2339,7 +2352,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura XX - Protótipo físico Online</sub>
+<sub>Figura 47 - Protótipo físico Online</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/prototipo_online/prototipo.jpeg" alt='X' width="100%">
@@ -2356,7 +2369,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura XX - Case do protótipo</sub>
+<sub>Figura 48 - Case do protótipo</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/prototipo_online/case.png" alt='X' width="100%">
@@ -2386,7 +2399,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <br>
 
 <div align="center">
-<sub>Figura XX - Arquitetura do protótipo online</sub>
+<sub>Figura 49 - Arquitetura do protótipo online</sub>
 <br>
 <br>
 <img src="../assets/secao_3/arquitetura/ArquiteturaDoProtótipo.png" alt='X' width="100%">
@@ -2508,7 +2521,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 <br>
 
 <div align="center">
-<sub>Figura XX - Menu com interface de navegação</sub>
+<sub>Figura 50 - Menu com interface de navegação</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/prototipo_online/dashboard.jpg" alt='X' width="100%">
@@ -2536,7 +2549,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 <br>
 
 <div align="center">
-<sub>Figura XX - Página de entradas e saídas</sub>
+<sub>Figura 51 - Página de entradas e saídas</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/prototipo_online/entradas-saidas.jpg" alt='X' width="100%">
@@ -2582,7 +2595,7 @@ A comunicação entre dispositivos e o backend é gerenciada de forma confiável
 <br>
 
 <div align="center">
-<sub>Figura XX - Diagrama UML referente ao fluxo de autenticação</sub>
+<sub>Figura 52 - Diagrama UML referente ao fluxo de autenticação</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/prototipo_online/fluxo-autenticacao.png" alt='X' width="100%">
@@ -2616,7 +2629,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de autenticação de
 <br>
 
 <div align="center">
-<sub>Figura XX - Diagrama UML referente ao fluxo de cadastro</sub>
+<sub>Figura 53 - Diagrama UML referente ao fluxo de cadastro</sub>
 <br>
 <br>
 <img src="./../assets/secao_3/prototipo_online/fluxo-cadastro.png" alt='X' width="100%">
@@ -2659,7 +2672,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro X - Roteiro dos testes realizados</sup>
+<sup>Quadro 25 - Roteiro dos testes realizados</sup>
 <br>
 <br>
 
@@ -2704,7 +2717,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Resultados teste 2: abrir a porta com a digital</sup>
+<sup>Quadro 26 - Resultados teste 2: abrir a porta com a digital</sup>
 <br>
 <br>
 
@@ -2725,7 +2738,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Teste 3: limpar registro de digitais</sup>
+<sup>Quadro 27 - Teste 3: limpar registro de digitais</sup>
 <br>
 <br>
 
@@ -2746,7 +2759,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Teste 4: cadastro de cartão RFID</sup>
+<sup>Quadro 28 - Teste 4: cadastro de cartão RFID</sup>
 <br>
 <br>
 
@@ -2767,7 +2780,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Teste 5: validação com RFID</sup>
+<sup>Quadro 29 - Teste 5: validação com RFID</sup>
 <br>
 <br>
 
@@ -2788,7 +2801,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Teste 6: remoção de cadastro de cartão RFID</sup>
+<sup>Quadro 30 - Teste 6: remoção de cadastro de cartão RFID</sup>
 <br>
 <br>
 
@@ -2812,7 +2825,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Principais falhas e problemas acerca do sistema</sup>
+<sup>Quadro 31 - Principais falhas e problemas acerca do sistema</sup>
 <br>
 <br>
 
@@ -2836,6 +2849,12 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 &nbsp;&nbsp;&nbsp;&nbsp;Ao desenvolver uma solução para um problema, é essencial avaliar se ela atende às necessidades do cliente e se o faz de maneira satisfatória. Muitas vezes, uma solução pode resolver o problema, mas apresentar uma usabilidade complexa, prejudicando a experiência do usuário.
 &nbsp;&nbsp;&nbsp;&nbsp;Para evitar falhas na solução e garantir uma boa usabilidade, realizamos os seguintes casos de teste:
 
+<br>
+<div align="center">
+<sup>Quadro 32 - Testes de Guerrilha</sup>
+<br>
+<br>
+
 | Teste | Objetivo                         | Etapas                                                                                                                                                             |
 |:-----:|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1     | Cadastrar digital                | 1. Selecionar opção "c" para cadastro; <br> 2. Indicar ID; <br> 3. Posicionar digital 1° vez; <br> 4. Posicionar digital 2° vez; <br> 5. Confirmação;              |
@@ -2845,8 +2864,22 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 5     | Tentar abrir a porta com RFID    | 1. Selecionar opção "v" para verificação; <br> 2. Posicionar tag cadastrada sobre o leitor RFID; <br> 3. Aguardar tempo de leitura; <br> 4. Confirmação;           |
 | 6     | Limpar registro de RFID;         | 1. Selecionar opção "4" para deleção de histórico; <br> 2. Confirmação;                                                                                            |
 
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
 
 &nbsp;&nbsp;&nbsp;&nbsp; Após a aplicação dos testes, obtivemos as seguintes ocorrências de falhas:
+
+
+<br>
+<div align="center">
+<sup>Quadro 33 - Teste de Guerrilha 2</sup>
+<br>
+<br>
 
 | Ocorrência | Teste | Descrição                                                                                                                | Testador           |
 |:----------:|:-----:|------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -2855,7 +2888,21 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 3          | 4     | Compreensão: Teve dificuldade em encontrar a opção de cadastro                                                           | Cibele Leal        |
 | 4          | 4     | Técnico: Posicionou o cartão com facilidade, mas o sistema falhou                                                        | Danilo Martins     | 
 
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp;Com esses resultados, houve a seguinte proposta de solução para os problemas identificados:
+
+
+<br>
+<div align="center">
+<sup>Quadro 34 - Testes de Guerrilha 3</sup>
+<br>
+<br>
 
 | Proposta de solução | Ocorrência | Descrição                                                       |   |
 |:-------------------:|:----------:|---------------------------------------------------------------|:---:|
@@ -2863,6 +2910,13 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 | 2                   | 2          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
 | 3                   | 3          | Desenvolver menu mais intuitivo para o usuário                  |   |
 | 4                   | 4          | Otimizar o código para evitar o sobrecarregamento da esp32      |   |
+
+<br>
+<br>
+
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+
+</div>
   
 ### <a name="c67"></a>3.4.4.8. Conclusão
 
@@ -3008,7 +3062,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Requisitos Funcionais: como contempla</sup>
+<sup>Quadro 35 - Requisitos Funcionais: como contempla</sup>
 <br>
 <br>
 
@@ -3034,7 +3088,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 
 <br>
 <div align="center">
-<sup>Quadro XX - Requisitos Não Funcionais: como contempla</sup>
+<sup>Quadro 36 - Requisitos Não Funcionais: como contempla</sup>
 <br>
 <br>
 
@@ -3060,7 +3114,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 <div align="center">
-<sub>Figura XX - Tela de entradas e saídas</sub>
+<sub>Figura 54 - Tela de entradas e saídas</sub>
 <br>
 <br>
 <img src="./../assets/secao_5/login.PNG"alt='X' width="100%">
@@ -3076,7 +3130,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 <div align="center">
-<sub>Figura XX - Tela de entradas e saídas</sub>
+<sub>Figura 55 - Tela de entradas e saídas</sub>
 <br>
 <br>
 <img src="./../assets/secao_5/cadastro.PNG" alt='X' width="100%">
@@ -3092,7 +3146,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 <div align="center">
-<sub>Figura XX - Tela de entradas e saídas</sub>
+<sub>Figura 56 - Tela de entradas e saídas</sub>
 <br>
 <br>
 <img src="./../assets/secao_5/entradas-saidas.PNG" alt='X' width="100%">
@@ -3110,7 +3164,7 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
 <br>
 
 <div align="center">
-<sub>Figura XX - Carcaça</sub>
+<sub>Figura 57 - Carcaça</sub>
 <br>
 <br>
 <img src="./../assets/secao_5/carcaca.jpg" alt='X' width="100%">
