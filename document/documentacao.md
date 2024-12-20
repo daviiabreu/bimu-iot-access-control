@@ -2387,7 +2387,7 @@ void MQTTManager::publicarRemocao(const char* tipo, int id) {
 <sub>Figura XX - Arquitetura do protótipo online</sub>
 <br>
 <br>
-<img src="../assets/secao_3/arquitetura/ArquiteturaDoPrototipo.png" alt='X' width="100%">
+<img src="../assets/secao_3/arquitetura/ArquiteturaDoProtótipo.png" alt='X' width="100%">
 <br>
 <br>
 <sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
@@ -2864,12 +2864,124 @@ O fluxo descrito no diagrama UML acima apresenta o processo de cadastro de um us
   
 ### <a name="c67"></a>3.4.4.8. Conclusão
 
-Em conclusão, a realização dos testes contribuiu para o projeto através da validação da funcionalidade da solução e do fornecimento de informações relevantes para o desenvolvimento de uma melhor experiência do usuário. Cabe ressaltar que os testes foram realizados com usuários que não possuem contexto do produto, portanto isso pode ter influenciado na compreensão de algumas funcionalidades.
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a realização dos testes contribuiu significativamente para o projeto ao validar as principais funcionalidades da solução e fornecer insights relevantes sobre como aprimorar o sistema de controle de fluxo de pessoas. Esses testes identificaram, por exemplo, dificuldades que alguns usuários tiveram ao navegar pela interface de cadastro de novos visitantes, como a falta de clareza nas instruções para preenchimento de campos obrigatórios. Observamos também que a ausência de contexto prévio sobre o produto influenciou a compreensão de funcionalidades mais complexas, como o módulo de geração de relatórios. Esses pontos destacam oportunidades de melhoria tanto na interface quanto na comunicação com o usuário, visando uma experiência mais intuitiva e acessível.
 
-### <a name="c64"></a>3.4.5. Protótipo Final do Projeto
+### 3.4.5. Protótipo Final do Projeto (sprint 5)
+&nbsp;&nbsp;&nbsp;&nbsp; Nesta etapa do projeto, é de extrema importância o refinamento da solução e a testagem do produto final, levando em consideração os feedbacks obtidos nos testes de guerrilha e possíveis falhas encontradas na solução durante seu desenvolvimento. Vale destacar que, para o desenvolvimento do trabalho, a solução também foi testada e avaliada por professores, orientadores e alunos, e suas opiniões foram levadas em consideração no refinamento deste projeto.
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
-Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+### 3.4.5.1 Casos de uso
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o diagrama UML desenvolvido na seção [3.4.4.5](#3445-fluxos-de-funcionamento), as Personas, os Requisitos Requisitos Funcionais e Não Funcionais desenvolvidos, respectivamente, nas seções [3.2.1](#321-personas), [3.3.1](#331-requisitos-funcionais) e [3.3.2](#332-requisitos-não-funcionais) as situações de uso utilizadas na versão final do projeto são as listadas a seguir. 
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Situação 1**
+
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário consegue utilizar a interface web para casdastrar uma nova digital. De acordo com os requisitos RF02, RF03, RF04, RNF02, RNF03, RNF04, RNF05 o sistema coleta as informações da digital cadastrada, retorna um feedback sonoro e visual para o usuário, garante a confidencialidade dos dados coletados, permite o armazenamento de dados de até 10 mil alunos e é feito em um computador separado da catraca, como pode ser visto na imagem a seguir:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de cadastro de digital</sub>
+<br>
+<br>
+<img src="../assets/secao_3/prototipo_final/cadastro.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Situação 2**
+
+&nbsp;&nbsp;&nbsp;&nbsp; O usuário, que nesta situação é representado pela persona do administrador, é capaz de gerar uma listagem da entrada e saídas dos alunos e funcionários como exigido nos requisitos R06 e R07, essa listagem pode ser observada na imagem a seguir:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Tela de registro</sub>
+<br>
+<br>
+<img src="../assets/secao_3/prototipo_final/registro.jpeg" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+### 3.4.5.2 Testes de guerrilha
+&nbsp;&nbsp;&nbsp;&nbsp; Para o desenvolvimento de produtos o teste de usabilidade é uma excelente maneira para validar soluções com usuários e conseguir um feedback qualitativo sobre o produto. Na execução desses testes pessoas que não representam necessariamente o público alvo da aplicação são convidados a testá-la, isto é feito para evitar o enviesamento dos testes e assim obter melhores cresultados.
+
+&nbsp;&nbsp;&nbsp;&nbsp; O funcinamento dos testes de guerrilha ocorrem da seguinte forma:
+1. **Planejamento do teste** 
+  * Nesta etapa inicial o grupo deve definir os objetivos que desejam alcançar com os testes.
+2. **Elaboração do Roteiro**
+ * Após o planejamento, deve-se  desenvolver um roteiro de quais funcionalidades da solução serão testadas e quais serão seus parâmetros de sucesso.
+3. **Execução dos testes**
+ * Com o roteiro finalizado, os testes estão prontos para serem executados com os convidados.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Com base nisso, durante a instrução de Design UX, o grupo realizou testes de guerrilha com outros alunos da faculdade Inteli que não estavam cientes da proposta da solução com objetivo de coletar opniões sobre a funcionalidade da solução. Para a execução dos testes foi desenvolvido um roteiro das funcionalidades que seriam testadas e uma divisão de trabalhos entre os membros do grupo como pode ser visto respectivamente abaixo:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Roteiro Testes</sub>
+<br>
+<br>
+<img src="../assets/secao_3/prototipo_final/roteiroTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Antes de realizar os testes em si, primeiro foi feito a organização da realização dos testes, do número da rodada, quem vai ser o mediador, o observador e seu respectivo testador, é mostrado na imagem abaixo:
+
+<br>
+
+<div align="center">
+<sub>Figura XX - Organização da Escala de Testes</sub>
+<br>
+<br>
+<img src="../assets/secao_3/prototipo_final/organizacaoTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Realizados os testes, foram obtidos resultados que podem ser conferidos parcialmente na imagem abaixo, para acessar a tabela com todos os resultados e roteiro clique <a href="/assets/secao_3/prototipo_final/Tabulação Testes de usabilidade - T14 - G05 - Registro dos testes.csv">aqui</a>.
+
+<div align="center">
+<sub>Figura XX - Resultados parciais dos testes</sub>
+<br>
+<br>
+<img src="../assets/secao_3/prototipo_final/resultadosTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Com os resultados obtidos registramos as falhas e dificuldades observadas pelos _testers_ para que pudessem ser avaliadas posteriormente com o objetivo de aprimorar a solução como podem ser vistas na imagem abaixo:
+
+<div align="center">
+<sub>Figura XX - Resultados parciais dos testes</sub>
+<br>
+<br>
+<img src="../assets/secao_3/prototipo_final/ocorrenciaTestes.png" alt='X' width="100%">
+<br>
+<br>
+<sup>Fonte: Material produzido pelo grupo BiMu (2024)</sup>
+</div>
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, pode se concluir que os testes de guerrilha foram eficazes e exerceram bem sua função de indicar _insights_ de possíveis melhoras para o projeto, contribuindo, assim, com adição de valor a solução desenvolvida pelo grupo, através da indicação de quais pontos poderiam ser melhorados para o aprimoramento do controle de fluxo de pessoas no instituto.
 
 ## <a name="c65"></a>4. Conclusões e Recomendações
 
